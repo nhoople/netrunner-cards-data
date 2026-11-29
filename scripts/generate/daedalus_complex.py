@@ -228,8 +228,11 @@ def map_card(c: dict) -> dict | None:
                 {
                     "id": "zed-2-0-core",
                     "text": "If the Runner has lost [click] to break a subroutine during this run, do 2 core damage.",
-                    "requireLostClickToBreakThisRun": True,
-                    "effect": core(2),
+                    "effect": {
+                        "op": "if",
+                        "cond": {"op": "lost_click_to_break_this_run"},
+                        "then": core(2),
+                    },
                 },
             ],
         )

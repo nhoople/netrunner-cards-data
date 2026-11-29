@@ -62,7 +62,7 @@
         ]
       },
       "usableByRunnerOnSelfIce": true,
-      "requireFullyBrokenThisEncounter": true
+      "requireFullyBrokenBySourceThisEncounter": true
     }
   ]
 }

@@ -145,6 +145,7 @@ def map_card(c: dict) -> dict | None:
             c,
             subtypes=["cyborg"],
             onSuccessfulRunOncePerTurn=True,
+            onSuccessfulRunOnServer="archives",
             onSuccessfulRun={
                 "op": "if",
                 "cond": {"op": "attacking_archives"},

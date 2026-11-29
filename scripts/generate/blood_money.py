@@ -97,7 +97,7 @@ def paid(
     if usable_by_runner:
         ab["usableByRunnerOnSelfIce"] = True
     if require_fully_broken:
-        ab["requireFullyBrokenThisEncounter"] = True
+        ab["requireFullyBrokenBySourceThisEncounter"] = True
     return ab
 
 
