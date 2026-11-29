@@ -800,6 +800,10 @@
             "type": "boolean",
             "description": "Damage interrupt: usable at most once per pendingDamage open (Prāna Condenser; CR 9.12.2b)."
           },
+          "onlyFirstTagsOrNetDamageThisTurn": {
+            "type": "boolean",
+            "description": "Interrupt usable only during the first time this turn the Runner would take tags or suffer net damage (No One Home; CR 9.3.2b)."
+          },
           "effect": {
             "type": "object"
           },

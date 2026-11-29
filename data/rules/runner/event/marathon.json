@@ -29,16 +29,27 @@
       "trigger": "run_end",
       "host": "runEvent",
       "instructions": {
-        "op": "if",
-        "cond": {
-          "op": "run_successful"
-        },
-        "then": {
-          "op": "do",
-          "action": {
-            "kind": "resolve_marathon"
+        "op": "seq",
+        "effects": [
+          {
+            "op": "do",
+            "action": {
+              "kind": "forbid_runs_on_attacked_server_this_turn"
+            }
+          },
+          {
+            "op": "if",
+            "cond": {
+              "op": "run_successful"
+            },
+            "then": {
+              "op": "do",
+              "action": {
+                "kind": "resolve_marathon"
+              }
+            }
           }
-        }
+        ]
       }
     }
   ]

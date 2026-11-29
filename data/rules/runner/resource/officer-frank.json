@@ -36,7 +36,8 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "corp_discard_random_from_hq",
+          "kind": "trash_hq",
+          "pick": "random",
           "amount": 2
         }
       },

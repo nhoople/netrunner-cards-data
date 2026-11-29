@@ -43,32 +43,45 @@
       "id": "kamali-resource",
       "text": "Do 1 core damage unless the Runner trashes 1 installed resource.",
       "instructions": {
-        "op": "choose",
-        "chooser": "runner",
-        "options": [
-          {
-            "id": "trash-resource",
-            "label": "Trash 1 installed resource",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "trash_resource",
-                "pick": "choose"
+        "op": "if",
+        "cond": {
+          "op": "has_installed_resource"
+        },
+        "then": {
+          "op": "choose",
+          "chooser": "runner",
+          "options": [
+            {
+              "id": "trash-resource",
+              "label": "Trash 1 installed resource",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "trash_resource",
+                  "pick": "choose"
+                }
+              }
+            },
+            {
+              "id": "core",
+              "label": "Suffer 1 core damage",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "core_damage",
+                  "amount": 1
+                }
               }
             }
-          },
-          {
-            "id": "core",
-            "label": "Suffer 1 core damage",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "core_damage",
-                "amount": 1
-              }
-            }
+          ]
+        },
+        "else": {
+          "op": "do",
+          "action": {
+            "kind": "core_damage",
+            "amount": 1
           }
-        ]
+        }
       }
     },
     {
@@ -77,32 +90,45 @@
       "id": "kamali-hardware",
       "text": "Do 1 core damage unless the Runner trashes 1 installed piece of hardware.",
       "instructions": {
-        "op": "choose",
-        "chooser": "runner",
-        "options": [
-          {
-            "id": "trash-hardware",
-            "label": "Trash 1 installed piece of hardware",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "trash_hardware",
-                "pick": "choose"
+        "op": "if",
+        "cond": {
+          "op": "has_installed_hardware"
+        },
+        "then": {
+          "op": "choose",
+          "chooser": "runner",
+          "options": [
+            {
+              "id": "trash-hardware",
+              "label": "Trash 1 installed piece of hardware",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "trash_hardware",
+                  "pick": "choose"
+                }
+              }
+            },
+            {
+              "id": "core",
+              "label": "Suffer 1 core damage",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "core_damage",
+                  "amount": 1
+                }
               }
             }
-          },
-          {
-            "id": "core",
-            "label": "Suffer 1 core damage",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "core_damage",
-                "amount": 1
-              }
-            }
+          ]
+        },
+        "else": {
+          "op": "do",
+          "action": {
+            "kind": "core_damage",
+            "amount": 1
           }
-        ]
+        }
       }
     },
     {
@@ -111,32 +137,45 @@
       "id": "kamali-program",
       "text": "Do 1 core damage unless the Runner trashes 1 installed program.",
       "instructions": {
-        "op": "choose",
-        "chooser": "runner",
-        "options": [
-          {
-            "id": "trash-program",
-            "label": "Trash 1 installed program",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "trash_program",
-                "pick": "choose"
+        "op": "if",
+        "cond": {
+          "op": "has_installed_program"
+        },
+        "then": {
+          "op": "choose",
+          "chooser": "runner",
+          "options": [
+            {
+              "id": "trash-program",
+              "label": "Trash 1 installed program",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "trash_program",
+                  "pick": "choose"
+                }
+              }
+            },
+            {
+              "id": "core",
+              "label": "Suffer 1 core damage",
+              "effect": {
+                "op": "do",
+                "action": {
+                  "kind": "core_damage",
+                  "amount": 1
+                }
               }
             }
-          },
-          {
-            "id": "core",
-            "label": "Suffer 1 core damage",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "core_damage",
-                "amount": 1
-              }
-            }
+          ]
+        },
+        "else": {
+          "op": "do",
+          "action": {
+            "kind": "core_damage",
+            "amount": 1
           }
-        ]
+        }
       }
     }
   ]
