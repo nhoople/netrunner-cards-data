@@ -36,7 +36,8 @@
         "op": "do",
         "action": {
           "kind": "shuffle_archives_to_rd",
-          "amount": 3
+          "amount": 3,
+          "exactly": true
         }
       }
     }

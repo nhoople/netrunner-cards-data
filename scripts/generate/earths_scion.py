@@ -274,7 +274,7 @@ def map_card(c: dict) -> dict | None:
                 paid(
                     "bioroid-work-crew-install",
                     "[trash]: Install 1 card from HQ (after playing an operation)",
-                    do("may_install_from_hq_paying_costs"),
+                    do("install_from_hq_paying_costs"),
                     trash_self=True,
                     windows=[
                         "corp_action_paw",

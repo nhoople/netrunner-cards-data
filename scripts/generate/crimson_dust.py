@@ -284,7 +284,7 @@ def map_card(c: dict) -> dict | None:
                 side="corp",
                 amount=0,
                 tally={
-                    "count": "rezzed_ice_subtype",
+                    "count": "rezzed_subtype",
                     "per": 2,
                     "side": "corp",
                     "subtype": "bioroid",

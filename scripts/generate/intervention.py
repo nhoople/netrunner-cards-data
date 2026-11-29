@@ -101,7 +101,7 @@ def paid(
     if usable_by_runner:
         ab["usableByRunnerOnSelfIce"] = True
     if require_fully_broken:
-        ab["requireFullyBrokenThisEncounter"] = True
+        ab["requireFullyBrokenBySourceThisEncounter"] = True
     if require_pending_damage_types is not None:
         ab["requirePendingDamageTypes"] = require_pending_damage_types
     return ab
@@ -247,7 +247,7 @@ def map_card(c: dict) -> dict | None:
             c,
             subtypes=["current"],
             lingerAsCurrent=True,
-            currentTrashOnAgendaStolen=True,
+            currentTrashOnAgendaScored=True,
             # NRDB: "While secretly spending credits, players cannot spend 2 credits."
             # (exactly 2 — not >2)
             secretSpendCannotEqual=2,
@@ -419,7 +419,7 @@ def map_card(c: dict) -> dict | None:
             subtypes=["terminal"],
             endsActionPhase=True,
             rfgInsteadOfTrashing=True,
-            onPlay=do("shuffle_archives_to_rd", amount=3),
+            onPlay=do("shuffle_archives_to_rd", amount=3, exactly=True),
         )
 
     card = base(c)

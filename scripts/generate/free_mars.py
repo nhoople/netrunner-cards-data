@@ -162,9 +162,9 @@ def map_card(c: dict) -> dict | None:
                 ),
                 do(
                     "gain_credits",
-                    side="corp",
+                    side="runner",
                     amount=0,
-                    tally={"count": "runner_tags", "per": 1, "side": "corp"},
+                    tally={"count": "runner_tags", "per": 1, "side": "runner"},
                 ),
             ),
         )

@@ -331,7 +331,7 @@ def map_card(c: dict) -> dict | None:
         return base(
             c,
             subtypes=["megacorp"],
-            onFirstCorpCardTrashEachTurn=may(
+            onFirstInstalledCorpCardTrashEachTurn=may(
                 trace_sub(
                     4,
                     do("give_tags", amount=1, cannotBeAvoided=True),

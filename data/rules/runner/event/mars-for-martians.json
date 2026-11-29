@@ -45,12 +45,12 @@
             "op": "do",
             "action": {
               "kind": "gain_credits",
-              "side": "corp",
+              "side": "runner",
               "amount": 0,
               "tally": {
                 "count": "runner_tags",
                 "per": 1,
-                "side": "corp"
+                "side": "runner"
               }
             }
           }

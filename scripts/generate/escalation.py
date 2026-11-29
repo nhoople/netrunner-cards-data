@@ -98,7 +98,7 @@ def paid(
     if usable_by_runner:
         ab["usableByRunnerOnSelfIce"] = True
     if require_fully_broken:
-        ab["requireFullyBrokenThisEncounter"] = True
+        ab["requireFullyBrokenBySourceThisEncounter"] = True
     if starts_run is not None:
         ab["startsRun"] = starts_run
     return ab
@@ -335,7 +335,7 @@ def map_card(c: dict) -> dict | None:
         return base(
             c,
             subtypes=["black ops", "liability"],
-            playRequiresRunnerTrashedCorpCardLastTurn=True,
+            playRequiresRunnerTrashedAccessedCardLastTurn=True,
             onPlay=trace_sub(
                 2,
                 do("trash_hellion_beta_two_installed_non_program"),

@@ -57,13 +57,18 @@
       "id": "zed-2-0-core",
       "text": "If the Runner has lost [click] to break a subroutine during this run, do 2 core damage.",
       "instructions": {
-        "op": "do",
-        "action": {
-          "kind": "core_damage",
-          "amount": 2
+        "op": "if",
+        "cond": {
+          "op": "lost_click_to_break_this_run"
+        },
+        "then": {
+          "op": "do",
+          "action": {
+            "kind": "core_damage",
+            "amount": 2
+          }
         }
-      },
-      "requireLostClickToBreakThisRun": true
+      }
     }
   ]
 }

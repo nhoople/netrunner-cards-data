@@ -936,6 +936,10 @@
             "type": "boolean",
             "description": "Usable only if the Runner fully broke the encountered ice this encounter (Crescentus)."
           },
+          "requireFullyBrokenBySourceThisEncounter": {
+            "type": "boolean",
+            "description": "Usable only if this ability's own card fully broke the encountered ice this encounter (Golden, Peregrine, Saker; CR 6.5.7b)."
+          },
           "requireSufferedCorpDamageThisTurn": {
             "type": "boolean",
             "description": "First Responders: usable only if the Runner suffered damage from a Corp card ability this turn."
@@ -1314,6 +1318,10 @@
     "onSuccessfulRunOncePerTurn": {
       "type": "boolean",
       "description": "When true, onSuccessfulRun fires at most once per turn for this instance (e.g. first successful run on the mark)."
+    },
+    "onSuccessfulRunOnServer": {
+      "enum": ["hq", "rd", "archives"],
+      "description": "onSuccessfulRun is met only by a successful run on this server (Alice Merchant: Archives)."
     },
     "onAccess": {
       "type": "object",
@@ -2516,6 +2524,10 @@
     "playRequiresRunnerTrashedCorpCardLastTurn": {
       "type": "boolean",
       "description": "Play only if the Runner trashed a Corp card during their last turn (Hangeki; trash-only, not steal)."
+    },
+    "playRequiresRunnerTrashedAccessedCardLastTurn": {
+      "type": "boolean",
+      "description": "Play only if the Runner trashed a card while accessing it during their last turn (Hellion Beta Test)."
     },
     "playRequiresCorpHasInstalledCard": {
       "type": "boolean",
