@@ -2439,7 +2439,7 @@
       "2:play"
     ],
     "reboot": [
-      "1:conditional"
+      "2:conditional"
     ],
     "reclamation-order": [
       "1:play"

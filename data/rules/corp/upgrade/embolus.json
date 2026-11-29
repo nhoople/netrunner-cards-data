@@ -93,7 +93,8 @@
           "kind": "end_the_run"
         }
       },
-      "requireDuringRun": true
+      "requireDuringRun": true,
+      "requireThisServer": true
     }
   ]
 }

@@ -16,7 +16,7 @@
     {
       "class": "conditional",
       "rule": "9.3.7c",
-      "trigger": "agenda_scored",
+      "trigger": "score",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

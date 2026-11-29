@@ -39,7 +39,8 @@
           "mode": "tags"
         }
       },
-      "usableByRunnerOnSelfIce": true
+      "usableByRunnerOnSelfIce": true,
+      "onlyFirstTagsOrNetDamageThisTurn": true
     },
     {
       "class": "paid",
@@ -70,7 +71,8 @@
       "usableByRunnerOnSelfIce": true,
       "requirePendingDamageTypes": [
         "net"
-      ]
+      ],
+      "onlyFirstTagsOrNetDamageThisTurn": true
     }
   ]
 }
