@@ -565,6 +565,48 @@ def _forfeit_self_cost_error(printed: dict, rules: dict) -> str | None:
     )
 
 
+def _access_while_installed_error(printed: dict, rules: dict) -> str | None:
+    """
+    "When the Runner accesses this asset while it is installed, ..." fires
+    only on access from a server, never from HQ, R&D or Archives (CR 1.2.1,
+    7.2.1). An access-triggered ability on such a card needs the
+    onAccessRequiresInstalled declaration, which the engine's access step
+    honors; the declaration must not appear without the printed wording.
+    """
+    texts = [printed.get("strippedText") or ""] + [
+        face.get("strippedText") or ""
+        for face in printed.get("faces") or []
+        if isinstance(face, dict)
+    ]
+    title = printed.get("strippedTitle") or ""
+    names = "this [a-z]+" + (f"|{re.escape(title)}" if title else "")
+    installed = r"while (?:it is |he is |she is )?installed"
+    printed_says = any(
+        re.search(rf"\baccesses (?:{names}) {installed}", text, re.IGNORECASE)
+        or re.search(rf"(?:{names}) is accessed {installed}", text, re.IGNORECASE)
+        for text in texts
+    )
+    abilities = [a for a in rules.get("abilities") or [] if isinstance(a, dict)]
+    on_access = any(a.get("trigger") == "access" for a in abilities)
+    flagged = any(
+        isinstance(a.get("declaration"), dict)
+        and a["declaration"].get("field") == "onAccessRequiresInstalled"
+        and a["declaration"].get("value") is True
+        for a in abilities
+    )
+    if printed_says and on_access and not flagged:
+        return (
+            "printed text fires on access only while installed, but no static "
+            "declaration sets onAccessRequiresInstalled (CR 1.2.1, 7.2.1)"
+        )
+    if flagged and not printed_says:
+        return (
+            "declares onAccessRequiresInstalled, but the printed text has no "
+            "'accesses this ... while it is installed' wording"
+        )
+    return None
+
+
 def check_printed(card_ids: dict[str, Path]) -> int:
     directory = PRINTED_DIR
     if not directory.is_dir():
@@ -829,6 +871,10 @@ def check_printed(card_ids: dict[str, Path]) -> int:
         printed = json.loads(printed_path.read_text(encoding="utf-8"))
         rules = json.loads(rules_path.read_text(encoding="utf-8"))
         err = _forfeit_self_cost_error(printed, rules)
+        if err:
+            print(f"{rules_path.relative_to(ROOT)}: {err}")
+            errors += 1
+        err = _access_while_installed_error(printed, rules)
         if err:
             print(f"{rules_path.relative_to(ROOT)}: {err}")
             errors += 1

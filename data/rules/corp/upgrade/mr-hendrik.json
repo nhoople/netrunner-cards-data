@@ -33,6 +33,14 @@
           }
         }
       }
+    },
+    {
+      "class": "static",
+      "rule": "9.3.7a",
+      "declaration": {
+        "field": "onAccessRequiresInstalled",
+        "value": true
+      }
     }
   ]
 }
