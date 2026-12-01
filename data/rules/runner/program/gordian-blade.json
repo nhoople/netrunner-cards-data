@@ -35,8 +35,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "gordian-pump",
       "label": "Pump Gordian Blade +1 strength for the remainder of the run",
       "cost": {

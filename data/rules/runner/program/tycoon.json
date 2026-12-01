@@ -44,8 +44,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "tycoon-pump",
       "label": "Pump Tycoon +3 strength",
       "cost": {

@@ -1,8 +1,8 @@
 {
   "_comment": "Shrink-only baseline for scripts/check_labels.py (CR audit tool 1.4). Regenerate with `python3 scripts/check_labels.py --write`; never add entries by hand.",
   "counts": {
-    "unlabelled": 1187,
-    "drift": 391,
+    "unlabelled": 1186,
+    "drift": 389,
     "unsupported": 0
   },
   "unlabelled": {
@@ -149,7 +149,7 @@
     ],
     "anthill-excavation-contract": [
       "0:conditional",
-      "1:conditional"
+      "2:conditional"
     ],
     "anvil": [
       "0:conditional"
@@ -1813,7 +1813,6 @@
       "2:conditional"
     ],
     "mavirus": [
-      "0:conditional",
       "1:conditional"
     ],
     "maxx-maximum-punk-rock": [
@@ -1935,7 +1934,7 @@
       "0:conditional"
     ],
     "muse": [
-      "1:conditional"
+      "0:conditional"
     ],
     "museum-of-history": [
       "2:conditional"
@@ -2083,7 +2082,7 @@
     ],
     "nyusha-sable-sintashta-symphonic-prodigy": [
       "1:conditional",
-      "3:conditional"
+      "2:conditional"
     ],
     "o2-shortage": [
       "0:play"
@@ -3728,9 +3727,6 @@
     "flip-switch": [
       "[interrupt] → [trash]: Reduce base trace strength to 0"
     ],
-    "flower-sermon": [
-      "Hosted agenda counter: Look at top of R&D; may advance; may bottom"
-    ],
     "force-of-nature": [
       "Pump Force of Nature +1 strength"
     ],
@@ -3923,9 +3919,6 @@
     ],
     "london-library": [
       "[click]: Install a non-virus program from grip on London Library, ignoring install cost"
-    ],
-    "loot-box": [
-      "Reveal the top 3 cards of the stack. Add 1 of those cards to the grip and gain X[credit], where X is equal to that card's play or install cost. The Runner shuffles the remaining cards into the stack."
     ],
     "lotus-haze": [
       "Hosted agenda counter: Move 1 rezzed upgrade to another server"

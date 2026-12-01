@@ -24,8 +24,11 @@
         "trashSelf": true
       },
       "windows": [
+        "run_initiate_paw",
         "approach_paw",
         "encounter_paw",
+        "run_movement_paw",
+        "run_after_move_paw",
         "approach_server_paw"
       ],
       "instructions": {
@@ -34,7 +37,8 @@
           "kind": "end_the_run"
         }
       },
-      "requireDuringRun": true
+      "requireDuringRun": true,
+      "requireThisServer": true
     },
     {
       "class": "subroutine",

@@ -34,8 +34,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "inti-pump",
       "label": "2¢: +1 strength for the remainder of this run",
       "cost": {

@@ -23,7 +23,12 @@
         "trashSelf": true
       },
       "windows": [
-        "approach_paw"
+        "run_initiate_paw",
+        "approach_paw",
+        "encounter_paw",
+        "run_movement_paw",
+        "run_after_move_paw",
+        "approach_server_paw"
       ],
       "instructions": {
         "op": "do",
@@ -45,7 +50,9 @@
             }
           }
         }
-      }
+      },
+      "requireDuringRun": true,
+      "requireThisServer": true
     },
     {
       "class": "subroutine",

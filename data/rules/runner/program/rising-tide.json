@@ -36,8 +36,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "rising-tide-pump",
       "label": "Pump Rising Tide +1 strength",
       "cost": {

@@ -36,8 +36,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "boi-tata-pump",
       "label": "Pump Boi-tatá +3 strength",
       "cost": {

@@ -37,8 +37,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "zu-13-key-master-pump",
       "label": "Pump ZU.13 Key Master +1 strength",
       "cost": {

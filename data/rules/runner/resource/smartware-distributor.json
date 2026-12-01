@@ -33,16 +33,10 @@
       }
     },
     {
-      "class": "paid",
-      "rule": "9.3.7b",
-      "id": "smartware-take",
-      "label": "Take 1¢",
-      "cost": {
-        "clicks": 1
-      },
-      "windows": [
-        "runner_action_paw"
-      ],
+      "class": "conditional",
+      "rule": "9.3.7c",
+      "trigger": "turn_begin",
+      "label": "When your turn begins, take 1[credit] from this resource.",
       "instructions": {
         "op": "do",
         "action": {

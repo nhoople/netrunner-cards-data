@@ -45,13 +45,24 @@
       "class": "subroutine",
       "rule": "9.3.7e",
       "id": "loot-box-reveal",
-      "text": "Reveal the top 3 cards of the stack. Add 1 of those cards to the grip and gain X[credit], where X is equal to that card's play or install cost. The Runner shuffles the remaining cards into the stack.",
+      "text": "Reveal the top 3 cards of the stack. Add 1 of those cards to the grip and gain X[credit], where X is equal to that card's play or install cost. The Runner shuffles the stack. Trash this ice.",
       "instructions": {
-        "op": "do",
-        "action": {
-          "kind": "reveal_top_n",
-          "n": 3
-        }
+        "op": "seq",
+        "effects": [
+          {
+            "op": "do",
+            "action": {
+              "kind": "reveal_top_n",
+              "n": 3
+            }
+          },
+          {
+            "op": "do",
+            "action": {
+              "kind": "trash_self"
+            }
+          }
+        ]
       }
     }
   ]

@@ -61,7 +61,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_resolve_subroutine_on_rezzed_ice"
+          "kind": "resolve_subroutine_on_rezzed_ice"
         }
       }
     },

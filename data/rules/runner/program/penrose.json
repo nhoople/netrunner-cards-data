@@ -85,8 +85,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "penrose-pump",
       "label": "1¢: +3 strength (stealth credits only)",
       "cost": {

@@ -56,8 +56,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "faust-pump",
       "label": "Trash a card from your grip: +2 strength",
       "cost": {

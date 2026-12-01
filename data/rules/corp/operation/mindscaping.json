@@ -22,7 +22,7 @@
         "options": [
           {
             "id": "gain-draw",
-            "label": "Gain 4¢ and draw 2 cards",
+            "label": "Gain 4¢, draw 2 cards, add 1 card from HQ to the top of R&D",
             "effect": {
               "op": "seq",
               "effects": [
@@ -41,19 +41,15 @@
                     "side": "corp",
                     "amount": 2
                   }
+                },
+                {
+                  "op": "do",
+                  "action": {
+                    "kind": "hq_to_top_rd",
+                    "pick": "choose"
+                  }
                 }
               ]
-            }
-          },
-          {
-            "id": "hq-top-rd",
-            "label": "Add 1 card from HQ to the top of R&D",
-            "effect": {
-              "op": "do",
-              "action": {
-                "kind": "hq_to_top_rd",
-                "pick": "choose"
-              }
             }
           },
           {
