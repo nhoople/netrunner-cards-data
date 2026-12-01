@@ -171,6 +171,71 @@ def test_forfeit_self_without_printed_cost_fails() -> None:
     )
 
 
+URTICA_TEXT = {
+    "strippedTitle": "Urtica Cipher",
+    "strippedText": "You can advance this asset. When the Runner accesses this asset while it is installed, do 2 net damage plus 1 net damage for each hosted advancement counter.",
+}
+ON_ACCESS = {"class": "conditional", "rule": "9.3.7c", "trigger": "access"}
+REQUIRES_INSTALLED = {
+    "class": "static",
+    "rule": "9.3.7a",
+    "declaration": {"field": "onAccessRequiresInstalled", "value": True},
+}
+
+
+def test_access_while_installed_needs_requires_installed() -> None:
+    check = validate_cards._access_while_installed_error
+    err = check(URTICA_TEXT, {"abilities": [ON_ACCESS]})
+    assert err and "onAccessRequiresInstalled" in err, err
+    assert check(URTICA_TEXT, {"abilities": [REQUIRES_INSTALLED, ON_ACCESS]}) is None
+
+
+def test_access_while_installed_matches_title_and_passive_wording() -> None:
+    check = validate_cards._access_while_installed_error
+    prisec = {
+        "strippedTitle": "Prisec",
+        "strippedText": "If the Runner accesses Prisec while installed, you may pay 2 credit to give the Runner 1 tag and do 1 meat damage.",
+    }
+    sakai = {
+        "strippedTitle": "Toshiyuki Sakai",
+        "strippedText": "If Toshiyuki Sakai is accessed while installed, you may swap him with an agenda or asset from HQ.",
+    }
+    capitalised = {
+        "strippedTitle": "Example",
+        "strippedText": "This asset is accessed while it is installed: do 1 net damage.",
+    }
+    on_face = {
+        "strippedTitle": "Example",
+        "strippedText": "",
+        "faces": [{"strippedText": URTICA_TEXT["strippedText"]}],
+    }
+    for printed in (prisec, sakai, capitalised, on_face):
+        assert check(printed, {"abilities": [ON_ACCESS]}), printed
+        assert check(printed, {"abilities": [REQUIRES_INSTALLED, ON_ACCESS]}) is None
+
+
+def test_access_anywhere_needs_no_requires_installed() -> None:
+    check = validate_cards._access_while_installed_error
+    snare = {
+        "strippedTitle": "Snare!",
+        "strippedText": "When the Runner accesses this agenda, you may pay 4 credit to do 3 net damage.",
+    }
+    assert check(snare, {"abilities": [ON_ACCESS]}) is None
+    err = check(snare, {"abilities": [REQUIRES_INSTALLED, ON_ACCESS]})
+    assert err and "printed text has no" in err, err
+
+
+def test_access_while_installed_without_access_trigger_passes() -> None:
+    # Mumbad Virtual Tour and Psychic Field carry the condition in another
+    # field or trigger, so they need no declaration.
+    check = validate_cards._access_while_installed_error
+    mumbad = {
+        "strippedTitle": "Mumbad Virtual Tour",
+        "strippedText": "When the Runner accesses this upgrade while it is installed, they must trash it, if able.",
+    }
+    assert check(mumbad, {"abilities": []}) is None
+
+
 def test_rules_files_and_word_lists_are_read_from_data_rules() -> None:
     import data_paths
 
