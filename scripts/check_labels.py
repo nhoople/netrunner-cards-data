@@ -59,7 +59,7 @@ def normalize(text: str) -> str:
     """
     text = unicodedata.normalize("NFKD", text)
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
-    text = text.lower()
+    text = text
     text = _TAG.sub(" ", text)
     text = text.replace("{", "[").replace("}", "]")
     text = _SYMBOL.sub(lambda m: " " + m.group(1).replace("-", " ") + " ", text)
