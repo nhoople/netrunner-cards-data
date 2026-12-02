@@ -3,6 +3,8 @@ name: CI
 on:
   push:
     branches: [master]
+    # A new release tag is checked when it is pushed, not only at the next PR.
+    tags: ["v*"]
   pull_request:
 
 jobs:
