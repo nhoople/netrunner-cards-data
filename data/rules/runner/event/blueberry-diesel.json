@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Look at the top 2 cards of your stack. You may add 1 of those cards to the bottom of your stack. Draw 2 cards.",
       "instructions": {
         "op": "seq",
         "effects": [

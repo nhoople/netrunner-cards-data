@@ -38,6 +38,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Once per turn → When you make a successful run on a central server, you may remove 1 hosted virus counter to swap 1 piece of ice protecting that server with another installed piece of ice.",
       "instructions": {
         "op": "if",
         "cond": {

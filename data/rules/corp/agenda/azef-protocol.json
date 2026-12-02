@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, do 2 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

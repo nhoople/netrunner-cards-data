@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash any number of your rezzed cards. Give the Runner 1 tag for each card trashed this way.",
       "instructions": {
         "op": "do",
         "action": {

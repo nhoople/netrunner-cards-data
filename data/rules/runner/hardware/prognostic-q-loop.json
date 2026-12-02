@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_run_begin_this_turn",
+      "label": "The first time each turn a run begins, you may look at the top 2 cards of your stack.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

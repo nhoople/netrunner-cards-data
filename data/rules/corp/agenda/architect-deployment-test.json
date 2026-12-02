@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, look at the top 5 cards of R&D. You may install and rez 1 of those cards, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

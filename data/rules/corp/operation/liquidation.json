@@ -26,6 +26,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash any number of your rezzed cards and gain 3[credit] for each card trashed.",
       "instructions": {
         "op": "do",
         "action": {

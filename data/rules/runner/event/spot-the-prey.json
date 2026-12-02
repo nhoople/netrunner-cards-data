@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Expose 1 non-ice card, then make a run.",
       "instructions": {
         "op": "do",
         "action": {

@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "approach_server",
+      "label": "The first time the Runner approaches this server during each run, play a Psi Game. (Players secretly bid 0–2[credit]. Then each player reveals and spends their bid.) If the bids differ, you may trash this upgrade. If you do, the Runner moves to the outermost position of this server. They may jack out.",
       "instructions": {
         "op": "do",
         "action": {

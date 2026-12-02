@@ -28,6 +28,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose a card name. The Runner reveals the grip and trashes all cards with the chosen name revealed this way.",
       "instructions": {
         "op": "do",
         "action": {

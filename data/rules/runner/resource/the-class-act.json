@@ -45,6 +45,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "would_draw_once_per_turn",
+      "label": "[interrupt] → The first time each turn you would draw any number of cards, look at the top X cards of your stack. Add 1 of those cards to the bottom of your stack. X is equal to the number of cards you would draw plus 1.",
       "instructions": {
         "op": "do",
         "action": {

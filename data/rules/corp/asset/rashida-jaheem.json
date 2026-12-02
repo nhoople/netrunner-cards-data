@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may trash Rashida Jaheem to gain 3[credit] and draw 3 cards.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

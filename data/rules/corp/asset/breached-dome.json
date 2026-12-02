@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset, do 1 meat damage and trash the top card of the stack.",
       "instructions": {
         "op": "seq",
         "effects": [

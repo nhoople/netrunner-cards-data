@@ -37,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "fully_break",
+      "label": "Whenever this program fully breaks a barrier, add that barrier to HQ.",
       "instructions": {
         "op": "do",
         "action": {

@@ -23,6 +23,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this program and when your turn begins, you may host 1 card from your grip facedown on this program to draw 1 card.",
       "instructions": {
         "op": "do",
         "action": {
@@ -34,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When you install this program and when your turn begins, you may host 1 card from your grip facedown on this program to draw 1 card.",
       "instructions": {
         "op": "do",
         "action": {

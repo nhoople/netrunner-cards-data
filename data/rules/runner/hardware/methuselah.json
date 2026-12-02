@@ -42,6 +42,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_begin",
+      "label": "Whenever a run begins, you may trash 1 piece of hardware from your grip to place 2[credit] on this hardware.",
       "instructions": {
         "op": "do",
         "action": {

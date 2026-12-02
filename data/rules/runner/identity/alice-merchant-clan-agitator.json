@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "The first time you make a successful run on Archives each turn, the Corp must trash 1 card from HQ.",
       "instructions": {
         "op": "if",
         "cond": {

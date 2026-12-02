@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Reveal all cards in HQ.",
       "instructions": {
         "op": "do",
         "action": {

@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Reveal a barrier from HQ. Install and rez it, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

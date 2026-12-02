@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, either lose 1[credit] or trash Lewi Guilherme.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

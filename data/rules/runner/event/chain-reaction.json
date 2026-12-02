@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 2 installed Corp cards. The Corp trashes 1 installed Runner card.",
       "instructions": {
         "op": "seq",
         "effects": [

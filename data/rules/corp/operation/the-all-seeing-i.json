@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash all installed resources unless the Runner removes 1 bad publicity.",
       "instructions": {
         "op": "do",
         "action": {

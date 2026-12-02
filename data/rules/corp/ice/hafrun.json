@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice during a run against this server, you may trash 1 card from HQ. If you do, choose 1 installed Runner card. That cardʼs abilities cannot break subroutines for the remainder of that run.",
       "instructions": {
         "op": "if",
         "cond": {

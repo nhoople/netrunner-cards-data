@@ -26,6 +26,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[3]. If successful, trash an installed card that does not match the faction of the Runner's identity.",
       "instructions": {
         "op": "do",
         "action": {

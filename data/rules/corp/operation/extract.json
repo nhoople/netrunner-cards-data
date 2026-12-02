@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 6[credit]. You may trash 1 of your installed cards to gain 3[credit].",
       "instructions": {
         "op": "seq",
         "effects": [

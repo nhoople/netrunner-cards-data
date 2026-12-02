@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_corp_root_install_each_turn",
+      "label": "The first time each turn the Corp installs a card in the root of a server, you may trash the top card of your stack to draw 1 card.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

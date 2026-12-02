@@ -25,6 +25,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 1 installed connection resource and take 1 bad publicity.",
       "instructions": {
         "op": "seq",
         "effects": [

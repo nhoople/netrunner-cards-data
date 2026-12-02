@@ -15,6 +15,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass_rezzed_ice_protecting_this_server",
+      "label": "Whenever the Runner passes a rezzed piece of ice protecting this server, you may trash this upgrade. If you do, the Runner must approach that ice again. They may jack out.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

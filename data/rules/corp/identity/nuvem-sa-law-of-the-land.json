@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "after_operation_or_expendable",
+      "label": "Whenever you finish resolving an operation or an action on an expendable card, look at the top card of R&D. You may trash that card.",
       "instructions": {
         "op": "do",
         "action": {

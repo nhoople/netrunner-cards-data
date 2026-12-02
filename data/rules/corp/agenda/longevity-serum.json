@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, trash any number of cards from HQ. Shuffle up to 3 cards from Archives into R&D.",
       "instructions": {
         "op": "seq",
         "effects": [

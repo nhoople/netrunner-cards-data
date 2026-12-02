@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "Install The Personal Touch only on an icebreaker.",
       "instructions": {
         "op": "do",
         "action": {

@@ -27,6 +27,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash a rezzed asset or upgrade. If you do, gain credits equal to its trash cost.",
       "instructions": {
         "op": "do",
         "action": {

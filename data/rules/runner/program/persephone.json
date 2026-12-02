@@ -37,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass_rezzed_ice",
+      "label": "Whenever you pass a sentry after encountering it, you may trash the top card of your stack. If you do, trash 1 card from the top of R&D for each subroutine on that sentry that resolved during that encounter.",
       "instructions": {
         "op": "do",
         "action": {

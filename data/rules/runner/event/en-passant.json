@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 1 unrezzed piece of ice you passed during your last run.",
       "instructions": {
         "op": "do",
         "action": {

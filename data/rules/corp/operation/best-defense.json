@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 1 installed card with an install cost equal to or less than the number of tags the Runner has.",
       "instructions": {
         "op": "do",
         "action": {

@@ -15,6 +15,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "after_mandatory_draw",
+      "label": "After your mandatory draw, reveal the top card of R&D and add it to HQ. Add 1 card from HQ to the top of R&D.",
       "instructions": {
         "op": "do",
         "action": {

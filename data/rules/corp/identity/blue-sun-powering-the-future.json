@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may add 1 rezzed card to HQ and gain credits equal to its rez cost.",
       "instructions": {
         "op": "do",
         "action": {

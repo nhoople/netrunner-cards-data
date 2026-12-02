@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Add one of your installed cards to HQ. Install 2 cards from HQ, ignoring all costs.",
       "instructions": {
         "op": "seq",
         "effects": [

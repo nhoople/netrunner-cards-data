@@ -23,6 +23,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "corp_draw_card",
+      "label": "Whenever the Corp draws a card, you may pay 2[credit] to reveal that card.",
       "instructions": {
         "op": "do",
         "action": {

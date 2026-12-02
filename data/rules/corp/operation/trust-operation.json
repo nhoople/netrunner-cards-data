@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 1 installed resource. Install and rez 1 card from Archives, ignoring all costs.",
       "instructions": {
         "op": "seq",
         "effects": [

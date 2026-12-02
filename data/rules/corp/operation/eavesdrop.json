@@ -17,6 +17,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install Eavesdrop on a piece of ice as a hosted condition counter with the text \"Whenever the Runner encounters host ice, Trace[3]. If successful, give the Runner 1 tag.\"",
       "instructions": {
         "op": "do",
         "action": {

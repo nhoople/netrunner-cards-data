@@ -28,6 +28,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may add 1 installed non-virus trojan program to your grip. If you do, place 2[credit] on this resource.",
       "instructions": {
         "op": "do",
         "action": {

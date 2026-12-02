@@ -28,6 +28,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "virus_purge",
+      "label": "When the Corp purges virus counters, they trash 2 cards from HQ at random. Trash this program.",
       "instructions": {
         "op": "seq",
         "effects": [

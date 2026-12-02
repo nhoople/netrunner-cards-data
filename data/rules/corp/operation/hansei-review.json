@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 10[credit]. If there are any cards in HQ, trash 1 of them.",
       "instructions": {
         "op": "seq",
         "effects": [

@@ -40,6 +40,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Name a card. Gain 10[credit] whenever the Runner plays or installs a copy of that card.",
       "instructions": {
         "op": "do",
         "action": {

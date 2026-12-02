@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this hardware and when your turn begins, you may host this hardware on an installed non-AI icebreaker.",
       "instructions": {
         "op": "do",
         "action": {
@@ -36,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When you install this hardware and when your turn begins, you may host this hardware on an installed non-AI icebreaker.",
       "instructions": {
         "op": "do",
         "action": {

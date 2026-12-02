@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash all cards from HQ. Place a total of 2 advancement counters on installed cards you can advance.",
       "instructions": {
         "op": "do",
         "action": {

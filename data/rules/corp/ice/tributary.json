@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_run_begin_this_turn",
+      "label": "The first time each turn a run begins, you may move this ice to the outermost position protecting the attacked server. (The Runner will approach this ice.)",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Host this operation on a rezzed piece of bioroid ice as a condition counter with \"Host ice gains '[subroutine] Do 1 core damage.' before all its other subroutines.\"",
       "instructions": {
         "op": "do",
         "action": {

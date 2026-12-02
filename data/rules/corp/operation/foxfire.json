@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[7]. If successful, trash 1 virtual resource or 1 link.",
       "instructions": {
         "op": "do",
         "action": {

@@ -47,6 +47,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "steal_agenda",
+      "label": "When you steal an agenda, trash this resource.",
       "instructions": {
         "op": "do",
         "action": {

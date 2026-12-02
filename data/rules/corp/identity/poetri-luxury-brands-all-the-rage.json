@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever you score an agenda, look at the top 3 cards of R&D. You may install 1 non-agenda card from among them.",
       "instructions": {
         "op": "do",
         "action": {

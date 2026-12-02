@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Host this event on an installed resource as a condition counter with \"[interrupt] → [trash]: Prevent up to 3 tags or up to 3 damage.\"",
       "instructions": {
         "op": "do",
         "action": {

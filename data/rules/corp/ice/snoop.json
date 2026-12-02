@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "When the Runner encounters Snoop, reveal all cards in the Runner's grip.",
       "instructions": {
         "op": "do",
         "action": {

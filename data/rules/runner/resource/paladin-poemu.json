@@ -70,6 +70,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_end",
+      "label": "When your turn ends, if there are 3 or more hosted credits, trash 1 of your installed cards.",
       "instructions": {
         "op": "if",
         "cond": {

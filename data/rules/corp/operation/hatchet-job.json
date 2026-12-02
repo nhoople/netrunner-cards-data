@@ -26,6 +26,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[5]. If successful, add an installed non-virtual card to the Runner's grip.",
       "instructions": {
         "op": "do",
         "action": {

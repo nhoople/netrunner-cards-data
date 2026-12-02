@@ -27,6 +27,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_end",
+      "label": "When that run ends, you may trash 1 rezzed copy of a card you accessed in Archives during that run.",
       "host": "runEvent",
       "instructions": {
         "op": "do",

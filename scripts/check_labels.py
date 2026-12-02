@@ -5,9 +5,10 @@ Reports three gaps and keeps them in a shrink-only baseline,
 `scripts/baselines/labels.json`:
 
 - unlabelled: conditional and play abilities with no `label`.
-- drift: printed wording on an ability (`label` on paid abilities, `text`
-  on subroutines) whose normalized form is not found in the card's
-  normalized `data/print/printed/<id>.json` `strippedText` (or any face's).
+- drift: printed wording on an ability (`label` on paid, conditional and
+  play abilities, `text` on subroutines) whose normalized form is not found
+  in the card's normalized `data/print/printed/<id>.json` `strippedText` (or
+  any face's).
 - unsupported: cards with a non-empty `unsupported` list.
 
 Wording differences are a report. CI fails only when the current entries and
@@ -33,7 +34,12 @@ from data_paths import PRINTED_DIR, ROOT, RULES
 BASELINE = ROOT / "scripts" / "baselines" / "labels.json"
 REGENERATE = "python3 scripts/check_labels.py --write"
 
-LABEL_FIELD = {"paid": "label", "subroutine": "text"}
+LABEL_FIELD = {
+    "paid": "label",
+    "conditional": "label",
+    "play": "label",
+    "subroutine": "text",
+}
 NEEDS_LABEL = ("conditional", "play")
 
 _TAG = re.compile(r"<[^>]+>")
@@ -89,6 +95,15 @@ def drift_rank(label: str, printed: dict) -> tuple[int, float]:
     return (-missing, 1 - missing / len(words) if words else 0.0)
 
 
+def drifted_wording(ability: dict, printed: dict) -> str | None:
+    """The ability's printed wording when it is not found in the printed text."""
+    field = LABEL_FIELD.get(ability.get("class"))
+    wording = ability.get(field) if field else None
+    if wording and not label_found(wording, printed):
+        return wording
+    return None
+
+
 def card_paths() -> list[Path]:
     return sorted(RULES.glob("corp/*/*.json")) + sorted(RULES.glob("runner/*/*.json"))
 
@@ -115,9 +130,8 @@ def collect() -> tuple[dict, dict[str, dict]]:
             cls = ability.get("class")
             if cls in NEEDS_LABEL and not ability.get("label"):
                 unlabelled.setdefault(cid, []).append(f"{index}:{cls}")
-            field = LABEL_FIELD.get(cls)
-            wording = ability.get(field) if field else None
-            if wording and not label_found(wording, printed):
+            wording = drifted_wording(ability, printed)
+            if wording:
                 drift.setdefault(cid, []).append(wording)
     entries = {
         "unlabelled": {k: sorted(v) for k, v in sorted(unlabelled.items())},

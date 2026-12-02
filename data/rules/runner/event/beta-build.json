@@ -37,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_end",
+      "label": "When that run ends, if that program has not been uninstalled, add it to the top of your stack.",
       "host": "runEvent",
       "instructions": {
         "op": "do",

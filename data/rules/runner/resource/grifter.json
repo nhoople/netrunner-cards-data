@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_end",
+      "label": "When your turn ends, gain 1[credit] if you made a successful run this turn; otherwise, trash Grifter.",
       "instructions": {
         "op": "if",
         "cond": {

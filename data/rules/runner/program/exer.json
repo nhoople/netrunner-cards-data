@@ -30,6 +30,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "virus_purge",
+      "label": "When the Corp purges virus counters, trash this program.",
       "instructions": {
         "op": "do",
         "action": {

@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "When the Corp scores an agenda they did not install this turn, trash this resource, gain 4[credit], and draw 1 card.",
       "instructions": {
         "op": "if",
         "cond": {

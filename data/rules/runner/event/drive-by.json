@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Expose 1 card installed in the root of a remote server. If you do and that card is an asset or upgrade, trash it.",
       "instructions": {
         "op": "do",
         "action": {

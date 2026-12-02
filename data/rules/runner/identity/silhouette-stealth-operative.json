@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_successful_hq_run_this_turn",
+      "label": "The first time you make a successful run on HQ each turn, you may expose 1 card.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

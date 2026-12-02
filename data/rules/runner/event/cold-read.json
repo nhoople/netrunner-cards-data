@@ -29,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_end",
+      "label": "When that run ends, trash 1 installed program you used during that run. Trashing a program this way cannot be prevented.",
       "host": "runEvent",
       "instructions": {
         "op": "do",

@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored_or_stolen",
+      "label": "Trash The Source when an agenda is scored or stolen.",
       "instructions": {
         "op": "do",
         "action": {

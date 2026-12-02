@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash up to 5 programs from your grip. Gain 2[credit] for each program trashed.",
       "instructions": {
         "op": "do",
         "action": {

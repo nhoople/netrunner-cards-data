@@ -28,6 +28,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may move this upgrade to the root of another server.",
       "instructions": {
         "op": "do",
         "action": {

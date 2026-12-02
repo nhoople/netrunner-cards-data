@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_successful_run_this_turn",
+      "label": "The first time each turn you make a successful run, you may look at the top card of R&D.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

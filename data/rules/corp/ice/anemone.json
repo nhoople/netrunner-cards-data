@@ -32,6 +32,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice during a run against this server, you may trash 1 card from HQ to do 2 net damage.",
       "instructions": {
         "op": "if",
         "cond": {

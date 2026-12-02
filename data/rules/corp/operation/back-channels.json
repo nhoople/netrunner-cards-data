@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose 1 card in the root of a remote server. Gain 3[credit] for each advancement counter on that card, then trash it.",
       "instructions": {
         "op": "do",
         "action": {

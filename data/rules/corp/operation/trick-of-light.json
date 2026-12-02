@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose 1 installed card you can advance. Move up to 2 advancement counters from 1 other card to the chosen card.",
       "instructions": {
         "op": "do",
         "action": {
