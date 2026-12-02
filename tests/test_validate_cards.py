@@ -267,6 +267,103 @@ def test_interface_ability_that_does_not_pump_passes() -> None:
     assert check(weaken) is None
 
 
+def lose(kind: str, amount: int = 1) -> dict:
+    return {"op": "do", "action": {"kind": kind, "amount": amount}}
+
+
+def choose(*options: tuple[str, dict]) -> dict:
+    return {
+        "op": "choose",
+        "options": [{"label": label, "effect": effect} for label, effect in options],
+    }
+
+
+def test_a_pay_option_that_only_loses_credits_or_clicks_fails() -> None:
+    # A loss resolves as far as it can, so a player with nothing could still
+    # pick "Pay"; a nested cost must be payable in full (CR 1.16.11b).
+    find = validate_cards._payments_offered_as_losses
+    offer = choose(
+        ("Pay 2[credit]", lose("lose_credits", 2)),
+        ("End the run", {"op": "do", "action": {"kind": "end_the_run"}}),
+    )
+    assert find({"op": "seq", "effects": [offer]}) == ["Pay 2[credit]"]
+    both = choose(
+        (
+            "Spend [click] and 1[credit]",
+            {"op": "seq", "effects": [lose("lose_clicks"), lose("lose_credits")]},
+        ),
+        ("Take 1 tag", {"op": "do", "action": {"kind": "give_tags", "amount": 1}}),
+    )
+    assert find(both) == ["Spend [click] and 1[credit]"]
+
+
+def test_a_pay_option_that_does_more_than_lose_passes() -> None:
+    find = validate_cards._payments_offered_as_losses
+    unless = {"op": "unless", "cost": {"credits": 2}}
+    assert (
+        find(choose(("Pay 2[credit]", unless), ("End the run", lose("end_the_run"))))
+        == []
+    )
+    gain = choose(
+        (
+            "Pay 1[credit]",
+            {"op": "seq", "effects": [lose("lose_credits"), lose("gain_credits")]},
+        )
+    )
+    assert find(gain) == []
+    assert find(choose(("Lose 2[credit]", lose("lose_credits", 2)))) == []
+
+
+def test_an_optional_install_wrapped_in_a_second_yes_or_no_fails() -> None:
+    find = validate_cards._installs_asked_twice
+    install = {"op": "do", "action": {"kind": "install_from_hq_or_archives"}}
+    decline = {"op": "do", "action": {"kind": "gain_credits", "amount": 0}}
+    assert find(choose(("Install a card", install), ("Decline", decline))) == [
+        "Install a card"
+    ]
+    assert find(choose(("Decline", decline), ("Install a card", install))) == [
+        "Install a card"
+    ]
+
+
+def test_a_required_install_or_a_real_second_option_passes() -> None:
+    find = validate_cards._installs_asked_twice
+    required = {
+        "op": "do",
+        "action": {"kind": "install_from_hq_or_archives", "required": True},
+    }
+    install = {"op": "do", "action": {"kind": "install_from_hq_or_archives"}}
+    decline = {"op": "do", "action": {"kind": "gain_credits", "amount": 0}}
+    gain = {"op": "do", "action": {"kind": "gain_credits", "amount": 1}}
+    assert find(choose(("Install a card", required), ("Decline", decline))) == []
+    assert find(choose(("Install a card", install), ("Gain 1[credit]", gain))) == []
+
+
+def test_an_unknown_flag_or_a_flag_rule_that_does_not_match_fails() -> None:
+    check = validate_cards._check_flag
+    assert check({"flag": "interface", "flagRule": "9.3.6c"}, "x") is None
+    assert (
+        check(
+            {"flag": ["access", {"threat": 3}], "flagRule": ["9.3.6b", "9.3.6f"]}, "x"
+        )
+        is None
+    )
+    assert check({}, "x") is None
+    for bad in (
+        {"flag": "sometimes", "flagRule": "9.3.6c"},
+        {"flag": ["interface", "interface"], "flagRule": ["9.3.6c", "9.3.6c"]},
+        {"flag": [{"threat": 1}, {"threat": 2}], "flagRule": ["9.3.6f", "9.3.6f"]},
+        {"flag": {"threat": -1}, "flagRule": "9.3.6f"},
+        {"flag": 7},
+    ):
+        err = check(bad, "x")
+        assert err and "flag is unknown" in err, (bad, err)
+    err = check({"flag": "interface", "flagRule": "9.3.6b"}, "x")
+    assert err and "flagRule must be ['9.3.6c']" in err, err
+    err = check({"flagRule": "9.3.6c"}, "x")
+    assert err and "flagRule does not match flag" in err, err
+
+
 def test_rules_files_and_word_lists_are_read_from_data_rules() -> None:
     import data_paths
 
