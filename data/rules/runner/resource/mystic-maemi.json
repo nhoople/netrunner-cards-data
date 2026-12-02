@@ -60,6 +60,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_end",
+      "label": "When your turn ends, if there are 3 or more hosted credits, you must trash 1 card from your grip at random or trash this resource.",
       "instructions": {
         "op": "if",
         "cond": {

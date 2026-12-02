@@ -46,6 +46,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_end",
+      "label": "Remove this event from the game.",
       "host": "runEvent",
       "instructions": {
         "op": "do",

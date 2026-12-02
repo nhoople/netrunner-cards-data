@@ -14,6 +14,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "virus_purge",
+      "label": "Whenever the Corp purges virus counters, you may gain 1[credit] for each virus counter removed and trash Acacia.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Look at the top 4 cards of your stack and add 1 of those cards to your grip. Shuffle your stack.",
       "instructions": {
         "op": "do",
         "action": {

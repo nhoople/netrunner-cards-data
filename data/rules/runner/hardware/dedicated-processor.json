@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "Install Dedicated Processor on a non-AI icebreaker.",
       "instructions": {
         "op": "do",
         "action": {

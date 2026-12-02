@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash all installed Corp cards. Turn all installed Runner cards facedown.",
       "instructions": {
         "op": "seq",
         "effects": [

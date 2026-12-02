@@ -15,6 +15,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass_unrezzed_ice",
+      "label": "Whenever you pass a piece of unrezzed ice, you may trash False Echo. If you do, the Corp must rez that ice or add it to HQ.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

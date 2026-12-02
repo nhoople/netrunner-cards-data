@@ -30,6 +30,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Whenever you make a successful run on Archives, you may trash this hardware. If you do, the Corp loses 3[credit].",
       "instructions": {
         "op": "if",
         "cond": {

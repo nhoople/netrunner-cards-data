@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash up to 2 resources.",
       "instructions": {
         "op": "do",
         "action": {

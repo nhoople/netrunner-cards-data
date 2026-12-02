@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash up to 5 of your installed cards. Draw 1 card for each card trashed (or 2 cards for each card trashed if you trashed at least 1 directive).",
       "instructions": {
         "op": "do",
         "action": {

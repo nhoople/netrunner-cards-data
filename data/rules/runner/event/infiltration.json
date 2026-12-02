@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 2[credit] or expose 1 card.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

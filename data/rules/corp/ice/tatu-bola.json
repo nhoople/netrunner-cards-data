@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass",
+      "label": "When the Runner passes this ice, you may swap it with a piece of ice from HQ. If you do, gain 4[credit]. (The new ice is installed unrezzed. You do not pay an install cost.)",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

@@ -28,6 +28,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_end",
+      "label": "When the run ends, trash 1 piece of ice that was rezzed during this run.",
       "host": "runEvent",
       "instructions": {
         "op": "do",

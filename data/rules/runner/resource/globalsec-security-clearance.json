@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may lose [click]. If you do, look at the top card of R&D.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

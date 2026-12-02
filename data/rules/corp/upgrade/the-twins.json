@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass_rezzed_ice_protecting_this_server",
+      "label": "Whenever the Runner passes a rezzed piece of ice protecting this server, you may reveal and trash another copy of that ice from HQ to force the Runner to encounter the piece of ice just passed again.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

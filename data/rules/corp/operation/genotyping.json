@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash the top 2 cards of R&D, then shuffle up to 4 cards from Archives into R&D. Remove Genotyping from the game instead of trashing it.",
       "instructions": {
         "op": "seq",
         "effects": [

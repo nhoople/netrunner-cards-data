@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash all cards from your grip. Run any server. Whenever you would take damage during that run, prevent all of that damage.",
       "instructions": {
         "op": "do",
         "action": {

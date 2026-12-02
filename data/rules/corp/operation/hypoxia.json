@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do 1 core damage. The Runner gets -1 allotted [click] for their next turn. Remove this operation from the game.",
       "instructions": {
         "op": "seq",
         "effects": [

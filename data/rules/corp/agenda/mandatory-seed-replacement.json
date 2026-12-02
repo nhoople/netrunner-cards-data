@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Mandatory Seed Replacement, rearrange any number of ice protecting all servers.",
       "instructions": {
         "op": "do",
         "action": {

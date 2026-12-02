@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "host_encounter",
+      "label": "Whenever you encounter host ice, if its strength is 0 or less, trash it. Otherwise, place 1 virus counter on this program.",
       "instructions": {
         "op": "if",
         "cond": {

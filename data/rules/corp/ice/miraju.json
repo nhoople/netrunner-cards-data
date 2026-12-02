@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter_end_if_printed_subroutine_broken",
+      "label": "Whenever an encounter with this ice ends, if the Runner broke its printed subroutine, the Runner moves to the outermost position of Archives instead of passing this ice. They may jack out. Derez this ice.",
       "instructions": {
         "op": "do",
         "action": {

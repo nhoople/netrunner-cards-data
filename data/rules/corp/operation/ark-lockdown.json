@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Name a card. Remove all copies of that card in the heap from the game.",
       "instructions": {
         "op": "do",
         "action": {

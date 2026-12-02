@@ -46,6 +46,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, name a card type. Look at the Runner's grip and trash 1 card in it of the named type.",
       "instructions": {
         "op": "do",
         "action": {

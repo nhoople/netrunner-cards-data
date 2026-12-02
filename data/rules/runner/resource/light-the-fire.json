@@ -43,6 +43,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "When that run is successful, trash all cards in the root of the attacked server.",
       "host": "startsRun",
       "hostAbility": "ltf-run",
       "instructions": {

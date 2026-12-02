@@ -25,6 +25,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[2]. If successful, trash 2 installed non-program cards. If unsuccessful, take 1 bad publicity.",
       "instructions": {
         "op": "do",
         "action": {

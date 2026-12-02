@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "As an additional cost to play this event, trash 1 installed program. Gain 4[credit] and draw 2 cards.",
       "instructions": {
         "op": "seq",
         "effects": [

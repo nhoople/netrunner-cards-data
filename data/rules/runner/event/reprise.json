@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Add 1 installed Corp card to HQ. You may run any server.",
       "instructions": {
         "op": "do",
         "action": {

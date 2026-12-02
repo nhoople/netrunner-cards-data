@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Reveal up to 5 cards in HQ. Gain 2[credit] for each card you revealed this way.",
       "instructions": {
         "op": "do",
         "action": {

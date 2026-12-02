@@ -9,7 +9,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from check_labels import PRINTED_DIR, compare, label_found, missing_words, normalize
+from check_labels import (
+    PRINTED_DIR,
+    compare,
+    drifted_wording,
+    label_found,
+    missing_words,
+    normalize,
+)
 
 
 def printed(card_id: str) -> dict:
@@ -60,6 +67,39 @@ def test_drift_is_reported() -> None:
     assert missing_words(label, printed("chetana")) == ["psi", "game", "bids", "differ"]
     # Whole words only: "Trash 1 program." is not inside "trash 1 installed program".
     assert not label_found("Trash 1 program.", printed("archer"))
+
+
+def test_conditional_and_play_labels_are_checked() -> None:
+    # Q-Coherence Chip's printed conditional, and a wrong one.
+    chip = printed("q-coherence-chip")
+    right = {
+        "class": "conditional",
+        "label": "When an installed program is trashed, trash this hardware.",
+    }
+    wrong = {
+        "class": "conditional",
+        "label": "When an installed program is trashed, draw 1 card.",
+    }
+    assert drifted_wording(right, chip) is None
+    assert drifted_wording(wrong, chip) == wrong["label"]
+    # A play label is checked the same way (Hasty Relocation).
+    hasty = printed("hasty-relocation")
+    assert (
+        drifted_wording(
+            {
+                "class": "play",
+                "label": "Draw 3 cards. Add 3 cards from HQ to the top of R&D in any order.",
+            },
+            hasty,
+        )
+        is None
+    )
+    assert (
+        drifted_wording({"class": "play", "label": "Draw 4 cards."}, hasty)
+        == "Draw 4 cards."
+    )
+    # A static ability has no printed-wording field to check.
+    assert drifted_wording({"class": "static", "label": "anything"}, hasty) is None
 
 
 def test_compare_is_shrink_only() -> None:

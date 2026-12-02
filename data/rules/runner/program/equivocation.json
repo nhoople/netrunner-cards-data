@@ -23,6 +23,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run_on_rd",
+      "label": "Whenever you make a successful run on R&D, you may reveal the top card of R&D. If you do, you may force the Corp to draw that card.",
       "instructions": {
         "op": "do",
         "action": {

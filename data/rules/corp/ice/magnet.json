@@ -38,6 +38,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice, choose 1 installed program hosted on a piece of ice. Host that program on this ice.",
       "instructions": {
         "op": "do",
         "action": {

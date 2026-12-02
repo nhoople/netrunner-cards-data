@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Add 2 installed Runner cards to the grip.",
       "instructions": {
         "op": "do",
         "action": {

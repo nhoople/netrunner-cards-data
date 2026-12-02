@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "As an additional cost to play this operation, spend [click]. Trash any number of cards from HQ. Gain 2[credit] for each card trashed.",
       "instructions": {
         "op": "do",
         "action": {

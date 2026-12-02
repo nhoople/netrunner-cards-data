@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored_or_stolen",
+      "label": "When an agenda is scored or stolen from this server or its root, trash this ice.",
       "instructions": {
         "op": "if",
         "cond": {

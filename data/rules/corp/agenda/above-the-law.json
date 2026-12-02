@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, you may trash 1 installed resource.",
       "instructions": {
         "op": "if",
         "cond": {

@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "breach_hq_if_hosting_corp_card",
+      "label": "Whenever you breach HQ, if this program has a hosted Corp card, you may pay 1[credit] and trash this program to access 2 additional cards.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

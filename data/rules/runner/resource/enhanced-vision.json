@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_successful_run_this_turn",
+      "label": "The first time you make a successful run each turn, the Corp reveals 1 card at random from HQ.",
       "instructions": {
         "op": "do",
         "action": {

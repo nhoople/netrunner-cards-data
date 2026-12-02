@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Expose up to 2 cards.",
       "instructions": {
         "op": "do",
         "action": {

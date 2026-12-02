@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "virus_program_install",
+      "label": "Whenever you install a virus program, the Corp trashes the top card of R&D.",
       "instructions": {
         "op": "do",
         "action": {

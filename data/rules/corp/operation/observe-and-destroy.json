@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "As an additional cost to play this operation, remove 1 tag. Trash 1 installed card.",
       "instructions": {
         "op": "do",
         "action": {

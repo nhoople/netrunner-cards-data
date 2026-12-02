@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Character Assassination, trash 1 resource (cannot be prevented).",
       "instructions": {
         "op": "do",
         "action": {

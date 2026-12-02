@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose up to 5 cards with different names in your heap. Shuffle those cards into your stack. Remove this event from the game.",
       "instructions": {
         "op": "seq",
         "effects": [

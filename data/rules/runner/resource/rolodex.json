@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install Rolodex, look at the top 5 cards of your stack and arrange them in any order.",
       "instructions": {
         "op": "do",
         "action": {
@@ -29,6 +30,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "trash",
+      "label": "When Rolodex is trashed, trash the top 3 cards of your stack.",
       "instructions": {
         "op": "seq",
         "effects": [

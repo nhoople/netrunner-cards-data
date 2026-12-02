@@ -33,6 +33,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash 1 installed card.",
       "instructions": {
         "op": "do",
         "action": {

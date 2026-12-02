@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "steal_agenda",
+      "label": "Whenever you steal an agenda, you may swap that agenda with an agenda in the Corp's score area.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

@@ -37,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may remove 3 hosted power counters and trash this resource. If you do, the Corp loses 10[credit].",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

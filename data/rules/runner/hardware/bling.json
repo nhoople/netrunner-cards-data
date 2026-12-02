@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install_without_spending_credits",
+      "label": "Whenever you install a card without spending credits, you may host the top card of your stack faceup on this hardware. (It is not installed.)",
       "instructions": {
         "op": "choose",
         "chooser": "runner",
@@ -74,6 +75,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "discard_phase_end",
+      "label": "When your discard phase ends, trash all hosted cards.",
       "instructions": {
         "op": "do",
         "action": {

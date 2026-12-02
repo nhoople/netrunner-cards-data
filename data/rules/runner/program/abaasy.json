@@ -55,6 +55,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "fully_break_once_per_turn",
+      "label": "The first time each turn this program fully breaks a piece of ice, you may trash 1 card from your grip to draw 1 card.",
       "instructions": {
         "op": "do",
         "action": {

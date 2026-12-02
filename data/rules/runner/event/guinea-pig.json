@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash your grip. Gain 10[credit].",
       "instructions": {
         "op": "seq",
         "effects": [

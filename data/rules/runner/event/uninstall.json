@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Add an installed program or piece of hardware to your grip.",
       "instructions": {
         "op": "do",
         "action": {

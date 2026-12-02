@@ -40,6 +40,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "If successful, instead of breaching R&D, reveal the top 3 cards of R&D. Trash 1 of the revealed cards.",
       "host": "startsRun",
       "hostAbility": "stargate-run-rd",
       "instructions": {

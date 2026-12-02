@@ -29,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter_end_if_rezzed_this_turn",
+      "label": "Whenever an encounter with this ice ends, if it was rezzed this turn, trash 1 installed Runner card unless the Runner takes 2 tags or suffers 3 net damage.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

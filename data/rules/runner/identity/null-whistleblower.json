@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter_any_ice_once_per_turn",
+      "label": "Once per turn → When you encounter a piece of ice, you may trash 1 card from your grip. If you do, that ice gets –2 strength for the remainder of this run.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

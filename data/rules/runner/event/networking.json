@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Remove 1 tag. Then, you may pay 1[credit] to add this event to your grip.",
       "instructions": {
         "op": "seq",
         "effects": [

@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trash all cards in HQ (minimum of 1). Draw 5 cards.",
       "instructions": {
         "op": "do",
         "action": {

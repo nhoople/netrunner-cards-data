@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_pass_rezzed_code_gate_or_sentry_this_turn",
+      "label": "The first time each turn the Runner passes a rezzed code gate or sentry, you may pay 1[credit] or trash 1 card from HQ. If you do, the Runner encounters that ice again.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

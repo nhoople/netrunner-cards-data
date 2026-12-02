@@ -96,6 +96,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "flip_to_back_if_run_matches_face",
+      "label": "Look at the top card of R&D. You may trash that card. If you do, add 1 card from Archives to HQ.",
       "host": "identityFlippedHooks",
       "instructions": {
         "op": "do",

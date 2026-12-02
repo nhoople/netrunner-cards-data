@@ -27,6 +27,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "host_fully_broken_this_encounter",
+      "label": "Trash Bioroid Efficiency Research and derez host ice if all of its subroutines are broken during a single encounter.",
       "instructions": {
         "op": "do",
         "action": {

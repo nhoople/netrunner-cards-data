@@ -64,6 +64,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored_or_stolen",
+      "label": "When an agenda is scored or stolen, remove this program from the game.",
       "instructions": {
         "op": "do",
         "action": {

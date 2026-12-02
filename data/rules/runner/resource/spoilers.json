@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever the Corp scores an agenda, they trash the top card of R&D.",
       "instructions": {
         "op": "do",
         "action": {

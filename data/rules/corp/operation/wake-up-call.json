@@ -41,6 +41,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose 1 installed piece of hardware or non-virtual resource. The Runner must either trash that card or suffer 4 meat damage. Remove this operation from the game.",
       "instructions": {
         "op": "do",
         "action": {
