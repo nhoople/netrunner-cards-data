@@ -4508,10 +4508,6 @@
       "type": "boolean",
       "description": "Salsette Slums: once per turn during access, pay the accessed card's trash cost to remove it from the game instead of Archives."
     },
-    "addInstalledNonVirusProgramToStackTopOnEncounterEndIfBroke": {
-      "type": "boolean",
-      "description": "Brahman: when an encounter ends, if this program broke a subroutine during that encounter, add 1 installed non-virus program to the top of the stack."
-    },
     "patronChooseServerDrawInsteadOfBreach": {
       "type": "integer",
       "minimum": 1,
