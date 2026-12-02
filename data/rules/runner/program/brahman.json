@@ -34,11 +34,15 @@
       }
     },
     {
-      "class": "static",
-      "rule": "9.3.7a",
-      "declaration": {
-        "field": "addInstalledNonVirusProgramToStackTopOnEncounterEndIfBroke",
-        "value": true
+      "class": "conditional",
+      "rule": "9.3.7c",
+      "trigger": "encounter_end_if_broke",
+      "label": "Whenever an encounter ends, if you used this program to break a subroutine during that encounter, add 1 installed non-virus program to the top of your stack.",
+      "instructions": {
+        "op": "do",
+        "action": {
+          "kind": "add_nonvirus_program_to_stack_top"
+        }
       }
     }
   ]

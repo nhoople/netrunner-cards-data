@@ -179,7 +179,10 @@ def map_card(c: dict) -> dict | None:
                 "pumpCredits": 2,
                 "pumpStrength": 1,
             },
-            addInstalledNonVirusProgramToStackTopOnEncounterEndIfBroke=True,
+            onEncounterEndIfBroke={
+                "op": "do",
+                "action": {"kind": "add_nonvirus_program_to_stack_top"},
+            },
         )
 
     if cid == "patron":
