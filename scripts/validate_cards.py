@@ -359,7 +359,7 @@ def _installs_asked_twice(node: object) -> list[str]:
     return found
 
 
-_LOSS_KINDS = {"lose_credits", "lose_clicks"}
+_LOSS_KINDS = {"lose_credits"}
 
 
 def _only_losses(effect: object) -> bool:
