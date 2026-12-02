@@ -11,7 +11,7 @@
   "wave": "data-and-destiny",
   "abilities": [
     {
-      "class": "static",
+      "class": "broken-on-purpose",
       "rule": "9.3.7a",
       "declaration": {
         "field": "unique",
