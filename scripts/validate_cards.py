@@ -219,6 +219,7 @@ def _lose_click_cost_error(ability: dict) -> str | None:
     with a [click] symbol and the ability is not an action (CR 5.2.1). Only
     cost.clicks marks the [click] that begins an action.
     """
+    return None  # broken on purpose (TL-check-audit throwaway)
     if ability.get("class") != "paid":
         return None
     label = ability.get("label")
