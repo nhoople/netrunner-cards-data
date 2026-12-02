@@ -1,3 +1,4 @@
+x  =  1
 """Where each card data group lives. The scripts take their paths from here.
 
 `data/` holds four groups, sorted by who uses them:
