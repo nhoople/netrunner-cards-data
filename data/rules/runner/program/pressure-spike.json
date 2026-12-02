@@ -36,8 +36,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "pressure-spike-pump",
       "label": "Pump Pressure Spike +3 strength",
       "cost": {
@@ -57,16 +55,10 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": [
-        "9.3.6c",
-        "9.3.6f"
-      ],
-      "flag": [
-        "interface",
-        {
-          "threat": 4
-        }
-      ],
+      "flagRule": "9.3.6f",
+      "flag": {
+        "threat": 4
+      },
       "id": "pressure-spike-threat-pump",
       "label": "Threat 4 → 2¢: +9 strength (once per run)",
       "cost": {

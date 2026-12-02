@@ -60,12 +60,18 @@
     {
       "class": "subroutine",
       "rule": "9.3.7e",
-      "id": "boto-etr",
-      "text": "End the run.",
+      "id": "boto-trash-etr-2",
+      "text": "You may trash 1 card from HQ to end the run.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "end_the_run"
+          "kind": "may_trash_hq_then",
+          "then": {
+            "op": "do",
+            "action": {
+              "kind": "end_the_run"
+            }
+          }
         }
       }
     }

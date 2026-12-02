@@ -43,6 +43,19 @@
     {
       "class": "subroutine",
       "rule": "9.3.7e",
+      "id": "unsmiling-tag",
+      "text": "Give the Runner 1 tag.",
+      "instructions": {
+        "op": "do",
+        "action": {
+          "kind": "give_tags",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "class": "subroutine",
+      "rule": "9.3.7e",
       "id": "unsmiling-net",
       "text": "Do 2 net damage.",
       "instructions": {
@@ -56,14 +69,37 @@
     {
       "class": "subroutine",
       "rule": "9.3.7e",
-      "id": "unsmiling-tag",
-      "text": "Give the Runner 1 tag.",
+      "id": "unsmiling-draw",
+      "text": "You may draw 2 cards.",
       "instructions": {
-        "op": "do",
-        "action": {
-          "kind": "give_tags",
-          "amount": 1
-        }
+        "op": "choose",
+        "chooser": "corp",
+        "options": [
+          {
+            "id": "draw",
+            "label": "Draw 2 cards",
+            "effect": {
+              "op": "do",
+              "action": {
+                "kind": "draw",
+                "side": "corp",
+                "amount": 2
+              }
+            }
+          },
+          {
+            "id": "decline",
+            "label": "Decline",
+            "effect": {
+              "op": "do",
+              "action": {
+                "kind": "gain_credits",
+                "side": "corp",
+                "amount": 0
+              }
+            }
+          }
+        ]
       }
     }
   ]

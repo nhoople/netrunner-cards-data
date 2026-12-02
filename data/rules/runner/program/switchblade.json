@@ -69,8 +69,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "switchblade-pump",
       "label": "1¢ (stealth): +7 strength",
       "cost": {

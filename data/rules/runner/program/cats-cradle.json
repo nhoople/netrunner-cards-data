@@ -46,8 +46,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "cats-cradle-pump",
       "label": "Pump Cat's Cradle +1 strength",
       "cost": {

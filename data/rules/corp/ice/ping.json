@@ -19,10 +19,16 @@
       "rule": "9.3.7c",
       "trigger": "rez",
       "instructions": {
-        "op": "do",
-        "action": {
-          "kind": "give_tags",
-          "amount": 1
+        "op": "if",
+        "cond": {
+          "op": "source_protects_attacked_server"
+        },
+        "then": {
+          "op": "do",
+          "action": {
+            "kind": "give_tags",
+            "amount": 1
+          }
         }
       }
     },

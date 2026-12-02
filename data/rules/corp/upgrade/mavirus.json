@@ -15,25 +15,20 @@
   "influence": 1,
   "abilities": [
     {
+      "class": "static",
+      "rule": "9.3.7a",
+      "declaration": {
+        "field": "mustRevealWhenAccessedFromRd",
+        "value": true
+      }
+    },
+    {
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
       "instructions": {
         "op": "seq",
         "effects": [
-          {
-            "op": "if",
-            "cond": {
-              "op": "source_rezzed"
-            },
-            "then": {
-              "op": "do",
-              "action": {
-                "kind": "net_damage",
-                "amount": 1
-              }
-            }
-          },
           {
             "op": "choose",
             "chooser": "corp",
@@ -61,14 +56,41 @@
                 }
               }
             ]
+          },
+          {
+            "op": "if",
+            "cond": {
+              "op": "source_rezzed"
+            },
+            "then": {
+              "op": "do",
+              "action": {
+                "kind": "net_damage",
+                "amount": 1
+              }
+            }
           }
         ]
       }
     },
     {
-      "class": "conditional",
-      "rule": "9.3.7c",
-      "trigger": "trash",
+      "class": "paid",
+      "rule": "9.3.7b",
+      "id": "mavirus-purge",
+      "label": "[trash]: Purge virus counters.",
+      "cost": {
+        "trashSelf": true
+      },
+      "windows": [
+        "corp_action_paw",
+        "runner_action_paw",
+        "run_initiate_paw",
+        "approach_paw",
+        "encounter_paw",
+        "run_movement_paw",
+        "run_after_move_paw",
+        "approach_server_paw"
+      ],
       "instructions": {
         "op": "do",
         "action": {

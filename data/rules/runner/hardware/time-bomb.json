@@ -42,42 +42,37 @@
       "rule": "9.3.7c",
       "trigger": "turn_begin",
       "instructions": {
-        "op": "seq",
-        "effects": [
-          {
-            "op": "do",
-            "action": {
-              "kind": "add_power_counter",
-              "amount": 1
-            }
-          },
-          {
-            "op": "if",
-            "cond": {
-              "op": "power_counters_gte",
-              "amount": 3
+        "op": "if",
+        "cond": {
+          "op": "power_counters_gte",
+          "amount": 3
+        },
+        "then": {
+          "op": "seq",
+          "effects": [
+            {
+              "op": "do",
+              "action": {
+                "kind": "trash_self"
+              }
             },
-            "then": {
-              "op": "seq",
-              "effects": [
-                {
-                  "op": "do",
-                  "action": {
-                    "kind": "trash_self"
-                  }
-                },
-                {
-                  "op": "do",
-                  "action": {
-                    "kind": "sabotage",
-                    "amount": 3,
-                    "interactive": true
-                  }
-                }
-              ]
+            {
+              "op": "do",
+              "action": {
+                "kind": "sabotage",
+                "amount": 3,
+                "interactive": true
+              }
             }
+          ]
+        },
+        "else": {
+          "op": "do",
+          "action": {
+            "kind": "add_power_counter",
+            "amount": 1
           }
-        ]
+        }
       }
     }
   ]

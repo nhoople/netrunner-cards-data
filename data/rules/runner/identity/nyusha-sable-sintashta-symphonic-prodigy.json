@@ -34,29 +34,15 @@
       }
     },
     {
-      "class": "static",
-      "rule": "9.3.7a",
-      "declaration": {
-        "field": "onSuccessfulRunOncePerTurn",
-        "value": true
-      }
-    },
-    {
       "class": "conditional",
       "rule": "9.3.7c",
-      "trigger": "successful_run",
+      "trigger": "first_successful_mark_run_this_turn",
       "instructions": {
-        "op": "if",
-        "cond": {
-          "op": "attacking_mark"
-        },
-        "then": {
-          "op": "do",
-          "action": {
-            "kind": "gain_clicks",
-            "side": "runner",
-            "amount": 1
-          }
+        "op": "do",
+        "action": {
+          "kind": "gain_clicks",
+          "side": "runner",
+          "amount": 1
         }
       }
     }

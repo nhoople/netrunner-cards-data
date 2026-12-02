@@ -236,6 +236,37 @@ def test_access_while_installed_without_access_trigger_passes() -> None:
     assert check(mumbad, {"abilities": []}) is None
 
 
+def test_pump_flagged_as_interface_fails() -> None:
+    check = validate_cards._interface_pump_error
+    pump = {
+        "class": "paid",
+        "rule": "9.3.7b",
+        "flagRule": "9.3.6c",
+        "flag": "interface",
+        "id": "wyrm-pump",
+        "cost": {"credits": 1},
+        "instructions": {"op": "do", "action": {"kind": "pump_strength", "amount": 1}},
+    }
+    err = check(pump)
+    assert err and "interface" in err, err
+    unflagged = {k: v for k, v in pump.items() if k not in ("flag", "flagRule")}
+    assert check(unflagged) is None
+
+
+def test_interface_ability_that_does_not_pump_passes() -> None:
+    check = validate_cards._interface_pump_error
+    weaken = {
+        "class": "paid",
+        "rule": "9.3.7b",
+        "flagRule": "9.3.6c",
+        "flag": "interface",
+        "id": "wyrm-weaken",
+        "cost": {"credits": 1},
+        "instructions": {"op": "do", "action": {"kind": "weaken_ice", "amount": 1}},
+    }
+    assert check(weaken) is None
+
+
 def test_rules_files_and_word_lists_are_read_from_data_rules() -> None:
     import data_paths
 

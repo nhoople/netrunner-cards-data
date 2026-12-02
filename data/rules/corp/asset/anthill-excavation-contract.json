@@ -27,6 +27,14 @@
       }
     },
     {
+      "class": "static",
+      "rule": "9.3.7a",
+      "declaration": {
+        "field": "trashWhenHostedCreditsEmpty",
+        "value": true
+      }
+    },
+    {
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",

@@ -113,6 +113,10 @@ def check_abilities(path: Path, raw: dict) -> int:
         if self_break_err:
             print(f"{where}: {self_break_err}")
             errors += 1
+        pump_err = _interface_pump_error(ability)
+        if pump_err:
+            print(f"{where}: {pump_err}")
+            errors += 1
         if kind == "paid" and not ability.get("instructions"):
             print(f"{where}: a paid ability needs instructions")
             errors += 1
@@ -273,6 +277,39 @@ def _ice_self_break_error(raw: dict, ability: dict) -> str | None:
         return (
             "a break on ice is used and paid for by the Runner; "
             "set usableByRunnerOnSelfIce (CR 1.2.1, 6.5.4)"
+        )
+    return None
+
+
+PUMP_KINDS = frozenset(
+    {
+        "pump_strength",
+        "pump_blackat_strength",
+        "spend_x_pump",
+        "spend_pump_and_break",
+        "spend_mkultra_pump_and_break",
+        "spend_x_pump_and_break",
+    }
+)
+
+
+def _interface_pump_error(ability: dict) -> str | None:
+    """An icebreaker's strength pump is not an interface ability.
+
+    The "interface" flag marks only the abilities printed after "Interface ->"
+    (CR 3.9.5e), and the engine checks strength before those (CR 3.9.5g). A
+    pump printed without the flag must be usable below the ice's strength, so
+    a paid ability that raises a breaker's strength carries no interface flag.
+    """
+    if ability.get("class") != "paid":
+        return None
+    flags = _flag_list(ability.get("flag")) or []
+    if "interface" not in flags:
+        return None
+    if _effect_kinds(ability.get("instructions")) & PUMP_KINDS:
+        return (
+            "a strength pump is not an interface ability; remove the "
+            "interface flag (CR 3.9.5e, 3.9.5g)"
         )
     return None
 

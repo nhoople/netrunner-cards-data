@@ -43,8 +43,6 @@
     {
       "class": "paid",
       "rule": "9.3.7b",
-      "flagRule": "9.3.6c",
-      "flag": "interface",
       "id": "mkultra-pump-break",
       "label": "3¢: +2 strength. Then, if this can interface with the sentry, break up to 2 subroutines",
       "cost": {
