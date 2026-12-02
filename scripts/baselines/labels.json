@@ -1,14 +1,11 @@
 {
   "_comment": "Shrink-only baseline for scripts/check_labels.py (CR audit tool 1.4). Regenerate with `python3 scripts/check_labels.py --write`; never add entries by hand.",
   "counts": {
-    "unlabelled": 921,
+    "unlabelled": 920,
     "drift": 389,
     "unsupported": 0
   },
   "unlabelled": {
-    "24-7-news-cycle": [
-      "1:play"
-    ],
     "a-teia-ip-recovery": [
       "1:conditional"
     ],
