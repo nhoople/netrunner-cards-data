@@ -9,7 +9,11 @@ jobs:
   validate:
     runs-on: ubuntu-24.04
     steps:
+      # Full history and tags, for the release tag check.
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          fetch-tags: true
       - uses: actions/setup-python@v7
         with:
           python-version-file: ".python-version"
@@ -27,5 +31,12 @@ jobs:
         run: python3 tests/test_check_labels.py
       - name: Check README layout map
         run: python3 tests/test_layout_map.py
+      - name: Check the release tag check
+        run: python3 tests/test_check_release_tags.py
+      # Every v* tag points at a commit master contains (scripts/check_release_tags.py).
+      - name: Every release tag is on master
+        run: |
+          git fetch --quiet origin master
+          python3 scripts/check_release_tags.py --branch origin/master
       - name: Check printed-text label baseline
         run: python3 scripts/check_labels.py --report
