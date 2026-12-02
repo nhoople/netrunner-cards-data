@@ -65,7 +65,7 @@ def load_pin() -> dict:
 
 def our_id(nsg_card_id: str) -> str:
     """The corpus title id for a catalog card id."""
-    return OUR_ID_EXCEPTIONS.get(nsg_card_id, nsg_card_id.replace("_", "-"))
+    return OUR_ID_EXCEPTIONS.get(nsg_card_id, nsg_card_id)
 
 
 def nsg_id(our_card_id: str) -> str:
