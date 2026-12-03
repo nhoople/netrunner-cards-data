@@ -559,12 +559,15 @@ def check_rulings(card_ids: dict[str, Path]) -> int:
             if ruling.get("rulesTeamVerified") is not True:
                 print(f"{where}: rulesTeamVerified is not true")
                 errors += 1
-            has_text = isinstance(ruling.get("text"), str) and ruling["text"]
-            has_question = (
+            has_text = bool(isinstance(ruling.get("text"), str) and ruling["text"])
+            has_question = bool(
                 isinstance(ruling.get("question"), str) and ruling["question"]
             )
-            has_answer = isinstance(ruling.get("answer"), str) and ruling["answer"]
-            if has_text == (has_question or has_answer):
+            has_answer = bool(
+                isinstance(ruling.get("answer"), str) and ruling["answer"]
+            )
+            # Text alone, or a question with its answer: never both, never half.
+            if has_text == (has_question or has_answer) or (has_question != has_answer):
                 print(f"{where}: needs text, or a question and an answer")
                 errors += 1
             allowed = {"dateUpdate", "rulesTeamVerified", "text", "question", "answer"}
