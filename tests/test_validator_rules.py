@@ -262,7 +262,7 @@ def test_a_play_gate_on_a_used_card_fails_through_check_abilities() -> None:
     gate = ability(
         "static", declaration={"field": "playRequiresSuccessfulHqRunThisTurn"}
     )
-    fails_once(abilities(gate, ability("paid"), card_type="hardware"), "card.json: ")
+    fails_once(abilities(gate, ability("paid"), card_type="hardware"), "paid abilities")
 
 
 # --- data directories -----------------------------------------------------
@@ -550,13 +550,14 @@ SUBTYPES = {"code-gate"}
 
 
 def legality(
-    wave_list: dict | None = None, subtypes: set[str] | None = SUBTYPES, **changes
+    wave_list: dict | None = None,
+    subtypes: set[str] | None = SUBTYPES,
+    files: dict[str, object] | None = None,
 ) -> tuple[int, str]:
-    """The good tree with whole files replaced (a key of None removes one)."""
-    files = copy.deepcopy(LEGAL)
-    for key, value in changes.items():
-        files[key.replace("__", "/").replace("_", "-") + ".json"] = value
-    with data_tree(files):
+    """The good tree with whole files replaced, by path under the data tree."""
+    tree = copy.deepcopy(LEGAL)
+    tree.update(files or {})
+    with data_tree(tree):
         return run(
             validate_cards.check_legality, CARD_IDS, wave_list or waves(), subtypes
         )
@@ -586,14 +587,18 @@ def test_a_missing_card_pool_folder_fails() -> None:
 
 def test_a_card_pool_whose_id_is_not_its_file_name_fails() -> None:
     fails_once(
-        legality(card_pools__standard={"id": "startup", "waves": ["core"]}),
+        legality(
+            files={"card-pools/standard.json": {"id": "startup", "waves": ["core"]}}
+        ),
         "card-pools/standard.json: id != filename",
     )
 
 
 def test_a_card_pool_naming_a_wave_outside_the_corpus_fails() -> None:
     fails_once(
-        legality(card_pools__standard={"id": "standard", "waves": ["genesis"]}),
+        legality(
+            files={"card-pools/standard.json": {"id": "standard", "waves": ["genesis"]}}
+        ),
         "wave 'genesis' is not in the corpus",
     )
 
@@ -609,30 +614,38 @@ def test_a_missing_restrictions_folder_fails() -> None:
 
 def test_a_restriction_whose_id_is_not_its_file_name_fails() -> None:
     fails_once(
-        legality(restrictions__ban=restriction(id="mwl")),
+        legality(files={"restrictions/ban.json": restriction(id="mwl")}),
         "restrictions/ban.json: id != filename",
     )
 
 
 def test_restriction_subtypes_that_are_not_grouped_lists_fail() -> None:
     fails_once(
-        legality(restrictions__ban=restriction(subtypes=["code-gate"])),
+        legality(files={"restrictions/ban.json": restriction(subtypes=["code-gate"])}),
         "subtypes must be an object of name lists",
     )
 
 
 def test_a_restriction_naming_an_unknown_subtype_fails() -> None:
     fails_once(
-        legality(restrictions__ban=restriction(subtypes={"banned": ["gate"]})),
+        legality(
+            files={"restrictions/ban.json": restriction(subtypes={"banned": ["gate"]})}
+        ),
         "subtype 'gate' is not in subtypes.json",
     )
-    passes(legality(restrictions__ban=restriction(subtypes=["x"]), subtypes=None))
+    passes(
+        legality(
+            files={"restrictions/ban.json": restriction(subtypes=["x"])}, subtypes=None
+        )
+    )
 
 
 def test_a_banned_or_restricted_card_with_no_rules_file_fails() -> None:
     for field in ("banned", "restricted"):
         fails_once(
-            legality(restrictions__ban=restriction(**{field: ["hedge-fund"]})),
+            legality(
+                files={"restrictions/ban.json": restriction(**{field: ["hedge-fund"]})}
+            ),
             f"{field} card 'hedge-fund' has no rules file",
         )
 
@@ -640,7 +653,9 @@ def test_a_banned_or_restricted_card_with_no_rules_file_fails() -> None:
 def test_restriction_points_that_are_not_grouped_lists_fail() -> None:
     for field in ("points", "globalPenalty", "universalFactionCost"):
         fails_once(
-            legality(restrictions__ban=restriction(**{field: ["sure-gamble"]})),
+            legality(
+                files={"restrictions/ban.json": restriction(**{field: ["sure-gamble"]})}
+            ),
             f"{field} must be an object",
         )
 
@@ -648,7 +663,13 @@ def test_restriction_points_that_are_not_grouped_lists_fail() -> None:
 def test_restriction_points_on_a_card_with_no_rules_file_fail() -> None:
     for field in ("points", "globalPenalty", "universalFactionCost"):
         fails_once(
-            legality(restrictions__ban=restriction(**{field: {"1": ["hedge-fund"]}})),
+            legality(
+                files={
+                    "restrictions/ban.json": restriction(
+                        **{field: {"1": ["hedge-fund"]}}
+                    )
+                }
+            ),
             f"{field} card 'hedge-fund' has no rules file",
         )
 
@@ -664,7 +685,11 @@ def test_a_missing_formats_folder_fails() -> None:
 
 def test_a_format_whose_id_is_not_its_file_name_fails() -> None:
     fails_once(
-        legality(formats__standard=merged("formats/standard.json", id="startup")),
+        legality(
+            files={
+                "formats/standard.json": merged("formats/standard.json", id="startup")
+            }
+        ),
         "formats/standard.json: id != filename",
     )
 
@@ -673,7 +698,11 @@ def test_a_format_snapshot_naming_a_missing_card_pool_fails() -> None:
     snapshot = {"cardPoolId": "startup", "restrictionId": "ban"}
     fails_once(
         legality(
-            formats__standard=merged("formats/standard.json", snapshots=[snapshot])
+            files={
+                "formats/standard.json": merged(
+                    "formats/standard.json", snapshots=[snapshot]
+                )
+            }
         ),
         "card pool 'startup' is missing",
     )
@@ -683,14 +712,22 @@ def test_a_format_snapshot_naming_a_missing_restriction_fails() -> None:
     snapshot = {"cardPoolId": "standard", "restrictionId": "mwl"}
     fails_once(
         legality(
-            formats__standard=merged("formats/standard.json", snapshots=[snapshot])
+            files={
+                "formats/standard.json": merged(
+                    "formats/standard.json", snapshots=[snapshot]
+                )
+            }
         ),
         "restriction 'mwl' is missing",
     )
     snapshot = {"cardPoolId": "standard"}
     passes(
         legality(
-            formats__standard=merged("formats/standard.json", snapshots=[snapshot])
+            files={
+                "formats/standard.json": merged(
+                    "formats/standard.json", snapshots=[snapshot]
+                )
+            }
         )
     )
 
@@ -706,7 +743,7 @@ def test_a_missing_rotations_file_fails() -> None:
 
 def test_a_rotation_naming_a_wave_outside_the_corpus_fails() -> None:
     fails_once(
-        legality(rotations=[{"waves": ["genesis"]}]),
+        legality(files={"rotations.json": [{"waves": ["genesis"]}]}),
         "rotations.json: wave 'genesis' is not in the corpus",
     )
 
