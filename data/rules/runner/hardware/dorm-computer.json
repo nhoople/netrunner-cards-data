@@ -33,7 +33,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_run_server",
+          "kind": "run_server",
           "servers": "any",
           "preventAllTagsThisRun": true
         }
