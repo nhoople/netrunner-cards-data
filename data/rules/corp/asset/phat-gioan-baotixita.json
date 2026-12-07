@@ -38,6 +38,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_agenda_scored_or_stolen_this_turn",
+      "label": "The first time each turn an agenda is scored or stolen, you may remove up to 2 hosted power counters. Do 1 net damage plus 1 net damage for each power counter removed this way.",
       "instructions": {
         "op": "do",
         "action": {

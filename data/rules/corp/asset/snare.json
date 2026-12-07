@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset anywhere except in Archives, you may pay 4[credit]. If you do, give the Runner 1 tag and do 3 net damage.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

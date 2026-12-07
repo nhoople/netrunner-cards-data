@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, take 1 tag and the Corp loses 3[credit]. Gain 2[credit] for each credit lost this way.",
       "instructions": {
         "op": "seq",
         "effects": [

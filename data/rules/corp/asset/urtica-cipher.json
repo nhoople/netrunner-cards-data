@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset while it is installed, do 2 net damage plus 1 net damage for each hosted advancement counter.",
       "instructions": {
         "op": "do",
         "action": {

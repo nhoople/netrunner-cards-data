@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install Net-Ready Eyes, suffer 2 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

@@ -38,6 +38,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching HQ, you may force the Corp to lose up to 5[credit], then you gain 1[credit] for each credit lost.",
       "instructions": {
         "op": "do",
         "action": {

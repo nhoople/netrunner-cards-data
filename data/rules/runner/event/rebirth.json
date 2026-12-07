@@ -29,6 +29,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Switch your identity with another identity from the same faction. Remove Rebirth from the game instead of trashing it.",
       "instructions": {
         "op": "do",
         "action": {

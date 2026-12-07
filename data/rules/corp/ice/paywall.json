@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "When the Runner encounters this ice, they lose 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

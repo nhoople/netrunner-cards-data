@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_begin",
+      "label": "When the Runner's turn begins, Trace[1]. If successful, do 1 meat damage if the Runner is tagged; otherwise, give the Runner 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

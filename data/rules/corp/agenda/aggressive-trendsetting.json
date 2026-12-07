@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_corp_card_trash_each_turn",
+      "label": "The first time the Runner trashes an installed Corp card during each of their turns, they may spend [click]. If they do not, you get +1 allotted [click] for your next turn.",
       "instructions": {
         "op": "do",
         "action": {

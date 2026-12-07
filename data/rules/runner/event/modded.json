@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install a program or piece of hardware, lowering the install cost by 3.",
       "instructions": {
         "op": "do",
         "action": {

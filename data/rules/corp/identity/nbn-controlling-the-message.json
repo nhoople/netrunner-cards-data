@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_installed_corp_card_trash_each_turn",
+      "label": "The first time the Runner trashes an installed Corp card each turn, you may trace[4]. If successful, give the Runner 1 tag (cannot be avoided).",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

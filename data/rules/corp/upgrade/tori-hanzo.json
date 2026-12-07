@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_net_damage_this_run_on_server",
+      "label": "[interrupt] → The first time you would do 1 or more net damage during each run against this server, instead you may pay 2[credit] to do 1 core damage.",
       "instructions": {
         "op": "do",
         "action": {

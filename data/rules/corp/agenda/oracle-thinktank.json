@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "steal",
+      "label": "When the Runner steals this agenda, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

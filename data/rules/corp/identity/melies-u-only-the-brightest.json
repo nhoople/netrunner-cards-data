@@ -50,6 +50,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "discard_phase_end",
+      "label": "When your discard phase ends, secretly set your identity to any copy of Méliès U: Only the Brightest.",
       "instructions": {
         "op": "do",
         "action": {
@@ -110,6 +111,7 @@
       "rule": "9.3.7c",
       "trigger": "runner_discard_phase_end",
       "host": "identityFlippedHooks",
+      "label": "When the Runner’s discard phase ends, flip this identity.",
       "instructions": {
         "op": "do",
         "action": {

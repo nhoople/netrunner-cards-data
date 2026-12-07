@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset, they must either take 2 tags or add this asset to their score area as an agenda worth -1 agenda point.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

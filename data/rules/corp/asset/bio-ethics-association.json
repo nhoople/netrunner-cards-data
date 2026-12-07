@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, do 1 net damage if there is no ice protecting this server.",
       "instructions": {
         "op": "if",
         "cond": {

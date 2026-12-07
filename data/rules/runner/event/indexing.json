@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching R&D, you may look at the top 5 cards of R&D and arrange them in any order.",
       "instructions": {
         "op": "do",
         "action": {

@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do X net damage, where X is equal to the sum of the printed agenda points on agendas you scored this turn.",
       "instructions": {
         "op": "do",
         "action": {

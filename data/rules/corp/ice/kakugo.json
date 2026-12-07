@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "pass",
+      "label": "When the Runner passes Kakugo, do 1 net damage.",
       "instructions": {
         "op": "do",
         "action": {

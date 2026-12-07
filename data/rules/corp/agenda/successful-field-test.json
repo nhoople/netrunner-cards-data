@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Successful Field Test, install any number of cards from HQ, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

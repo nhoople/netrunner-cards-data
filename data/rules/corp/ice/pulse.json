@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice during a run against this server, the Runner loses [click].",
       "instructions": {
         "op": "if",
         "cond": {

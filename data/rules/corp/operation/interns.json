@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install a non-operation card from Archives or HQ, ignoring the install cost.",
       "instructions": {
         "op": "do",
         "action": {

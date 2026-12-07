@@ -43,6 +43,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this program, suffer 1 core damage.",
       "instructions": {
         "op": "do",
         "action": {

@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Whenever the Runner makes a successful run on this server, do 1 net damage.",
       "instructions": {
         "op": "do",
         "action": {

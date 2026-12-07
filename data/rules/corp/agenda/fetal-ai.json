@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this agenda anywhere except in Archives, do 2 net damage.",
       "instructions": {
         "op": "do",
         "action": {

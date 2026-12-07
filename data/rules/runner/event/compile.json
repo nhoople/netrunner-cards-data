@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "first_encounter_this_run",
       "host": "runEvent",
+      "label": "The first time you encounter a piece of ice during this run, you may search your stack or heap for a program and install it, ignoring all costs.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",
@@ -62,6 +63,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "When the run ends, add that program to the bottom of your stack if it is still installed.",
       "instructions": {
         "op": "do",
         "action": {

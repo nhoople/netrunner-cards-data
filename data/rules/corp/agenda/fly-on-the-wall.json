@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Fly on the Wall, give the Runner 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

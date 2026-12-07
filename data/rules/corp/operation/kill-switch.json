@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_accessed_or_scored",
+      "label": "Whenever an agenda is accessed or scored, Trace[3]. If successful, do 1 core damage.",
       "instructions": {
         "op": "do",
         "action": {

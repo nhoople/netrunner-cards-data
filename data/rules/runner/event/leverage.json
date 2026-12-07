@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "The Corp may take 2 bad publicity. If they do not, whenever you would take damage until your next turn begins, prevent all of that damage.",
       "instructions": {
         "op": "do",
         "action": {

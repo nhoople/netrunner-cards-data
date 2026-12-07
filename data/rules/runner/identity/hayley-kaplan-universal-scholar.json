@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_install_each_turn",
+      "label": "The first time you install a card each turn, you may install another card of the same type from your grip (paying its install cost).",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

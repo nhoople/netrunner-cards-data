@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "spend_credits_outside_pool_during_run_once_per_turn",
+      "label": "Once per turn → When the Runner spends credits from outside their credit pool during a run against this server, you may do 4 meat damage.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

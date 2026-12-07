@@ -48,6 +48,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Whenever you make a successful run, if your [mu] is full, you may flip this identity and gain 1[credit].",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

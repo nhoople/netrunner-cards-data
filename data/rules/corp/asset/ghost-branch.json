@@ -27,6 +27,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses Ghost Branch, you may give the Runner 1 tag for each advancement token on Ghost Branch.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

@@ -33,6 +33,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "You may install 1 card from HQ. The Runner gets −1 allotted [click] for their next turn. Threat 3 → You may pay 2[credit]. If you do, the Runner gets −1 allotted [click] for their next turn. (This ability is active if any player has 3 or more agenda points.)",
       "instructions": {
         "op": "seq",
         "effects": [

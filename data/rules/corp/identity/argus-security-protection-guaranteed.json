@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_stolen",
+      "label": "Whenever the Runner steals an agenda, they must take 1 tag or suffer 2 meat damage.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

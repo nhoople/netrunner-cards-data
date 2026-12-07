@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "remove_tags",
+      "label": "The first time each turn a tag is removed, you may reveal and install 1 card from HQ, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

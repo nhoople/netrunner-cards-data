@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "finish_access_rd_once_per_turn",
+      "label": "Once per turn → When you finish accessing a card in R&D, you may add that card to the bottom of R&D. If you do, take 1 tag.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

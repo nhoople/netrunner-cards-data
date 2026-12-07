@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Priority Requisition, you may rez a piece of ice ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

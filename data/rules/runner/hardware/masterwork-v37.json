@@ -46,6 +46,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "run_begin",
+      "label": "Whenever a run begins, you may install 1 piece of hardware from your grip, paying 1[credit] more.",
       "instructions": {
         "op": "do",
         "action": {

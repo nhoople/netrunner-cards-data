@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice during a run against this server, give the Runner 1 tag.",
       "instructions": {
         "op": "if",
         "cond": {

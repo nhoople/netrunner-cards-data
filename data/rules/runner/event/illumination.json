@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, install up to 3 cards from your grip (one at a time), paying 1[credit] less for each.",
       "instructions": {
         "op": "seq",
         "effects": [

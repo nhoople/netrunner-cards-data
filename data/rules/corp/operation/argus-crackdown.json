@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Whenever the Runner makes a successful run on a server protected by ice, do 2 meat damage.",
       "instructions": {
         "op": "if",
         "cond": {

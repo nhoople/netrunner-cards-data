@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_remote_install_this_turn",
+      "label": "The first time each turn you install a card in the root of or protecting a remote server, you may install 1 card from HQ in the root of or protecting another remote server, ignoring all costs. You cannot score the second card this turn.",
       "instructions": {
         "op": "do",
         "action": {

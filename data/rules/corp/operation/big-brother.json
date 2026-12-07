@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Give the Runner 2 tags.",
       "instructions": {
         "op": "do",
         "action": {

@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset, they lose 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

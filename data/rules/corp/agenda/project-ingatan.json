@@ -29,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "discard_phase_end",
+      "label": "When your discard phase ends, you may remove 1 hosted agenda counter to install 1 card from Archives, ignoring all costs.",
       "instructions": {
         "op": "if",
         "cond": {

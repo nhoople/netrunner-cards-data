@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do 2 meat damage for each tag the Runner has.",
       "instructions": {
         "op": "do",
         "action": {

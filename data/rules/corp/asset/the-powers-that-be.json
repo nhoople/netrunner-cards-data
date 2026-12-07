@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever you score an agenda, you may install 1 card from HQ or Archives, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, you may install and rez 1 asset or upgrade from HQ or Archives, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

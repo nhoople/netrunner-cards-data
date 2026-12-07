@@ -32,6 +32,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install and rez (paying all costs) X advertisements from Archives and/or HQ, if able.",
       "instructions": {
         "op": "do",
         "action": {

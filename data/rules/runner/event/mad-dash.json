@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "When that run ends, if you stole an agenda during that run, add this event to your score area as an agenda worth 1 agenda point. Otherwise, suffer 1 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

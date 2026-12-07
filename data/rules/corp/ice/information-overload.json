@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "When the Runner encounters this ice, Trace[1]. If successful, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

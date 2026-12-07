@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "unsuccessful_run_on_this_server",
+      "label": "Whenever the Runner makes an unsuccessful run on this server, do 1 net damage.",
       "instructions": {
         "op": "do",
         "action": {

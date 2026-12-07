@@ -51,6 +51,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_trace_during_run",
+      "label": "Whenever there is a successful trace during a run, suffer 1 core damage.",
       "instructions": {
         "op": "do",
         "action": {

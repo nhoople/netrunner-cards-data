@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, for each time you passed ice this run, resolve 1 of the following that you have not yet resolved this run: Gain 4[credit]. Search your stack for a program. Install it. (Shuffle your stack after searching it.) Charge 1 of your installed cards. (Add 1 power counter to a card that already has one.)",
       "instructions": {
         "op": "do",
         "action": {

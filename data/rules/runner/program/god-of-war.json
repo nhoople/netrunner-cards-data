@@ -21,6 +21,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may take 1 tag to place 2 virus counters on this program.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

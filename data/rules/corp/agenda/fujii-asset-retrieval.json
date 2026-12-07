@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When this agenda is scored or stolen, do 2 net damage.",
       "instructions": {
         "op": "do",
         "action": {
@@ -30,6 +31,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "steal",
+      "label": "When this agenda is scored or stolen, do 2 net damage.",
       "instructions": {
         "op": "do",
         "action": {

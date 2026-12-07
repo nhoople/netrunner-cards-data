@@ -40,6 +40,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "trash",
+      "label": "When the Runner trashes this asset, you may install 1 card from HQ, ignoring all costs. You cannot install that card in the root of this server.",
       "instructions": {
         "op": "do",
         "action": {

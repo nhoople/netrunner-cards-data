@@ -33,6 +33,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do 4 meat damage unless the Runner pays 8[credit].",
       "instructions": {
         "op": "do",
         "action": {

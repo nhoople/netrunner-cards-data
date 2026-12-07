@@ -49,6 +49,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, take 1 tag and access 1 additional card when you breach HQ.",
       "instructions": {
         "op": "do",
         "action": {

@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[3].",
       "instructions": {
         "op": "do",
         "action": {

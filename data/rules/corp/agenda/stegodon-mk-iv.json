@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_run_begin_this_turn",
+      "label": "Once per turn → When a run begins, you may derez 1 piece of ice not protecting the attacked server to gain 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

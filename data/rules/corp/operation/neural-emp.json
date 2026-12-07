@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do 1 net damage.",
       "instructions": {
         "op": "do",
         "action": {

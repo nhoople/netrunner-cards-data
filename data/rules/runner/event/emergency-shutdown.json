@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Derez 1 installed piece of ice.",
       "instructions": {
         "op": "do",
         "action": {

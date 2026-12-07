@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain [click][click][click] and suffer 1 core damage. This damage cannot be prevented.",
       "instructions": {
         "op": "seq",
         "effects": [

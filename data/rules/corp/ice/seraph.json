@@ -29,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "When the Runner encounters this ice, they lose 3[credit] unless they suffer 2 net damage or take 1 tag.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

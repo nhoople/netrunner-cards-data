@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access_faceup_installed_agenda",
+      "label": "Whenever the Runner accesses a faceup installed agenda, do 2 meat damage and give the Runner 1 tag.",
       "instructions": {
         "op": "seq",
         "effects": [

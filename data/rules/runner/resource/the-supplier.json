@@ -51,6 +51,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may install a hosted card, lowering the install cost by 2.",
       "instructions": {
         "op": "do",
         "action": {

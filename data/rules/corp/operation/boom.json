@@ -34,6 +34,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Do 7 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

@@ -37,6 +37,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching that server, trash all cards installed in the root of that server.",
       "instructions": {
         "op": "do",
         "action": {

@@ -45,6 +45,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "trash",
+      "label": "When this resource is trashed, suffer 3 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

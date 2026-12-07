@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_stolen",
+      "label": "Whenever the Runner steals an agenda, do 1 core damage unless they spend [click] and 2[credit].",
       "instructions": {
         "op": "do",
         "action": {

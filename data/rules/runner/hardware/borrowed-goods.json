@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this hardware, if you are not tagged, take 1 tag.",
       "instructions": {
         "op": "if",
         "cond": {
