@@ -152,7 +152,7 @@ def map_card(c: dict) -> dict | None:
             playAdditionalClick=True,
             runEvent={
                 "servers": "any",
-                "iceRezAdditionalCostEqualsPrintedRezCost": True,
+                "iceRezAdditionalCostEqualsRezCost": True,
             },
         )
 

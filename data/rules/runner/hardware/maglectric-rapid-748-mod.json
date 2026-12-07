@@ -50,7 +50,7 @@
                   {
                     "op": "do",
                     "action": {
-                      "kind": "may_derez_installed"
+                      "kind": "derez_installed"
                     }
                   }
                 ]

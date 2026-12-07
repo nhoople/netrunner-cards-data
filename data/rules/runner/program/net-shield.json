@@ -39,7 +39,8 @@
       },
       "requirePendingDamageTypes": [
         "net"
-      ]
+      ],
+      "onlyFirstDamageWouldThisTurn": "net"
     }
   ]
 }

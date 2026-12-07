@@ -19,14 +19,6 @@
       "class": "static",
       "rule": "9.3.7a",
       "declaration": {
-        "field": "installOnIce",
-        "value": true
-      }
-    },
-    {
-      "class": "static",
-      "rule": "9.3.7a",
-      "declaration": {
         "field": "hostStrengthModifier",
         "value": -2
       }

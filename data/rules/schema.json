@@ -74,9 +74,13 @@
           "type": "integer",
           "minimum": 0
         },
-        "iceRezAdditionalCostEqualsPrintedRezCost": {
+        "iceRezAdditionalCostEqualsRezCost": {
           "type": "boolean",
-          "description": "During this run, Corp pays additional rez cost equal to each ice's printed rez cost (Running Interference)."
+          "description": "During this run, Corp pays an additional rez cost equal to each ice's rez cost as quoted, with its modifiers (Running Interference, CR 1.16.2a)."
+        },
+        "successNotTiedToServers": {
+          "type": "boolean",
+          "description": "Its hosted successful-run ability is a 'when that run is successful' ability, not an 'If successful' one, so it is not tied to the servers the run could be made against (Light the Fire!, CR 6.7.4a)."
         },
         "placeEventCredits": {
           "type": "integer",
@@ -659,6 +663,15 @@
               "trashSelf": {
                 "type": "boolean"
               },
+              "creditsX": {
+                "type": "boolean",
+                "description": "X credits, X chosen as the cost is paid (Recon Drone). CR 1.16.1."
+              },
+              "addHostedCardsToHq": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Add this many hosted cards to HQ as a cost (Detente). CR 1.16.1."
+              },
               "rfgSelf": {
                 "type": "boolean",
                 "description": "Remove this card from the game as a cost (The Back). Engine snapshots hosted counters before RFG."
@@ -804,6 +817,25 @@
             "type": "boolean",
             "description": "Interrupt usable only during the first time this turn the Runner would take tags or suffer net damage (No One Home; CR 9.3.2b)."
           },
+          "onlyFirstDamageWouldThisTurn": {
+            "type": "string",
+            "enum": ["net", "meat", "core"],
+            "description": "Interrupt usable only during the first time this turn the Runner would suffer damage of this type (Net Shield net, Muresh Bodysuit meat; CR 9.9.5a)."
+          },
+          "mandatoryInterrupt": {
+            "type": "boolean",
+            "description": "The interrupt is not optional: it resolves when its condition is met (Muresh Bodysuit, no 'may'). CR 9.6.2."
+          },
+          "requirePendingTrashCardTypes": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" },
+            "description": "Trash prevention legal only while the card about to be trashed has one of these types (Fall Guy: resource)."
+          },
+          "requirePendingTrashAnotherCard": {
+            "type": "boolean",
+            "description": "Trash prevention legal only for a card other than this one (Fall Guy: 'another installed resource')."
+          },
           "effect": {
             "type": "object"
           },
@@ -891,6 +923,10 @@
             "type": "string",
             "description": "Encountered ice must have this subtype (e.g. Abagnale bypass)."
           },
+          "requireEncounteredIceRezzed": {
+            "type": "boolean",
+            "description": "The piece of ice being encountered must be rezzed (Datasucker). CR 8.1.1."
+          },
           "forbidEncounterSubtype": {
             "type": "string",
             "description": "Encountered ice must NOT have this subtype (Physarum)."
@@ -967,7 +1003,15 @@
       "$ref": "#/$defs/startsRunSpec"
     },
     "installOnIce": {
-      "type": "boolean"
+      "oneOf": [
+        { "type": "boolean" },
+        { "type": "string", "enum": ["rezzed"] }
+      ],
+      "description": "Install only on a piece of ice; \"rezzed\": only on a rezzed piece of ice (Egret, Parasite). CR 1.13.6c."
+    },
+    "installOnIcebreaker": {
+      "type": "boolean",
+      "description": "Install only on an icebreaker (The Personal Touch, Adjusted Matrix). CR 1.13.6c."
     },
     "hostStrengthModifier": {
       "type": "integer",
@@ -1382,19 +1426,19 @@
       },
       "description": "Scored: on run begin may spend agenda counter to rez up to N ice protecting attacked (Lightning Laboratory)."
     },
-    "onCorpTurnEndDerezUpToIceProtectingLightningServer": {
+    "derezIceProtectingServerWhenTurnEnds": {
       "type": "object",
       "required": [
-        "maxIce"
+        "count"
       ],
       "additionalProperties": false,
       "properties": {
-        "maxIce": {
+        "count": {
           "type": "integer",
           "minimum": 1
         }
       },
-      "description": "Scored: Corp turn end derez up to N ice protecting Lightning's remembered server."
+      "description": "Scored: when the turn its run-begin ability was used ends, derez exactly this many ice protecting that server, or every rezzed one if fewer (Lightning Laboratory, CR 8.1.3)."
     },
     "oncePerTurnOnRezIceProtectingThisServerDuringRun": {
       "type": "object",
@@ -1447,6 +1491,10 @@
     "rezOnlyDuringCorpTurn": {
       "type": "boolean",
       "description": "May only rez this card during the Corp's turn (Front Company)."
+    },
+    "rezOnlyDuringCorpActionPhase": {
+      "type": "boolean",
+      "description": "Rez only during your action phase (Daily Quest). CR 5.6.1b."
     },
     "firstRunCannotTargetRemote": {
       "type": "boolean",
@@ -1875,10 +1923,12 @@
       "type": "object",
       "description": "Effect IR the first time each turn an agenda is scored or stolen while this card is rezzed (Phật Gioan Baotixita)."
     },
-    "rezCostCreditDiscountOnForfeitAgenda": {
-      "type": "integer",
-      "minimum": 0,
-      "description": "Optional: forfeit 1 agenda when rezzing to reduce rez cost by this many credits (Biawak)."
+    "rezForfeitAgendaPays": {
+      "oneOf": [
+        { "type": "integer", "minimum": 1 },
+        { "type": "string", "enum": ["all"] }
+      ],
+      "description": "Forfeit 1 agenda to pay N credits of the rez cost (Biawak), or \"all\" for 'instead of paying its rez cost' (Tithonium). CR 1.16.2e."
     },
     "onHostedCreditsGte": {
       "type": "object",

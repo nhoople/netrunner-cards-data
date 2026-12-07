@@ -20,7 +20,8 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_ignore_costs"
+          "kind": "may_install_from_hq_ignore_costs",
+          "reveal": true
         }
       }
     },

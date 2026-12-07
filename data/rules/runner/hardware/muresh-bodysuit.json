@@ -41,7 +41,9 @@
       },
       "requirePendingDamageTypes": [
         "meat"
-      ]
+      ],
+      "onlyFirstDamageWouldThisTurn": "meat",
+      "mandatoryInterrupt": true
     }
   ]
 }

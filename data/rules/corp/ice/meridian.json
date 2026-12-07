@@ -54,7 +54,8 @@
                     "kind": "end_the_run"
                   }
                 }
-              ]
+              ],
+              "oneInstruction": true
             }
           }
         ]

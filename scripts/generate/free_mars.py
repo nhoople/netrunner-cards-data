@@ -381,7 +381,7 @@ def map_card(c: dict) -> dict | None:
         return base(
             c,
             subtypes=["barrier", "destroyer"],
-            rezCostCreditDiscountOnForfeitAgenda=c.get("cost", 9),
+            rezForfeitAgendaPays="all",
             cannotHostCards=True,
             subroutines=[
                 {

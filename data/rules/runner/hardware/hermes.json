@@ -36,9 +36,9 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "draw",
-          "side": "corp",
-          "amount": 1
+          "kind": "add_installed_to_hq",
+          "chooser": "runner",
+          "unrezzed": true
         }
       }
     }

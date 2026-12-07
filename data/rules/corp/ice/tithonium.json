@@ -19,8 +19,8 @@
       "class": "static",
       "rule": "9.3.7a",
       "declaration": {
-        "field": "rezCostCreditDiscountOnForfeitAgenda",
-        "value": 9
+        "field": "rezForfeitAgendaPays",
+        "value": "all"
       }
     },
     {

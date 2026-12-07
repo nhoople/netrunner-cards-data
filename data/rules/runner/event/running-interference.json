@@ -29,7 +29,7 @@
         "field": "runEvent",
         "value": {
           "servers": "any",
-          "iceRezAdditionalCostEqualsPrintedRezCost": true
+          "iceRezAdditionalCostEqualsRezCost": true
         }
       }
     }

@@ -36,7 +36,8 @@
       },
       "startsRun": {
         "servers": "remote",
-        "blankAttackedServerRoot": true
+        "blankAttackedServerRoot": true,
+        "successNotTiedToServers": true
       }
     },
     {

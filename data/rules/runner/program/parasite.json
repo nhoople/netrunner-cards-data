@@ -20,7 +20,7 @@
       "rule": "9.3.7a",
       "declaration": {
         "field": "installOnIce",
-        "value": true
+        "value": "rezzed"
       }
     },
     {

@@ -69,7 +69,8 @@
       "id": "detente-return-access",
       "label": "[click], add 2 hosted cards to HQ: The Runner may access 1 card in HQ at random",
       "cost": {
-        "clicks": 1
+        "clicks": 1,
+        "addHostedCardsToHq": 2
       },
       "windows": [
         "runner_action_paw",
