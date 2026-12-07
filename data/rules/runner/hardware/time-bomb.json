@@ -65,7 +65,8 @@
                 "interactive": true
               }
             }
-          ]
+          ],
+          "oneInstruction": true
         },
         "else": {
           "op": "do",

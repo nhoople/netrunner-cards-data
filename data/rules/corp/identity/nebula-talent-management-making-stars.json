@@ -65,7 +65,8 @@
                   "kind": "flip_identity"
                 }
               }
-            ]
+            ],
+            "oneInstruction": true
           }
         }
       }

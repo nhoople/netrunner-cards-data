@@ -49,7 +49,8 @@
           "kind": "weaken_ice",
           "amount": 1
         }
-      }
+      },
+      "requireEncounteredIceRezzed": true
     }
   ]
 }

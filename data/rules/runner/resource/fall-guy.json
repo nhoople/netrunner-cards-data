@@ -31,7 +31,11 @@
         "action": {
           "kind": "prevent_trash_resource"
         }
-      }
+      },
+      "requirePendingTrashCardTypes": [
+        "resource"
+      ],
+      "requirePendingTrashAnotherCard": true
     },
     {
       "class": "paid",

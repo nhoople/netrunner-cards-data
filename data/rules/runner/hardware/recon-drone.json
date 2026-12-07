@@ -18,6 +18,7 @@
       "id": "recon-drone-prevent",
       "label": "[interrupt] → X¢, [trash]: Prevent X damage from a card you are accessing",
       "cost": {
+        "creditsX": true,
         "trashSelf": true
       },
       "windows": [

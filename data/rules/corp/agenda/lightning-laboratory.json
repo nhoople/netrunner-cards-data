@@ -39,9 +39,9 @@
       "class": "static",
       "rule": "9.3.7a",
       "declaration": {
-        "field": "onCorpTurnEndDerezUpToIceProtectingLightningServer",
+        "field": "derezIceProtectingServerWhenTurnEnds",
         "value": {
-          "maxIce": 2
+          "count": 2
         }
       }
     }

@@ -37,7 +37,8 @@
                     "kind": "trash_self"
                   }
                 }
-              ]
+              ],
+              "oneInstruction": true
             }
           },
           {

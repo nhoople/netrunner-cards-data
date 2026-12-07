@@ -36,7 +36,8 @@
               "amount": 2
             }
           }
-        ]
+        ],
+        "oneInstruction": true
       }
     }
   ]

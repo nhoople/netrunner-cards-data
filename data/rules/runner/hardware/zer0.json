@@ -51,7 +51,8 @@
               "amount": 2
             }
           }
-        ]
+        ],
+        "oneInstruction": true
       },
       "usableByRunnerOnSelfIce": true
     }

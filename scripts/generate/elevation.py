@@ -1421,7 +1421,7 @@ def map_card(c: dict) -> dict:
     if cid == "biawak":
         return base(
             c,
-            rezCostCreditDiscountOnForfeitAgenda=10,
+            rezForfeitAgendaPays=10,
             subroutines=[
                 {
                     "id": "biawak-trash-program",

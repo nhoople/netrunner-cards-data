@@ -85,7 +85,8 @@
                       "amount": 1
                     }
                   }
-                ]
+                ],
+                "oneInstruction": true
               }
             }
           },
@@ -123,7 +124,8 @@
                       "amount": 1
                     }
                   }
-                ]
+                ],
+                "oneInstruction": true
               }
             }
           },

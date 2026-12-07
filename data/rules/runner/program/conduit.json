@@ -17,7 +17,7 @@
     {
       "class": "conditional",
       "rule": "9.3.7c",
-      "trigger": "successful_run",
+      "trigger": "successful_run_end",
       "instructions": {
         "op": "if",
         "cond": {

@@ -79,7 +79,8 @@
                 "kind": "flip_identity"
               }
             }
-          ]
+          ],
+          "oneInstruction": true
         },
         "else": {
           "op": "if",
@@ -131,7 +132,8 @@
                 "amount": 1
               }
             }
-          ]
+          ],
+          "oneInstruction": true
         }
       }
     }

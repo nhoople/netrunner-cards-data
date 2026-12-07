@@ -807,7 +807,8 @@ def check_printed(card_ids: dict[str, Path]) -> int:
     # non-click paid ability on such a card must declare onlyDuringOwnTurn,
     # and the flag must not appear without the printed restriction. A card
     # whose phrase restricts rezzing instead declares rezOnlyDuringCorpTurn
-    # (Front Company) and has no paid abilities to flag.
+    # (Front Company) or rezOnlyDuringCorpActionPhase (Daily Quest) and has
+    # no paid abilities to flag.
     for card_id, rules_path in sorted(card_ids.items()):
         printed_path = directory / f"{card_id}.json"
         if not printed_path.is_file():
@@ -827,7 +828,7 @@ def check_printed(card_ids: dict[str, Path]) -> int:
             for a in abilities
             if isinstance(a.get("declaration"), dict)
         }
-        if "rezOnlyDuringCorpTurn" in declared_fields:
+        if declared_fields & {"rezOnlyDuringCorpTurn", "rezOnlyDuringCorpActionPhase"}:
             restricted = False
         for ability in abilities:
             if ability.get("class") != "paid":

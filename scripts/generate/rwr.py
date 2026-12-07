@@ -2095,7 +2095,7 @@ def map_card(c: dict) -> dict:
                 "action": {"kind": "add_agenda_counter", "amount": 1},
             },
             onRunBeginMaySpendAgendaCounterRezUpToIceProtectingAttacked={"maxIce": 2},
-            onCorpTurnEndDerezUpToIceProtectingLightningServer={"maxIce": 2},
+            derezIceProtectingServerWhenTurnEnds={"count": 2},
             unsupported=[],
         )
 
