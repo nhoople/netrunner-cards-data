@@ -19,7 +19,13 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_agenda_faceup"
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "agenda"
+          ],
+          "faceup": true,
+          "required": true,
+          "thenHostSourceAsCondition": true
         }
       }
     }

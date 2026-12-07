@@ -22,7 +22,11 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_archives_ignore_costs",
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "ignoreAllCosts": true,
           "cardTypes": [
             "ice"
           ]

@@ -52,7 +52,12 @@
               "effect": {
                 "op": "do",
                 "action": {
-                  "kind": "install_ice_from_hq_ignore_costs"
+                  "kind": "install_corp_card",
+                  "cardTypes": [
+                    "ice"
+                  ],
+                  "ignoreAllCosts": true,
+                  "required": true
                 }
               }
             },

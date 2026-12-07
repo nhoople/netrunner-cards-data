@@ -41,8 +41,13 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_from_hq_paying_costs",
-          "excludeAgenda": true
+          "kind": "install_corp_card",
+          "required": true,
+          "cardTypes": [
+            "asset",
+            "ice",
+            "upgrade"
+          ]
         }
       },
       "forbidDuringRun": true

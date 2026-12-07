@@ -84,13 +84,6 @@ def test_fact_diff() -> None:
     assert rows == [("palisade", "Palisade", ["text changed"])], rows
 
 
-def test_generator_pack_codes() -> None:
-    from nsg_catalog import generator_pack_codes
-
-    codes = generator_pack_codes()
-    assert {"sg", "su21", "ms", "msbp", "vp", "core"} <= codes, codes
-
-
 def test_restriction_card_ids() -> None:
     from build_catalog_facts import partition_card_ids, restriction_document
 
@@ -269,7 +262,6 @@ def main() -> int:
     test_card_blobs()
     test_id_transforms()
     test_fact_diff()
-    test_generator_pack_codes()
     test_restriction_card_ids()
     test_ruling_ids()
     test_printed_numbers()

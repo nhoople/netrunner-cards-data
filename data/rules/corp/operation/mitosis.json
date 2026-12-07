@@ -27,9 +27,11 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_hq_new_remotes_with_advancements",
-          "max": 2,
-          "advancements": 2
+          "kind": "install_corp_card",
+          "count": 2,
+          "newRemote": true,
+          "advancements": 2,
+          "cannotScoreOrRezThisTurn": true
         }
       }
     }

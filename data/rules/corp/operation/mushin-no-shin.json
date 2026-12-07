@@ -27,7 +27,17 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_mushin_from_hq_root"
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "agenda",
+            "asset",
+            "upgrade"
+          ],
+          "newRemote": true,
+          "inRoot": true,
+          "advancements": 3,
+          "cannotScoreOrRezUntilNextTurn": true,
+          "required": true
         }
       }
     }

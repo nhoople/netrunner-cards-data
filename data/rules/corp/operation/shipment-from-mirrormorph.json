@@ -16,8 +16,8 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_up_to_from_hq_paying_costs",
-          "max": 3
+          "kind": "install_corp_card",
+          "count": 3
         }
       }
     }

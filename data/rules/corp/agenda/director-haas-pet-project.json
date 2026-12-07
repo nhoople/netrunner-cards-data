@@ -36,8 +36,15 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "haas_pet_project_setup",
-          "remaining": 3
+          "kind": "install_corp_card",
+          "from": [
+            "hq",
+            "archives"
+          ],
+          "count": 3,
+          "newRemote": true,
+          "oneServer": true,
+          "ignoreInstallCost": true
         }
       }
     }

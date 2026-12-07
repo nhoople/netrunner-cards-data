@@ -27,8 +27,11 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_up_to_n_from_archives_paying",
-          "max": 2
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "count": 2
         }
       }
     }

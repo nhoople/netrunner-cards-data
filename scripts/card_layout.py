@@ -5,10 +5,9 @@ Pack membership stays in data/rules/pool.json. A reprinted title still has one f
 
 from __future__ import annotations
 
-import json
 from pathlib import Path
 
-from data_paths import MANIFESTS_DIR, RULES
+from data_paths import RULES
 
 STORAGE: dict[str, tuple[str, ...]] = {
     "corp": ("identity", "agenda", "asset", "ice", "operation", "upgrade"),
@@ -27,21 +26,8 @@ def card_path(card: dict) -> Path:
     return RULES / side / type_ / f"{cid}.json"
 
 
-def write_card(card: dict) -> Path:
-    path = card_path(card)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n")
-    return path
-
-
 def card_file(cid: str) -> Path:
     matches = sorted(RULES.glob(f"*/*/{cid}.json"))
     if len(matches) != 1:
         raise FileNotFoundError(f"{cid}: expected one card file, found {matches}")
     return matches[0]
-
-
-def manifest_file(wave: str) -> Path:
-    path = MANIFESTS_DIR / f"{wave}.json"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    return path

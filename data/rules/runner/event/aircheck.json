@@ -39,7 +39,7 @@
         "then": {
           "op": "do",
           "action": {
-            "kind": "may_start_run",
+            "kind": "may_run_server",
             "servers": "remote"
           }
         }

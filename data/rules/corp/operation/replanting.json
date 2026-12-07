@@ -37,7 +37,10 @@
           {
             "op": "do",
             "action": {
-              "kind": "install_2_from_hq_ignore_costs"
+              "kind": "install_corp_card",
+              "count": 2,
+              "ignoreAllCosts": true,
+              "required": true
             }
           }
         ]

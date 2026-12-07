@@ -34,7 +34,14 @@
           {
             "op": "do",
             "action": {
-              "kind": "may_install_from_hq_in_remote_root_paying_costs"
+              "kind": "install_corp_card",
+              "cardTypes": [
+                "agenda",
+                "asset",
+                "upgrade"
+              ],
+              "serverKind": "remote",
+              "inRoot": true
             }
           },
           {

@@ -32,7 +32,7 @@
               "effect": {
                 "op": "do",
                 "action": {
-                  "kind": "may_install_from_hq_paying_costs"
+                  "kind": "install_corp_card"
                 }
               }
             }

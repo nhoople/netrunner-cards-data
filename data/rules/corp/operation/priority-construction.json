@@ -27,8 +27,14 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_ice_from_hq_outermost_remote_ignore_costs_place_advancements",
-          "advancements": 3
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "ice"
+          ],
+          "serverKind": "remote",
+          "ignoreAllCosts": true,
+          "advancements": 3,
+          "required": true
         }
       }
     }

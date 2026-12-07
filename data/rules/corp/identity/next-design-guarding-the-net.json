@@ -23,9 +23,12 @@
           {
             "op": "do",
             "action": {
-              "kind": "may_install_next_design_ice",
-              "remaining": 3,
-              "usedServerIds": []
+              "kind": "install_corp_card",
+              "cardTypes": [
+                "ice"
+              ],
+              "count": 3,
+              "differentServers": true
             }
           },
           {

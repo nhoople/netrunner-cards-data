@@ -28,7 +28,15 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "counter_surveillance_run"
+          "kind": "run_server",
+          "servers": "any",
+          "skipBreach": true,
+          "onSuccessfulRunEffect": {
+            "op": "do",
+            "action": {
+              "kind": "counter_surveillance_on_success"
+            }
+          }
         }
       },
       "usableByRunnerOnSelfIce": true

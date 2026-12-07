@@ -30,8 +30,12 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_ice_from_hq_discount_then_move_source",
-          "discount": 1
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "ice"
+          ],
+          "discount": 1,
+          "thenMoveSourceToServerRoot": true
         }
       }
     }

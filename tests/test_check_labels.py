@@ -47,6 +47,17 @@ def test_label_matches_after_normalization() -> None:
     )
 
 
+def test_run_together_clicks_match_the_symbols() -> None:
+    # Running Hot's catalog strippedText runs its clicks together:
+    # "Gain clickclickclick." The printed "[click][click][click]" matches it.
+    assert normalize("Gain clickclickclick.") == "gain click click click"
+    assert label_found(
+        "As an additional cost to play this event, suffer 1 core damage. "
+        "Gain [click][click][click].",
+        printed("running-hot"),
+    )
+
+
 def test_label_matches_a_face() -> None:
     # SYNC's second face is only in faces[1]; the top-level strippedText is face 0.
     sync = printed("sync-everything-everywhere")

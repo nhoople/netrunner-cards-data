@@ -31,9 +31,8 @@ Every folder in the repository is listed here. `tests/test_layout_map.py` (run b
 | `data/formats/card-pools/` | The waves legal in one snapshot of a format |
 | `data/formats/restrictions/` | Ban lists, Most Wanted Lists and balance updates |
 | `bookkeeping/` | The dataset's own bookkeeping, not card data: `nsg-catalog-pin.json` (the pinned Null Signal catalog commit) and `supported-unsupported-allowlist.json` (supported-wave cards allowed to keep an `unsupported` list) |
-| `bookkeeping/manifests/` | One file per wave, written by its generator |
+| `bookkeeping/manifests/` | One file per wave: the card ids a wave added, which `scripts/build_printings.py` reads |
 | `scripts/` | The commands (validate, build, check, catalog fetch) and the modules they share |
-| `scripts/generate/` | One generator per pack, `<set>.py`, which writes that pack's card files from the pinned catalog |
 | `scripts/baselines/` | The shrink-only label baseline that `scripts/check_labels.py` compares with |
 | `tests/` | The checks CI runs on the scripts, and this layout map check |
 | `.github/` | The pull request template and Dependabot settings |
@@ -145,7 +144,7 @@ Tag dataset releases as `vMAJOR.MINOR.PATCH` (e.g. `v1.35.0`). Bump when card JS
 
 **Pipeline:** pinned [Null-Signal-Games/netrunner-cards-json](https://github.com/Null-Signal-Games/netrunner-cards-json) (NSG source of truth; NRDB is downstream) → author Effect IR into this repo → [nhoople/netrunner-engine](https://github.com/nhoople/netrunner-engine) pins our tags.
 
-Card and printing facts for generate/extract scripts come from that repo's `v2` catalog: titles from `v2/cards/<id>.json`, printings from `v2/printings/<set>.json`, and the reference vocabularies beside them. The older `pack/{code}.json` export is not read. The NetrunnerDB public API is **not** the preferred ingest. NRDB codes may still appear as identifiers (pack codes, card ids); that does not make NRDB the catalog source.
+Card and printing facts come from that repo's `v2` catalog: titles from `v2/cards/<id>.json`, printings from `v2/printings/<set>.json`, and the reference vocabularies beside them. The older `pack/{code}.json` export is not read. The NetrunnerDB public API is **not** the preferred ingest. NRDB codes may still appear as identifiers (pack codes, card ids); that does not make NRDB the catalog source.
 
 Corpus title ids are this repo's own. A catalog id converts with `nsg_catalog.our_id` (underscores become hyphens), with two minted exceptions kept in that function: `o_shortage` is `o2-shortage` here, and `the_wizards_chest` is `the-wizard-s-chest`.
 
@@ -165,10 +164,9 @@ That compares the pinned commit with current `main`. It reports a catalog title 
 ```bash
 python3 scripts/nsg_catalog.py show-pin
 python3 scripts/nsg_catalog.py fetch rar sc19 df ur sg su21 ms msbp ph tai rwr elev vp
-# then: python3 scripts/generate/<set>.py   (the set name in snake_case, e.g. blood_money.py)
 ```
 
-To bump the catalog: set `ref` in the pin to a newer commit SHA on `main`, clear `tmp/nsg-catalog/`, and re-fetch. Effect IR remains hand-authored in this repo.
+To bump the catalog: set `ref` in the pin to a newer commit SHA on `main`, clear `tmp/nsg-catalog/`, and re-fetch. Effect IR remains hand-authored in this repo: the card files are the source, edited in place. The per-pack generators that first wrote them were deleted in cards `v1.148.7`, because rerunning one would undo every later fix to its pack; they are in the git history.
 
 ## License
 

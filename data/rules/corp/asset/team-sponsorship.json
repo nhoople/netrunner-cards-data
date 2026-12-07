@@ -18,7 +18,12 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_or_archives_ignore_costs"
+          "kind": "install_corp_card",
+          "from": [
+            "hq",
+            "archives"
+          ],
+          "ignoreInstallCost": true
         }
       }
     }

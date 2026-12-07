@@ -2,7 +2,7 @@
   "_comment": "Shrink-only baseline for scripts/check_labels.py (CR audit tool 1.4). Regenerate with `python3 scripts/check_labels.py --write`; never add entries by hand.",
   "counts": {
     "unlabelled": 622,
-    "drift": 389,
+    "drift": 388,
     "unsupported": 0
   },
   "unlabelled": {
@@ -1244,7 +1244,7 @@
       "1:conditional"
     ],
     "psychographics": [
-      "1:play"
+      "2:play"
     ],
     "public-access-plaza": [
       "0:conditional"
@@ -2038,9 +2038,6 @@
     ],
     "disrupter": [
       "[interrupt] → [trash]: Reduce base trace strength to 0"
-    ],
-    "diviner": [
-      "Do 1 net damage. If grip count odd, end the run."
     ],
     "dorm-computer": [
       "[click], hosted power counter: Run any server; prevent all tags this run"

@@ -29,8 +29,9 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_ignore_costs_then_place_advancements",
-          "amount": 1
+          "kind": "install_corp_card",
+          "ignoreAllCosts": true,
+          "advancements": 1
         }
       }
     }

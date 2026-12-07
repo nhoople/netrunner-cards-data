@@ -16,7 +16,14 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_and_rez_from_archives_paying_costs_rfg_other_copies"
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "required": true,
+          "rez": true,
+          "rezPaying": true,
+          "thenRemoveOtherCopiesInArchives": true
         }
       }
     }
