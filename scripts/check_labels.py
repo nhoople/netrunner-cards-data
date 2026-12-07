@@ -46,6 +46,9 @@ _TAG = re.compile(r"<[^>]+>")
 _SYMBOL = re.compile(r"\[([a-z][a-z-]*)\]")
 _APOSTROPHE = re.compile(r"['’ʼ‘]")
 _CREDITS = re.compile(r"\bcredits\b")
+# The catalog's strippedText runs repeated click symbols together
+# ("Gain clickclickclick." on Running Hot); split them into words.
+_CLICK_RUN = re.compile(r"(?<=click)(?=click)")
 _NON_WORD = re.compile(r"[^a-z0-9]+")
 
 
@@ -64,6 +67,7 @@ def normalize(text: str) -> str:
     text = text.replace("{", "[").replace("}", "]")
     text = _SYMBOL.sub(lambda m: " " + m.group(1).replace("-", " ") + " ", text)
     text = text.replace("¢", " credit ").replace("→", " ").replace("->", " ")
+    text = _CLICK_RUN.sub(" ", text)
     text = _APOSTROPHE.sub("", text)
     text = _NON_WORD.sub(" ", text)
     text = _CREDITS.sub("credit", text)

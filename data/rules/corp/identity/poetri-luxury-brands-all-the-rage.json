@@ -31,11 +31,16 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_stolen",
+      "label": "Whenever an agenda is stolen, you may install 1 non-agenda card from HQ.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_paying_costs",
-          "excludeAgenda": true
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "asset",
+            "ice",
+            "upgrade"
+          ]
         }
       }
     }

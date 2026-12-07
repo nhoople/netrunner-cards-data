@@ -824,7 +824,7 @@
           },
           "mandatoryInterrupt": {
             "type": "boolean",
-            "description": "The interrupt is not optional: it resolves when its condition is met (Muresh Bodysuit, no 'may'). CR 9.6.2."
+            "description": "The interrupt is not optional: it resolves when its condition is met (Muresh Bodysuit, no 'may'). CR 9.6.9b."
           },
           "requirePendingTrashCardTypes": {
             "type": "array",
@@ -1494,7 +1494,7 @@
     },
     "rezOnlyDuringCorpActionPhase": {
       "type": "boolean",
-      "description": "Rez only during your action phase (Daily Quest). CR 5.6.1b."
+      "description": "Rez only during your action phase (Daily Quest). CR 5.6.2a."
     },
     "firstRunCannotTargetRemote": {
       "type": "boolean",

@@ -24,15 +24,20 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install 1 agenda, asset, or piece of ice from Archives.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_from_archives",
-          "types": [
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "cardTypes": [
             "agenda",
             "asset",
             "ice"
-          ]
+          ],
+          "required": true
         }
       }
     }

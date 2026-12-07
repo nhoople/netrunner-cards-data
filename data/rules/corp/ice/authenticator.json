@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "When the Runner encounters this ice, they may take 1 tag to bypass it.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",
@@ -38,7 +39,7 @@
                 {
                   "op": "do",
                   "action": {
-                    "kind": "bypass_current_ice"
+                    "kind": "bypass_ice"
                   }
                 }
               ]

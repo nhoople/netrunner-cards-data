@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may make a run. You cannot use programs during this run.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

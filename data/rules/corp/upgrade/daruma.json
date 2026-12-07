@@ -39,7 +39,7 @@
                     "onSuccess": {
                       "op": "do",
                       "action": {
-                        "kind": "offer_jack_out"
+                        "kind": "may_jack_out"
                       }
                     }
                   }

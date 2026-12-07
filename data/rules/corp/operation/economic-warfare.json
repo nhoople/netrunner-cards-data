@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "If the Runner has at least 4[credit], they lose 4[credit].",
       "instructions": {
         "op": "if",
         "cond": {

@@ -1,50 +1,28 @@
 {
   "_comment": "Shrink-only baseline for scripts/check_labels.py (CR audit tool 1.4). Regenerate with `python3 scripts/check_labels.py --write`; never add entries by hand.",
   "counts": {
-    "unlabelled": 921,
-    "drift": 389,
+    "unlabelled": 597,
+    "drift": 388,
     "unsupported": 0
   },
   "unlabelled": {
     "24-7-news-cycle": [
       "1:play"
     ],
-    "a-teia-ip-recovery": [
-      "1:conditional"
-    ],
     "aaron-marron": [
       "1:conditional"
-    ],
-    "ablative-barrier": [
-      "0:conditional"
-    ],
-    "accelerated-beta-test": [
-      "0:conditional"
     ],
     "accelerated-diagnostics": [
       "0:play"
     ],
-    "account-siphon": [
-      "1:conditional"
-    ],
-    "active-policing": [
-      "2:play"
-    ],
     "activist-support": [
-      "0:conditional",
       "1:conditional"
-    ],
-    "ad-blitz": [
-      "2:play"
     ],
     "adjusted-chronotype": [
       "1:conditional"
     ],
     "adonis-campaign": [
       "2:conditional"
-    ],
-    "adrian-seis": [
-      "1:conditional"
     ],
     "advanced-assembly-lines": [
       "0:conditional"
@@ -61,26 +39,11 @@
     "aggressive-secretary": [
       "1:conditional"
     ],
-    "aggressive-trendsetting": [
-      "0:conditional"
-    ],
-    "aircheck": [
-      "1:conditional"
-    ],
-    "akiko-nisei-head-case": [
-      "1:conditional"
-    ],
-    "alarm-clock": [
-      "1:conditional"
-    ],
     "algernon": [
       "1:conditional"
     ],
     "algo-trading": [
       "0:conditional"
-    ],
-    "always-have-a-backup-plan": [
-      "1:conditional"
     ],
     "amani-senai": [
       "1:conditional"
@@ -89,23 +52,8 @@
       "2:conditional",
       "3:conditional"
     ],
-    "amina": [
-      "1:conditional"
-    ],
-    "amped-up": [
-      "0:play"
-    ],
-    "an-offer-you-cant-refuse": [
-      "0:play"
-    ],
-    "anansi": [
-      "0:conditional"
-    ],
     "angel-arena": [
       "1:conditional"
-    ],
-    "angelique-garza-correa": [
-      "2:conditional"
     ],
     "aniccam": [
       "2:conditional"
@@ -123,47 +71,17 @@
       "0:conditional",
       "2:conditional"
     ],
-    "apex-invasive-predator": [
-      "2:conditional"
-    ],
     "api-s-keeper-isobel": [
       "1:conditional"
-    ],
-    "ar-enhanced-security": [
-      "0:conditional"
-    ],
-    "archangel": [
-      "2:conditional"
     ],
     "archived-memories": [
       "0:play"
     ],
-    "arella-salvatore": [
-      "1:conditional"
-    ],
-    "argus-crackdown": [
-      "2:conditional"
-    ],
-    "argus-security-protection-guaranteed": [
-      "0:conditional"
-    ],
     "armed-asset-protection": [
       "0:play"
     ],
-    "armed-intimidation": [
-      "0:conditional"
-    ],
     "armored-servers": [
       "0:conditional"
-    ],
-    "artificial-cryptocrash": [
-      "0:conditional"
-    ],
-    "asa-group-security-through-vigilance": [
-      "0:conditional"
-    ],
-    "ash-2x3zb9cy": [
-      "1:conditional"
     ],
     "asmund-pudlat": [
       "1:conditional",
@@ -180,9 +98,6 @@
     ],
     "audrey-v2": [
       "1:conditional"
-    ],
-    "authenticator": [
-      "0:conditional"
     ],
     "autoscripter": [
       "1:conditional"
@@ -209,13 +124,7 @@
     "bad-times": [
       "1:play"
     ],
-    "bahia-bands": [
-      "1:conditional"
-    ],
     "baklan-bochkin": [
-      "1:conditional"
-    ],
-    "bangun-when-disaster-strikes": [
       "1:conditional"
     ],
     "bank-job": [
@@ -224,26 +133,11 @@
     "bankroll": [
       "0:conditional"
     ],
-    "barry-baz-wong-tri-maf-veteran": [
-      "1:conditional"
-    ],
-    "basilar-synthgland-2kvj": [
-      "1:conditional"
-    ],
-    "beach-party": [
-      "1:conditional"
-    ],
     "beanstalk-royalties": [
       "0:play"
     ],
     "because-i-can": [
       "1:conditional"
-    ],
-    "begemot": [
-      "2:conditional"
-    ],
-    "behold": [
-      "2:conditional"
     ],
     "bellona": [
       "1:conditional"
@@ -260,48 +154,15 @@
     "bifrost-array": [
       "0:conditional"
     ],
-    "big-brother": [
-      "1:play"
-    ],
-    "bigger-picture": [
-      "1:play"
-    ],
-    "bio-ethics-association": [
-      "0:conditional"
-    ],
-    "bioroid-efficiency-research": [
-      "0:play"
-    ],
     "biotic-labor": [
       "0:play"
-    ],
-    "black-hat": [
-      "0:play"
-    ],
-    "black-level-clearance": [
-      "0:conditional"
-    ],
-    "bladderwort": [
-      "0:conditional"
     ],
     "blue-level-clearance": [
       "1:play"
     ],
-    "boom": [
-      "2:play"
-    ],
-    "borrowed-goods": [
-      "1:conditional"
-    ],
     "botulus": [
       "1:conditional",
       "2:conditional"
-    ],
-    "brain-cage": [
-      "2:conditional"
-    ],
-    "brain-rewiring": [
-      "0:conditional"
     ],
     "braintrust": [
       "0:conditional"
@@ -310,20 +171,13 @@
       "1:conditional"
     ],
     "breaking-news": [
-      "0:conditional",
       "1:conditional"
-    ],
-    "bring-them-home": [
-      "2:play"
     ],
     "broad-daylight": [
       "0:conditional"
     ],
     "broadcast-square": [
       "1:conditional"
-    ],
-    "brute-force-hack": [
-      "2:play"
     ],
     "buffer-drive": [
       "1:conditional"
@@ -345,12 +199,6 @@
     ],
     "business-as-usual": [
       "0:play"
-    ],
-    "by-any-means": [
-      "1:play"
-    ],
-    "byte": [
-      "2:conditional"
     ],
     "c-i-fund": [
       "0:conditional"
@@ -374,32 +222,11 @@
     "captain-padma-isbister-intrepid-explorer": [
       "1:conditional"
     ],
-    "career-fair": [
-      "0:play"
-    ],
-    "careful-planning": [
-      "1:play"
-    ],
-    "carpe-diem": [
-      "0:play"
-    ],
-    "casting-call": [
-      "0:play"
-    ],
     "caveat-emptor": [
       "0:play"
     ],
     "cayambe-grid": [
       "0:conditional"
-    ],
-    "cbi-raid": [
-      "1:conditional"
-    ],
-    "cerebral-cast": [
-      "1:play"
-    ],
-    "cerebral-overwriter": [
-      "1:conditional"
     ],
     "cfc-excavation-contract": [
       "0:conditional"
@@ -416,26 +243,11 @@
     "chastushka": [
       "1:conditional"
     ],
-    "chekist-scion": [
-      "1:conditional"
-    ],
-    "chilo-city-grid": [
-      "0:conditional"
-    ],
     "chimera": [
       "0:conditional"
     ],
-    "chrysalis": [
-      "2:conditional"
-    ],
     "citadel-sanctuary": [
       "1:conditional"
-    ],
-    "city-surveillance": [
-      "0:conditional"
-    ],
-    "city-works-project": [
-      "2:conditional"
     ],
     "clean-getaway": [
       "1:conditional"
@@ -456,9 +268,6 @@
     "clyde-van-rite": [
       "1:conditional"
     ],
-    "code-siphon": [
-      "1:conditional"
-    ],
     "cold-site-server": [
       "2:conditional"
     ],
@@ -467,13 +276,6 @@
     ],
     "commercialization": [
       "0:play"
-    ],
-    "compile": [
-      "1:conditional",
-      "2:conditional"
-    ],
-    "complete-image": [
-      "3:play"
     ],
     "compromised-employee": [
       "2:conditional"
@@ -510,18 +312,8 @@
     "corporate-war": [
       "0:conditional"
     ],
-    "creative-commission": [
-      "0:play"
-    ],
-    "credit-kiting": [
-      "1:play"
-    ],
-    "crisis-management": [
-      "0:conditional"
-    ],
     "crowdfunding": [
-      "2:conditional",
-      "3:conditional"
+      "2:conditional"
     ],
     "crypt": [
       "0:conditional"
@@ -534,9 +326,6 @@
     ],
     "cyber-cypher": [
       "0:conditional"
-    ],
-    "cyber-threat": [
-      "1:play"
     ],
     "cyberdex-sandbox": [
       "1:conditional",
@@ -564,19 +353,10 @@
     "darwin": [
       "2:conditional"
     ],
-    "data-breach": [
-      "1:conditional"
-    ],
     "data-folding": [
       "0:conditional"
     ],
     "data-loop": [
-      "0:conditional"
-    ],
-    "data-raven": [
-      "0:conditional"
-    ],
-    "data-ward": [
       "0:conditional"
     ],
     "datasucker": [
@@ -590,9 +370,6 @@
     ],
     "debbie-downtown-moreira": [
       "2:conditional"
-    ],
-    "dedicated-response-team": [
-      "0:conditional"
     ],
     "dedication-ceremony": [
       "0:play"
@@ -615,22 +392,13 @@
     "deuces-wild": [
       "0:play"
     ],
-    "dewi-subrotoputri-pedagogical-dhalang": [
-      "2:conditional"
-    ],
     "diesel": [
       "0:play"
-    ],
-    "digital-rights-management": [
-      "1:play"
     ],
     "direct-access": [
       "2:conditional"
     ],
     "director-haas": [
-      "2:conditional"
-    ],
-    "director-haas-pet-project": [
       "2:conditional"
     ],
     "dirty-laundry": [
@@ -639,32 +407,14 @@
     "disposable-hq": [
       "1:conditional"
     ],
-    "distributed-tracing": [
-      "2:play"
-    ],
     "district-99": [
       "1:conditional"
     ],
     "diversified-portfolio": [
       "0:play"
     ],
-    "diversion-of-funds": [
-      "2:conditional"
-    ],
-    "divert-power": [
-      "0:play"
-    ],
     "divested-trust": [
       "0:conditional"
-    ],
-    "divide-and-conquer": [
-      "1:conditional"
-    ],
-    "door-to-door": [
-      "2:conditional"
-    ],
-    "doppelganger": [
-      "2:conditional"
     ],
     "dr-lovegood": [
       "1:conditional"
@@ -676,11 +426,7 @@
     "dreamnet": [
       "1:conditional"
     ],
-    "drone-screen": [
-      "0:conditional"
-    ],
     "drug-dealer": [
-      "0:conditional",
       "1:conditional"
     ],
     "early-bird": [
@@ -689,23 +435,11 @@
     "early-premiere": [
       "0:conditional"
     ],
-    "earth-station-sea-headquarters": [
-      "5:conditional"
-    ],
     "earthrise-hotel": [
       "2:conditional"
     ],
     "easy-mark": [
       "0:play"
-    ],
-    "eavesdrop": [
-      "1:conditional"
-    ],
-    "economic-warfare": [
-      "1:play"
-    ],
-    "edge-of-world": [
-      "1:conditional"
     ],
     "editorial-division-ad-nihilum": [
       "0:conditional"
@@ -716,24 +450,12 @@
     "elective-upgrade": [
       "0:conditional"
     ],
-    "elivagar-bifurcation": [
-      "0:conditional"
-    ],
     "elizabeth-mills": [
       "1:conditional"
     ],
     "embedded-reporting": [
       "0:conditional",
       "1:conditional"
-    ],
-    "embolus": [
-      "2:conditional"
-    ],
-    "emergency-shutdown": [
-      "1:play"
-    ],
-    "emergent-creativity": [
-      "1:play"
     ],
     "eminent-domain": [
       "1:conditional"
@@ -746,9 +468,6 @@
     ],
     "encrypted-portals": [
       "1:conditional"
-    ],
-    "end-of-the-line": [
-      "0:play"
     ],
     "endurance": [
       "4:conditional"
@@ -766,16 +485,7 @@
     "epiphany-analytica-nations-undivided": [
       "0:conditional"
     ],
-    "eru-ayase-pessoa": [
-      "2:conditional"
-    ],
     "esa-afontov-eco-insurrectionist": [
-      "1:conditional"
-    ],
-    "esca": [
-      "1:conditional"
-    ],
-    "escher": [
       "1:conditional"
     ],
     "eve-campaign": [
@@ -785,35 +495,17 @@
     "exclusive-party": [
       "1:play"
     ],
-    "executive-boot-camp": [
-      "0:conditional"
-    ],
     "executive-retreat": [
-      "0:conditional"
-    ],
-    "exer": [
       "0:conditional"
     ],
     "exile-streethawk": [
       "1:conditional"
     ],
-    "expert-schedule-analyzer": [
-      "1:conditional"
-    ],
     "explode-a-palooza": [
-      "1:conditional"
-    ],
-    "exploit": [
-      "1:play"
-    ],
-    "exploratory-romp": [
       "1:conditional"
     ],
     "expo-grid": [
       "0:conditional"
-    ],
-    "eye-for-an-eye": [
-      "3:conditional"
     ],
     "false-flag": [
       "1:conditional"
@@ -841,9 +533,6 @@
     "fester": [
       "0:conditional"
     ],
-    "fetal-ai": [
-      "3:conditional"
-    ],
     "financial-collapse": [
       "1:play"
     ],
@@ -859,17 +548,8 @@
     "flower-sermon": [
       "0:conditional"
     ],
-    "fly-on-the-wall": [
-      "0:conditional"
-    ],
     "flyswatter": [
       "0:conditional"
-    ],
-    "forced-connection": [
-      "2:conditional"
-    ],
-    "forged-activation-orders": [
-      "0:play"
     ],
     "frame-job": [
       "1:play"
@@ -880,21 +560,8 @@
     "friday-chip": [
       "1:conditional"
     ],
-    "friends-in-high-places": [
-      "1:play"
-    ],
-    "front-company": [
-      "3:conditional"
-    ],
-    "fujii-asset-retrieval": [
-      "0:conditional",
-      "1:conditional"
-    ],
     "fully-operational": [
       "0:play"
-    ],
-    "funhouse": [
-      "0:conditional"
     ],
     "gabriel-santiago-consummate-professional": [
       "1:conditional"
@@ -908,38 +575,17 @@
     "gamenet-where-dreams-are-real": [
       "0:conditional"
     ],
-    "gang-sign": [
-      "0:conditional"
-    ],
     "gauss": [
       "2:conditional"
-    ],
-    "gene-splicer": [
-      "1:conditional"
     ],
     "genetic-resequencing": [
       "0:conditional"
     ],
-    "georgia-emelyov": [
-      "1:conditional"
-    ],
     "geothermal-fracking": [
       "0:conditional"
     ],
-    "ghost-branch": [
-      "1:conditional"
-    ],
-    "ghosttongue": [
-      "2:conditional"
-    ],
-    "giordano-memorial-field": [
-      "1:conditional"
-    ],
     "glut-cipher": [
       "1:conditional"
-    ],
-    "god-of-war": [
-      "0:conditional"
     ],
     "gorman-drip-v1": [
       "0:conditional"
@@ -949,9 +595,6 @@
     ],
     "graft": [
       "0:conditional"
-    ],
-    "greasing-the-palm": [
-      "0:play"
     ],
     "green-level-clearance": [
       "0:play"
@@ -978,26 +621,11 @@
     "hades-fragment": [
       "2:conditional"
     ],
-    "hakarl-1-0": [
-      "0:conditional"
-    ],
     "hammer": [
       "1:conditional"
     ],
-    "hannah-wheels-pilintra": [
-      "2:conditional"
-    ],
     "hantu": [
       "2:conditional"
-    ],
-    "hard-at-work": [
-      "0:conditional"
-    ],
-    "hard-hitting-news": [
-      "2:play"
-    ],
-    "hayley-kaplan-universal-scholar": [
-      "0:conditional"
     ],
     "hedge-fund": [
       "0:play"
@@ -1011,16 +639,7 @@
     "hemorrhage": [
       "0:conditional"
     ],
-    "herald": [
-      "2:conditional"
-    ],
     "heritage-committee": [
-      "1:play"
-    ],
-    "hermes": [
-      "2:conditional"
-    ],
-    "high-profile-target": [
       "1:play"
     ],
     "high-risk-investment": [
@@ -1029,33 +648,14 @@
     "high-stakes-job": [
       "1:conditional"
     ],
-    "hippocampic-mechanocytes": [
-      "3:conditional"
-    ],
     "hivemind": [
       "1:conditional"
-    ],
-    "hokusai-grid": [
-      "0:conditional"
-    ],
-    "honeyfarm": [
-      "1:conditional"
-    ],
-    "hoshiko-shiro-untold-protagonist": [
-      "2:conditional",
-      "3:conditional"
     ],
     "hostage": [
       "1:play"
     ],
-    "hostile-infrastructure": [
-      "1:conditional"
-    ],
     "hostile-takeover": [
       "0:conditional"
-    ],
-    "hot-pursuit": [
-      "1:conditional"
     ],
     "house-of-knives": [
       "0:conditional"
@@ -1063,15 +663,11 @@
     "human-first": [
       "1:conditional"
     ],
-    "hybrid-release": [
-      "0:conditional"
-    ],
     "hyoubu-institute-absolute-clarity": [
       "0:conditional"
     ],
     "hyoubu-precog-manifold": [
-      "2:play",
-      "3:conditional"
+      "2:play"
     ],
     "hyperloop-extension": [
       "0:conditional"
@@ -1085,9 +681,6 @@
     "illicit-sales": [
       "0:conditional"
     ],
-    "illumination": [
-      "1:conditional"
-    ],
     "imp": [
       "0:conditional"
     ],
@@ -1095,47 +688,20 @@
       "0:conditional",
       "1:conditional"
     ],
-    "increased-drop-rates": [
-      "1:conditional"
-    ],
     "incubator": [
       "0:conditional"
-    ],
-    "indexing": [
-      "1:conditional"
     ],
     "info-bounty": [
       "1:conditional"
     ],
-    "information-overload": [
-      "0:conditional"
-    ],
-    "information-sifting": [
-      "1:conditional"
-    ],
-    "injection-attack": [
-      "0:play"
-    ],
-    "interns": [
-      "1:play"
-    ],
-    "into-the-depths": [
-      "1:conditional"
-    ],
     "ip-block": [
       "0:conditional"
-    ],
-    "ip-enforcement": [
-      "2:play"
     ],
     "ipo": [
       "1:play"
     ],
     "isaac-liberdade": [
       "2:conditional"
-    ],
-    "its-a-trap": [
-      "0:conditional"
     ],
     "ive-had-worse": [
       "0:play",
@@ -1145,27 +711,14 @@
       "0:conditional",
       "1:conditional"
     ],
-    "jaguarundi": [
-      "0:conditional"
-    ],
     "jailbreak": [
       "1:conditional"
-    ],
-    "jak-sinclair": [
-      "2:conditional"
     ],
     "janaina-jk-dumont-kindelan": [
       "1:conditional"
     ],
-    "jarogniew-mercs": [
-      "1:conditional"
-    ],
-    "jeitinho": [
-      "1:conditional"
-    ],
     "john-masanori": [
-      "1:conditional",
-      "2:conditional"
+      "1:conditional"
     ],
     "joshua-b": [
       "1:conditional"
@@ -1185,26 +738,8 @@
     "k-p-lynn": [
       "1:conditional"
     ],
-    "kakugo": [
-      "0:conditional"
-    ],
     "katorga-breakout": [
       "1:conditional"
-    ],
-    "key-performance-indicators": [
-      "0:play"
-    ],
-    "keyhole": [
-      "1:conditional"
-    ],
-    "khan-savvy-skiptracer": [
-      "1:conditional"
-    ],
-    "khusyuk": [
-      "1:conditional"
-    ],
-    "kill-switch": [
-      "3:conditional"
     ],
     "kingmaking": [
       "0:conditional"
@@ -1213,9 +748,6 @@
       "0:conditional"
     ],
     "knobkierie": [
-      "3:conditional"
-    ],
-    "knowledge-seeker": [
       "3:conditional"
     ],
     "komainu": [
@@ -1242,17 +774,11 @@
     "lady-liberty": [
       "2:conditional"
     ],
-    "lamprey": [
-      "1:conditional"
-    ],
     "laramy-fisk-savvy-investor": [
       "1:conditional"
     ],
     "lat-ethical-freelancer": [
       "1:conditional"
-    ],
-    "lateral-growth": [
-      "0:play"
     ],
     "launch-campaign": [
       "0:conditional",
@@ -1261,24 +787,11 @@
     "lawyer-up": [
       "1:play"
     ],
-    "leave-no-trace": [
-      "1:conditional"
-    ],
     "leech": [
       "1:conditional"
     ],
     "let-them-dream": [
       "1:conditional"
-    ],
-    "lethe": [
-      "0:conditional",
-      "1:conditional"
-    ],
-    "leverage": [
-      "1:play"
-    ],
-    "license-acquisition": [
-      "0:conditional"
     ],
     "lie-low": [
       "1:play"
@@ -1294,9 +807,6 @@
     ],
     "living-mural": [
       "2:conditional"
-    ],
-    "liza-talking-thunder-prominent-legislator": [
-      "1:conditional"
     ],
     "load-testing": [
       "0:play"
@@ -1341,15 +851,6 @@
     "mache": [
       "1:conditional"
     ],
-    "mad-dash": [
-      "1:conditional"
-    ],
-    "magdalene-keino-chemutai-cryptarchitect": [
-      "1:conditional"
-    ],
-    "magistrate-revontulet": [
-      "2:conditional"
-    ],
     "makler": [
       "2:conditional"
     ],
@@ -1359,12 +860,6 @@
     "mammon": [
       "1:conditional",
       "2:conditional"
-    ],
-    "manhunt": [
-      "2:conditional"
-    ],
-    "marathon": [
-      "1:conditional"
     ],
     "marilyn-campaign": [
       "0:conditional",
@@ -1377,7 +872,6 @@
       "1:play"
     ],
     "marrow": [
-      "3:conditional",
       "4:conditional"
     ],
     "mars-for-martians": [
@@ -1386,27 +880,11 @@
     "mass-commercialization": [
       "0:play"
     ],
-    "mass-install": [
-      "0:play"
-    ],
     "masterwork-v37": [
-      "2:conditional",
-      "3:conditional"
+      "2:conditional"
     ],
     "masvingo": [
       "1:conditional"
-    ],
-    "matrix-analyzer": [
-      "0:conditional"
-    ],
-    "mavirus": [
-      "1:conditional"
-    ],
-    "maya": [
-      "2:conditional"
-    ],
-    "measured-response": [
-      "2:play"
     ],
     "media-blitz": [
       "2:play"
@@ -1427,18 +905,10 @@
       "1:conditional"
     ],
     "melies-u-only-the-brightest": [
-      "1:conditional",
-      "3:conditional",
-      "6:conditional"
+      "3:conditional"
     ],
     "mental-health-clinic": [
       "0:conditional"
-    ],
-    "mercia-b4ll4rd": [
-      "1:conditional"
-    ],
-    "mestnichestvo": [
-      "1:conditional"
     ],
     "meteor-mining": [
       "0:conditional"
@@ -1452,36 +922,11 @@
     "minds-eye": [
       "2:conditional"
     ],
-    "mindscaping": [
-      "0:play"
-    ],
     "mirrormorph-endless-iteration": [
       "0:conditional"
     ],
-    "mitosis": [
-      "1:play"
-    ],
-    "mobius": [
-      "1:conditional"
-    ],
-    "modded": [
-      "0:play"
-    ],
-    "monolith": [
-      "2:conditional"
-    ],
-    "mr-hendrik": [
-      "0:conditional"
-    ],
-    "mti-mwekundu-life-improved": [
-      "1:conditional"
-    ],
     "muckraker": [
       "0:conditional"
-    ],
-    "muertos-gang-member": [
-      "0:conditional",
-      "1:conditional"
     ],
     "mumbad-construction-co": [
       "0:conditional"
@@ -1495,9 +940,6 @@
     "museum-of-history": [
       "2:conditional"
     ],
-    "mushin-no-shin": [
-      "1:play"
-    ],
     "mutual-favor": [
       "0:play"
     ],
@@ -1507,9 +949,6 @@
     "mystic-maemi": [
       "1:conditional",
       "2:conditional"
-    ],
-    "nanisivik-grid": [
-      "0:conditional"
     ],
     "nanoetching-matrix": [
       "1:conditional"
@@ -1526,16 +965,11 @@
     "nathaniel-gnat-hall-one-of-a-kind": [
       "1:conditional"
     ],
-    "nbn-controlling-the-message": [
-      "0:conditional"
-    ],
     "nbn-reality-plus": [
       "0:conditional"
     ],
     "nebula-talent-management-making-stars": [
-      "1:conditional",
-      "3:conditional",
-      "4:conditional"
+      "3:conditional"
     ],
     "neotokyo-grid": [
       "0:conditional"
@@ -1544,14 +978,7 @@
       "0:conditional"
     ],
     "net-ready-eyes": [
-      "1:conditional",
       "2:conditional"
-    ],
-    "neural-emp": [
-      "1:play"
-    ],
-    "neurospike": [
-      "0:play"
     ],
     "neurostasis": [
       "1:conditional"
@@ -1559,21 +986,9 @@
     "new-angeles-sol-your-news": [
       "0:conditional"
     ],
-    "new-construction": [
-      "1:conditional"
-    ],
-    "news-team": [
-      "1:conditional"
-    ],
     "next-big-thing": [
       "0:conditional",
       "1:conditional"
-    ],
-    "next-design-guarding-the-net": [
-      "0:conditional"
-    ],
-    "next-wave-2": [
-      "0:conditional"
     ],
     "nfr": [
       "1:conditional"
@@ -1587,8 +1002,7 @@
     ],
     "nihilo-agent": [
       "0:conditional",
-      "2:conditional",
-      "3:conditional"
+      "2:conditional"
     ],
     "nisei-division-the-next-generation": [
       "0:conditional"
@@ -1628,15 +1042,6 @@
     "open-market": [
       "4:conditional"
     ],
-    "oppo-research": [
-      "2:play"
-    ],
-    "oracle-thinktank": [
-      "0:conditional"
-    ],
-    "orbital-superiority": [
-      "0:conditional"
-    ],
     "orca": [
       "2:conditional"
     ],
@@ -1646,9 +1051,6 @@
     "otto-campaign": [
       "0:conditional",
       "1:conditional"
-    ],
-    "oversight-ai": [
-      "0:play"
     ],
     "pad-campaign": [
       "1:conditional"
@@ -1663,10 +1065,6 @@
     "palana-agroplex": [
       "0:conditional"
     ],
-    "pan-weave": [
-      "1:conditional",
-      "2:conditional"
-    ],
     "panchatantra": [
       "0:conditional"
     ],
@@ -1675,9 +1073,6 @@
     ],
     "parasite": [
       "2:conditional"
-    ],
-    "paywall": [
-      "0:conditional"
     ],
     "paywall-implementation": [
       "2:conditional"
@@ -1707,23 +1102,10 @@
       "1:play"
     ],
     "phat-gioan-baotixita": [
-      "1:conditional",
-      "2:conditional"
+      "1:conditional"
     ],
     "pheromones": [
       "2:conditional"
-    ],
-    "philotic-entanglement": [
-      "2:conditional"
-    ],
-    "phoneutria": [
-      "0:conditional"
-    ],
-    "ping": [
-      "0:conditional"
-    ],
-    "pinhole-threading": [
-      "1:conditional"
     ],
     "pivot": [
       "1:play"
@@ -1738,9 +1120,6 @@
     "plutus": [
       "1:conditional"
     ],
-    "poetri-luxury-brands-all-the-rage": [
-      "1:conditional"
-    ],
     "pop-up-window": [
       "0:conditional"
     ],
@@ -1748,9 +1127,6 @@
       "1:play"
     ],
     "post-truth-dividend": [
-      "0:conditional"
-    ],
-    "posted-bounty": [
       "0:conditional"
     ],
     "power-nap": [
@@ -1768,20 +1144,8 @@
     "preemptive-action": [
       "2:play"
     ],
-    "priority-construction": [
-      "1:play"
-    ],
-    "priority-requisition": [
-      "0:conditional"
-    ],
-    "prisec": [
-      "1:conditional"
-    ],
     "private-contracts": [
       "0:conditional"
-    ],
-    "privileged-access": [
-      "2:conditional"
     ],
     "process-automation": [
       "0:play"
@@ -1802,11 +1166,7 @@
       "0:conditional"
     ],
     "project-ingatan": [
-      "0:conditional",
-      "1:conditional"
-    ],
-    "project-junebug": [
-      "1:conditional"
+      "0:conditional"
     ],
     "project-kusanagi": [
       "0:conditional"
@@ -1829,30 +1189,14 @@
     "psych-mike": [
       "1:conditional"
     ],
-    "psychic-field": [
-      "0:conditional",
-      "1:conditional"
-    ],
     "psychographics": [
-      "1:play"
-    ],
-    "pt-untaian-lifes-building-blocks": [
-      "0:conditional"
+      "2:play"
     ],
     "public-access-plaza": [
       "0:conditional"
     ],
     "public-support": [
       "2:conditional"
-    ],
-    "public-trail": [
-      "0:play"
-    ],
-    "pulse": [
-      "0:conditional"
-    ],
-    "punitive-counterstrike": [
-      "0:play"
     ],
     "push-your-luck": [
       "0:play"
@@ -1866,9 +1210,6 @@
     "queens-gambit": [
       "1:play"
     ],
-    "quest-completed": [
-      "1:play"
-    ],
     "quicksand": [
       "1:conditional"
     ],
@@ -1878,35 +1219,14 @@
     "raindrops-cut-stone": [
       "1:conditional"
     ],
-    "raymond-flint": [
-      "1:conditional"
-    ],
     "reality-threedee": [
       "1:conditional"
-    ],
-    "realloc": [
-      "1:play"
-    ],
-    "reanimation-protocol": [
-      "0:play"
-    ],
-    "rebirth": [
-      "2:play"
-    ],
-    "reboot": [
-      "2:conditional"
     ],
     "reclamation-order": [
       "1:play"
     ],
-    "record-reconstructor": [
-      "0:conditional"
-    ],
     "recruiting-trip": [
       "1:play"
-    ],
-    "red-level-clearance": [
-      "0:play"
     ],
     "red-planet-couriers": [
       "1:play"
@@ -1929,13 +1249,7 @@
     "regolith-mining-license": [
       "1:conditional"
     ],
-    "rejig": [
-      "1:play"
-    ],
     "remastered-edition": [
-      "0:conditional"
-    ],
-    "remote-enforcement": [
       "0:conditional"
     ],
     "replicator": [
@@ -1945,17 +1259,10 @@
       "0:conditional"
     ],
     "respirocytes": [
-      "0:conditional",
       "1:conditional"
-    ],
-    "restore": [
-      "0:play"
     ],
     "restructure": [
       "0:play"
-    ],
-    "retirement-plan": [
-      "1:play"
     ],
     "reverse-infection": [
       "0:play"
@@ -1973,26 +1280,11 @@
     "rigged-results": [
       "0:play"
     ],
-    "rigging-up": [
-      "0:play"
-    ],
-    "riot-suppression": [
-      "2:play"
-    ],
     "ritual": [
       "0:play"
     ],
-    "rng-key": [
-      "1:conditional"
-    ],
     "rover-algorithm": [
       "2:conditional"
-    ],
-    "running-hot": [
-      "0:play"
-    ],
-    "ryo-phoenix-ono-out-of-the-ashes": [
-      "1:conditional"
     ],
     "saci": [
       "1:conditional",
@@ -2001,44 +1293,20 @@
     "sacrifice": [
       "1:play"
     ],
-    "sacrifice-zone-expansion": [
-      "2:conditional"
-    ],
     "saisentan": [
-      "0:conditional"
-    ],
-    "salvo-testing": [
       "0:conditional"
     ],
     "sandstone": [
       "0:conditional"
     ],
-    "sapper": [
-      "2:conditional"
-    ],
     "scapegoat": [
       "0:play"
-    ],
-    "scorched-earth": [
-      "1:play"
-    ],
-    "scrounge": [
-      "1:play"
-    ],
-    "sea-source": [
-      "1:play"
     ],
     "seamless-launch": [
       "0:play"
     ],
-    "sebastiao-souza-pessoa-activist-organizer": [
-      "1:conditional"
-    ],
     "secure-and-protect": [
       "1:play"
-    ],
-    "see-how-they-run": [
-      "0:conditional"
     ],
     "seidr-laboratories-destiny-defined": [
       "0:conditional"
@@ -2049,12 +1317,6 @@
     "sensor-net-activation": [
       "0:conditional"
     ],
-    "sentinel-defense-program": [
-      "0:conditional"
-    ],
-    "seraph": [
-      "1:conditional"
-    ],
     "sericulture-expansion": [
       "0:conditional",
       "1:conditional"
@@ -2062,22 +1324,10 @@
     "server-diagnostics": [
       "1:conditional"
     ],
-    "shackleton-grid": [
-      "0:conditional"
-    ],
-    "shattered-remains": [
-      "1:conditional"
-    ],
-    "shi-kyu": [
-      "0:conditional"
-    ],
     "shinobi": [
       "0:conditional"
     ],
     "shipment-from-kaguya": [
-      "0:play"
-    ],
-    "shipment-from-mirrormorph": [
       "0:play"
     ],
     "shipment-from-sansan": [
@@ -2089,15 +1339,6 @@
     "shipment-from-vladisibirsk": [
       "1:play"
     ],
-    "shock": [
-      "1:conditional"
-    ],
-    "shoot-the-moon": [
-      "1:play"
-    ],
-    "show-of-force": [
-      "0:conditional"
-    ],
     "side-hustle": [
       "0:conditional",
       "1:conditional"
@@ -2105,23 +1346,8 @@
     "simulation-reset": [
       "0:play"
     ],
-    "singularity": [
-      "2:conditional"
-    ],
-    "skulljack": [
-      "2:conditional"
-    ],
-    "slot-machine": [
-      "0:conditional"
-    ],
-    "snare": [
-      "1:conditional"
-    ],
     "snatch-and-grab": [
       "0:play"
-    ],
-    "social-engineering": [
-      "1:play"
     ],
     "solidarity-badge": [
       "1:conditional",
@@ -2142,9 +1368,6 @@
     "spin-doctor": [
       "1:conditional"
     ],
-    "spinal-modem": [
-      "4:conditional"
-    ],
     "sportsmetal-go-big-or-go-home": [
       "0:conditional"
     ],
@@ -2162,28 +1385,12 @@
     "standard-procedure": [
       "1:play"
     ],
-    "starlight-crusade-funding": [
-      "0:conditional"
-    ],
-    "starlit-knight": [
-      "0:conditional"
-    ],
     "steelskin-scarring": [
       "0:play",
       "1:conditional"
     ],
-    "stegodon-mk-iv": [
-      "1:conditional"
-    ],
     "stim-dealer": [
       "0:conditional"
-    ],
-    "stimhack": [
-      "1:conditional"
-    ],
-    "sting": [
-      "0:conditional",
-      "1:conditional"
     ],
     "stock-buy-back": [
       "1:play"
@@ -2213,12 +1420,6 @@
     ],
     "successful-demonstration": [
       "1:play"
-    ],
-    "successful-field-test": [
-      "0:conditional"
-    ],
-    "sudden-commandment": [
-      "0:play"
     ],
     "sunset": [
       "0:play"
@@ -2259,12 +1460,6 @@
     "syn-attack": [
       "1:play"
     ],
-    "synapse-global-faster-than-thought": [
-      "0:conditional"
-    ],
-    "sync-rerouting": [
-      "2:conditional"
-    ],
     "synthetic-blood": [
       "1:conditional"
     ],
@@ -2280,24 +1475,12 @@
     "tapwrm": [
       "2:conditional"
     ],
-    "team-sponsorship": [
-      "0:conditional"
-    ],
-    "tempus": [
-      "2:conditional"
-    ],
     "temujin-contract": [
       "1:conditional",
       "4:conditional"
     ],
     "tennin-institute-the-secrets-within": [
       "0:conditional"
-    ],
-    "test-run": [
-      "0:play"
-    ],
-    "tgtbt": [
-      "1:conditional"
     ],
     "the-back": [
       "1:conditional"
@@ -2328,14 +1511,8 @@
       "1:conditional",
       "2:conditional"
     ],
-    "the-powers-that-be": [
-      "1:conditional"
-    ],
     "the-red-room": [
       "2:conditional"
-    ],
-    "the-supplier": [
-      "3:conditional"
     ],
     "the-zwicky-group-invisible-hands": [
       "0:conditional"
@@ -2343,19 +1520,10 @@
     "theophilius-bagbiter": [
       "1:conditional"
     ],
-    "thoth": [
-      "1:conditional"
-    ],
     "threat-level-alpha": [
       "1:play"
     ],
     "three-steps-ahead": [
-      "1:conditional"
-    ],
-    "thule-subsea-safety-below": [
-      "0:conditional"
-    ],
-    "thunder-art-gallery": [
       "1:conditional"
     ],
     "tiered-subscription": [
@@ -2370,36 +1538,17 @@
     "titan-transnational-investing-in-your-future": [
       "0:conditional"
     ],
-    "titanium-ribs": [
-      "2:conditional"
-    ],
-    "tmi": [
-      "0:conditional"
-    ],
     "tollbooth": [
       "0:conditional"
     ],
-    "tomorrows-headline": [
-      "0:conditional",
-      "1:conditional"
-    ],
     "too-big-to-fail": [
       "1:play"
-    ],
-    "top-down-solutions": [
-      "0:play"
-    ],
-    "tori-hanzo": [
-      "1:conditional"
     ],
     "touch-ups": [
       "1:play"
     ],
     "tracker": [
       "0:conditional"
-    ],
-    "traffic-accident": [
-      "1:play"
     ],
     "traffic-analyzer": [
       "0:conditional"
@@ -2411,9 +1560,6 @@
       "2:conditional",
       "3:conditional"
     ],
-    "transfer-of-wealth": [
-      "1:conditional"
-    ],
     "transparency-initiative": [
       "1:conditional"
     ],
@@ -2423,12 +1569,8 @@
     "trebuchet": [
       "0:conditional"
     ],
-    "tri-maf-contact": [
-      "2:conditional"
-    ],
     "trick-shot": [
-      "1:conditional",
-      "2:conditional"
+      "1:conditional"
     ],
     "trickster-taka": [
       "1:conditional",
@@ -2455,23 +1597,14 @@
     "tunnel-vision": [
       "2:conditional"
     ],
-    "turnpike": [
-      "0:conditional"
-    ],
     "ubax": [
       "3:conditional"
     ],
     "ubiquitous-vig": [
       "1:conditional"
     ],
-    "ultraviolet-clearance": [
-      "1:play"
-    ],
     "underworld-contact": [
       "0:conditional"
-    ],
-    "unleash": [
-      "1:play"
     ],
     "unorthodox-predictions": [
       "0:conditional"
@@ -2483,26 +1616,13 @@
       "0:conditional"
     ],
     "urban-renewal": [
-      "2:conditional",
       "3:conditional"
-    ],
-    "urtica-cipher": [
-      "0:conditional"
     ],
     "valentina-ferreira-carvalho": [
       "1:conditional",
       "2:conditional"
     ],
     "valley-grid": [
-      "0:conditional"
-    ],
-    "vamp": [
-      "1:conditional"
-    ],
-    "vaporframe-fabricator": [
-      "1:conditional"
-    ],
-    "vasilisa": [
       "0:conditional"
     ],
     "vertigo": [
@@ -2520,15 +1640,8 @@
     "violet-level-clearance": [
       "1:play"
     ],
-    "viral-weaponization": [
-      "0:conditional"
-    ],
-    "virtual-service-agent": [
-      "0:conditional"
-    ],
     "virtuoso": [
-      "2:conditional",
-      "3:conditional"
+      "2:conditional"
     ],
     "virus-breeding-ground": [
       "0:conditional"
@@ -2537,28 +1650,17 @@
       "0:conditional",
       "1:conditional"
     ],
-    "vrcation": [
-      "0:play"
-    ],
     "vulcan-coverup": [
-      "0:conditional",
       "1:conditional"
     ],
     "vulture-fund": [
       "0:play"
     ],
     "wake-implant-v2a-jrj": [
-      "1:conditional",
       "2:conditional"
     ],
     "wall-to-wall": [
       "1:conditional"
-    ],
-    "wanton-destruction": [
-      "1:conditional"
-    ],
-    "warm-reception": [
-      "0:conditional"
     ],
     "wave": [
       "0:conditional"
@@ -2572,20 +1674,13 @@
     "windfall": [
       "0:play"
     ],
-    "window-of-opportunity": [
-      "0:play"
-    ],
     "witch-hunt": [
-      "1:conditional",
-      "2:conditional"
+      "1:conditional"
     ],
     "witness-tampering": [
       "1:play"
     ],
     "word-on-the-street": [
-      "1:conditional"
-    ],
-    "wyldside": [
       "1:conditional"
     ],
     "your-digital-life": [
@@ -2595,7 +1690,6 @@
       "0:conditional"
     ],
     "zenit-chip-jz-2mj": [
-      "1:conditional",
       "2:conditional"
     ],
     "zona-sul-shipping": [
@@ -2871,9 +1965,6 @@
     ],
     "disrupter": [
       "[interrupt] → [trash]: Reduce base trace strength to 0"
-    ],
-    "diviner": [
-      "Do 1 net damage. If grip count odd, end the run."
     ],
     "dorm-computer": [
       "[click], hosted power counter: Run any server; prevent all tags this run"

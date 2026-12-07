@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "power_counters_empty",
+      "label": "When there are no power counters left on Urban Renewal, trash it and do 4 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

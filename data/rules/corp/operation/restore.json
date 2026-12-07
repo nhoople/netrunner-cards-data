@@ -13,10 +13,18 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install and rez 1 card from Archives (paying all costs). Remove all other copies of that card in Archives from the game.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_and_rez_from_archives_paying_costs_rfg_other_copies"
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "required": true,
+          "rez": true,
+          "rezPaying": true,
+          "thenRemoveOtherCopiesInArchives": true
         }
       }
     }

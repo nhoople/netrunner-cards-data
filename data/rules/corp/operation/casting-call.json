@@ -16,10 +16,17 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install 1 agenda from HQ faceup and host this operation on that agenda as a condition counter with \"Whenever the Runner accesses host agenda, they take 2 tags.\"",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_agenda_faceup"
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "agenda"
+          ],
+          "faceup": true,
+          "required": true,
+          "thenHostSourceAsCondition": true
         }
       }
     }

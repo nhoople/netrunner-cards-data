@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose 1 unrezzed piece of ice. The Corp may rez that ice. If they do not, they trash it.",
       "instructions": {
         "op": "do",
         "action": {

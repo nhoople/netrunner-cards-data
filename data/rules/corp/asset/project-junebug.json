@@ -27,6 +27,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "If you pay 1[credit] when the Runner accesses Project Junebug, do 2 net damage for each advancement token on Project Junebug.",
       "instructions": {
         "op": "do",
         "action": {

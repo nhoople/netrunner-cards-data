@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "discard_phase_end",
+      "label": "When your discard phase ends, if there are 3 or fewer cards in HQ, you may pay 1[credit] to place 1 advancement counter on an unrezzed card you can advance. (You cannot score that card this turn.)",
       "instructions": {
         "op": "if",
         "cond": {

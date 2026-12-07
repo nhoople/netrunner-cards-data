@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run",
+      "label": "Whenever the Runner makes a successful run on this server, end the run unless they pay 2[credit] for each agenda in their score area.",
       "instructions": {
         "op": "do",
         "action": {

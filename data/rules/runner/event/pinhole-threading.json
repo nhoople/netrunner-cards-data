@@ -29,6 +29,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching the attacked server, access 1 card in the root of another server. If that card is an agenda, you cannot steal or trash it during this access.",
       "instructions": {
         "op": "do",
         "action": {

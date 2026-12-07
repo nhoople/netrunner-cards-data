@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin_if_runner_tagged",
+      "label": "If the Runner is tagged, Crisis Management gains \"When your turn begins, do 1 meat damage.\"",
       "instructions": {
         "op": "do",
         "action": {

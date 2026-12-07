@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may install 1 card from your grip facedown.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

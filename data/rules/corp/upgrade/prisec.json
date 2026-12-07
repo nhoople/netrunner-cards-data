@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "If the Runner accesses Prisec while installed, you may pay 2[credit] to give the Runner 1 tag and do 1 meat damage.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

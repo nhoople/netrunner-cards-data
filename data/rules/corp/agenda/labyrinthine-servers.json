@@ -39,10 +39,8 @@
         "end_the_run_interrupt"
       ],
       "instructions": {
-        "op": "do",
-        "action": {
-          "kind": "prevent_labyrinthine_jack_out"
-        }
+        "op": "prevent",
+        "forbid": "jack_out"
       }
     }
   ]

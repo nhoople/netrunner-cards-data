@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose 1 installed icebreaker and run any server. During that run, the chosen icebreaker gets +2 strength.",
       "instructions": {
         "op": "do",
         "action": {

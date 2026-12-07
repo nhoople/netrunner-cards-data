@@ -43,6 +43,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_archives_run_begin_this_turn",
+      "label": "The first time each turn a run on Archives begins, if this server is not protected by ice, do 2 net damage.",
       "instructions": {
         "op": "if",
         "cond": {

@@ -33,6 +33,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Give the Runner 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

@@ -29,6 +29,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching HQ, you may spend any number of [click] to force the Corp to trash that many cards from HQ at random.",
       "instructions": {
         "op": "do",
         "action": {

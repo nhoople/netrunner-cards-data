@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install 1 program or piece of hardware from your grip, paying X[credit] less. X is equal to the printed install cost of the card you added to your grip.",
       "instructions": {
         "op": "do",
         "action": {

@@ -38,6 +38,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_unsuccessful_run_this_turn",
+      "label": "The first time you make an unsuccessful run each turn, take 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, if there is a rezzed piece of NEXT ice, you may do 1 core damage.",
       "instructions": {
         "op": "do",
         "action": {

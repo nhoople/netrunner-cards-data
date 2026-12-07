@@ -36,6 +36,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this ice anywhere except in Archives, you may pay 3[credit]. If you do, they encounter it.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

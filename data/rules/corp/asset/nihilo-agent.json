@@ -63,6 +63,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "discard_phase_end",
+      "label": "When your discard phase ends, give the Runner 1 tag, take 1 bad publicity, and remove 1 hosted power counter.",
       "instructions": {
         "op": "seq",
         "effects": [

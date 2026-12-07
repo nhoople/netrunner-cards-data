@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this hardware, install up to 3 programs from your grip, paying 4[credit] less for each.",
       "instructions": {
         "op": "do",
         "action": {

@@ -35,6 +35,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this ice anywhere except in Archives, they encounter it.",
       "instructions": {
         "op": "do",
         "action": {

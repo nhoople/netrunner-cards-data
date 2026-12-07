@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this upgrade, remove 1 bad publicity unless they take 1 tag.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

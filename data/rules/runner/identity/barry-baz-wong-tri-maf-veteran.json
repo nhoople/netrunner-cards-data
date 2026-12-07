@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "any_ice_rez",
+      "label": "Whenever the Corp rezzes a piece of ice, you may install 1 resource or piece of hardware from your grip.",
       "instructions": {
         "op": "do",
         "action": {

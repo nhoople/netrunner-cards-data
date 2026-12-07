@@ -36,6 +36,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this upgrade while it is rezzed, you may pay 2[credit] to do 2 meat damage.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

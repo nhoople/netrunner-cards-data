@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses Gene Splicer, do 1 net damage for each advancement token on Gene Splicer.",
       "instructions": {
         "op": "do",
         "action": {

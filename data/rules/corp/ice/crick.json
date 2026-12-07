@@ -30,13 +30,17 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_from_archives",
-          "types": [
+          "kind": "install_corp_card",
+          "from": [
+            "archives"
+          ],
+          "cardTypes": [
             "agenda",
             "asset",
             "ice",
             "upgrade"
-          ]
+          ],
+          "required": true
         }
       }
     }

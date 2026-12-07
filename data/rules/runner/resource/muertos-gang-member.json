@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install Muertos Gang Member, the Corp must derez a card.",
       "instructions": {
         "op": "do",
         "action": {
@@ -28,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "uninstall",
+      "label": "When Muertos Gang Member is uninstalled, the Corp may rez a card, ignoring the rez cost.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

@@ -25,6 +25,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 10[credit] and draw 4 cards. You may install 1 card from HQ.",
       "instructions": {
         "op": "seq",
         "effects": [
@@ -54,7 +55,7 @@
                 "effect": {
                   "op": "do",
                   "action": {
-                    "kind": "may_install_from_hq_paying_costs"
+                    "kind": "install_corp_card"
                   }
                 }
               },

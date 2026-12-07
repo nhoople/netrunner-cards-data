@@ -20,6 +20,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez this ice during a run against this server, you may derez another installed card. If you do, the Runner cannot use paid abilities printed on bioroid ice for the remainder of this turn.",
       "instructions": {
         "op": "if",
         "cond": {

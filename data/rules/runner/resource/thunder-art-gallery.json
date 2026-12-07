@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_avoid_or_remove_tag_this_turn",
+      "label": "The first time you avoid or remove a tag each turn, you may install a card from your grip, lowering its install cost by 1.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

@@ -14,6 +14,14 @@
       "class": "static",
       "rule": "9.3.7a",
       "declaration": {
+        "field": "playCostX",
+        "value": true
+      }
+    },
+    {
+      "class": "static",
+      "rule": "9.3.7a",
+      "declaration": {
         "field": "playCostXMaxRunnerTags",
         "value": true
       }
@@ -24,7 +32,9 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "place_advancements_x_from_tags"
+          "kind": "place_advancements",
+          "amount": 0,
+          "amountIsPlayCostX": true
         }
       }
     }

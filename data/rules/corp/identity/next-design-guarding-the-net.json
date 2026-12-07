@@ -17,15 +17,19 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "game_start",
+      "label": "Before taking your first turn, you may install up to 3 pieces of ice, with no more than a single piece of ice per server. Draw until you have 5 cards in HQ.",
       "instructions": {
         "op": "seq",
         "effects": [
           {
             "op": "do",
             "action": {
-              "kind": "may_install_next_design_ice",
-              "remaining": 3,
-              "usedServerIds": []
+              "kind": "install_corp_card",
+              "cardTypes": [
+                "ice"
+              ],
+              "count": 3,
+              "differentServers": true
             }
           },
           {

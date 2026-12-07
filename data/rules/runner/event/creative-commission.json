@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 5[credit]. If you have any [click] remaining, lose [click].",
       "instructions": {
         "op": "seq",
         "effects": [

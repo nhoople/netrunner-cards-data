@@ -37,6 +37,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_run",
       "host": "runEvent",
+      "label": "If successful, instead of breaching Archives, take 1 tag. When you take a tag with this event, you may install 1 resource from your heap, paying 2[credit] less. Threat 3 → When you take a tag with this event, you may install 1 program from your heap.",
       "instructions": {
         "op": "seq",
         "effects": [

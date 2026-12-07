@@ -46,6 +46,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_end",
+      "label": "When your turn ends, if you made at least 3 successful runs this turn and this card is in your heap, you may install it, ignoring all costs.",
       "instructions": {
         "op": "do",
         "action": {

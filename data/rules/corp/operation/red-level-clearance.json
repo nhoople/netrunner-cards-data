@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Resolve 2 of the following in any order: Draw 2 cards. Gain 2[credit]. Install 1 non-agenda card from HQ. Gain [click].",
       "instructions": {
         "op": "do",
         "action": {

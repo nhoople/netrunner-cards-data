@@ -22,7 +22,7 @@ When no check changed, write `Broken on purpose: n/a — <reason>`. See "Sustain
 
 For any PR that adds Effect IR or marks cards fully mapped for engine consumption: fill the recording template ([cr-adherence-gate.md](https://github.com/nhoople/netrunner-engine/blob/master/docs/cr-adherence-gate.md) in the engine repository). Do **not** delete this section.
 
-Pure schema / pool / generate / validate / docs changes: leave the template and write `Verdict: n/a — <one-line reason>`.
+Pure schema / pool / validate / docs changes: leave the template and write `Verdict: n/a — <one-line reason>`.
 
 ```text
 CR gate (v26.03) — <pack>

@@ -14,6 +14,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "corp_turn_begin_if_runner_untagged",
+      "label": "When the Corp's turn begins, take 1 tag if you have no tags.",
       "instructions": {
         "op": "do",
         "action": {

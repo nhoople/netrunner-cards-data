@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "breach_rd",
+      "label": "Whenever you breach R&D, access 1 additional card.",
       "instructions": {
         "op": "do",
         "action": {

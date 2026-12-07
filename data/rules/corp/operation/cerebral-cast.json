@@ -25,6 +25,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "You and the Runner secretly spend 0[credit], 1[credit], or 2[credit]. Reveal spent credits. If you and the Runner spent a different number of credits, they must suffer 1 core damage or take 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

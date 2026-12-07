@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Access 1 installed card (non-ice).",
       "instructions": {
         "op": "do",
         "action": {

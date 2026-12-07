@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter_end_if_not_fully_broken",
+      "label": "Whenever an encounter with this ice ends, if the Runner did not fully break it, do 3 net damage.",
       "instructions": {
         "op": "do",
         "action": {

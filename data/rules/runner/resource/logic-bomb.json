@@ -30,7 +30,7 @@
           {
             "op": "do",
             "action": {
-              "kind": "bypass_current_encounter"
+              "kind": "bypass_ice"
             }
           },
           {

@@ -33,10 +33,11 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run_end_once_per_turn",
+      "label": "Once per turn → When a successful run ends, you may run any server.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_start_run",
+          "kind": "may_run_server",
           "servers": "any"
         }
       }

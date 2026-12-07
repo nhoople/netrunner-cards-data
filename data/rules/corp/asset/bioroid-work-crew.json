@@ -39,7 +39,8 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_from_hq_paying_costs"
+          "kind": "install_corp_card",
+          "required": true
         }
       }
     }

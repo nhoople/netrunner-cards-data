@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "As an additional cost to play this operation, remove 1 tag. Do 4 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

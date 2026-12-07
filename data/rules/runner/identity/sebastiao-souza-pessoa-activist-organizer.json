@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "take_tags_when_untagged",
+      "label": "Whenever you take 1 or more tags, if you had no tags, you may install 1 connection resource from your grip, paying 2[credit] less.",
       "instructions": {
         "op": "do",
         "action": {

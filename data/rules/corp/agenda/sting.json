@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When a player scores or steals this agenda, do X net damage. X is equal to 1 plus the number of copies of Sting! in the other playerʼs score area.",
       "instructions": {
         "op": "do",
         "action": {
@@ -28,6 +29,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "steal",
+      "label": "When a player scores or steals this agenda, do X net damage. X is equal to 1 plus the number of copies of Sting! in the other playerʼs score area.",
       "instructions": {
         "op": "do",
         "action": {

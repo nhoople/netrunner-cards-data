@@ -26,11 +26,13 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored_from_this_server",
+      "label": "Whenever an agenda is scored from this server, you may install a card from HQ, ignoring all costs, and place 1 advancement token on it.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_ignore_costs_then_place_advancements",
-          "amount": 1
+          "kind": "install_corp_card",
+          "ignoreAllCosts": true,
+          "advancements": 1
         }
       }
     }

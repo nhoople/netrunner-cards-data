@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Search R&D for 1 agenda and reveal it. (Shuffle R&D after searching it.) Add that agenda to HQ. You may install 1 card from HQ in the root of a remote server. You cannot score agendas for the remainder of the turn.",
       "instructions": {
         "op": "seq",
         "effects": [
@@ -34,7 +35,14 @@
           {
             "op": "do",
             "action": {
-              "kind": "may_install_from_hq_in_remote_root_paying_costs"
+              "kind": "install_corp_card",
+              "cardTypes": [
+                "agenda",
+                "asset",
+                "upgrade"
+              ],
+              "serverKind": "remote",
+              "inRoot": true
             }
           },
           {

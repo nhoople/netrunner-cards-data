@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_discard_over_max_hand",
+      "label": "Whenever you discard cards to reach your maximum hand size, you may install 1 program or piece of hardware from among those cards.",
       "instructions": {
         "op": "do",
         "action": {

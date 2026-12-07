@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Identify your mark. (If you don’t have a mark, a random central server becomes your mark for this turn.) Gain 4[credit]. You may run your mark.",
       "instructions": {
         "op": "seq",
         "effects": [

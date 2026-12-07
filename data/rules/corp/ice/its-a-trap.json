@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "expose_while_installed",
+      "label": "Whenever this ice is exposed, do 2 net damage.",
       "instructions": {
         "op": "do",
         "action": {

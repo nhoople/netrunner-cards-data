@@ -84,6 +84,7 @@
       "rule": "9.3.7c",
       "trigger": "successful_hq_run",
       "host": "identityFlippedHooks",
+      "label": "When the Runner makes a successful run on HQ, flip this identity.",
       "instructions": {
         "op": "do",
         "action": {

@@ -48,7 +48,7 @@
               "effect": {
                 "op": "do",
                 "action": {
-                  "kind": "search_rd_install_rez_ice_on_source_server",
+                  "kind": "search_rd_install_and_rez_ice",
                   "totalDiscount": 3
                 }
               }

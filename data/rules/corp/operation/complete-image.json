@@ -42,6 +42,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Choose a card name, then do 1 net damage. If you trash a card with the chosen name this way, repeat this process.",
       "instructions": {
         "op": "do",
         "action": {

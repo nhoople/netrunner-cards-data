@@ -41,6 +41,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this hardware, place 2 power counters on it and suffer 1 meat damage.",
       "instructions": {
         "op": "do",
         "action": {

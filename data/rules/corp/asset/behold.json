@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset anywhere except in Archives, you may pay 4[credit] to give them 2 tags.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

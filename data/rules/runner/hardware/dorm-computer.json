@@ -33,7 +33,9 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "prevent_dorm_computer_run_all_tags"
+          "kind": "run_server",
+          "servers": "any",
+          "preventAllTagsThisRun": true
         }
       }
     }

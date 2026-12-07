@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "When the run ends, gain [click] and add Marathon to your grip instead of trashing it if the run was successful.",
       "instructions": {
         "op": "seq",
         "effects": [

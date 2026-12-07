@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "install",
+      "label": "When you install this hardware, suffer 1 meat damage.",
       "instructions": {
         "op": "do",
         "action": {
@@ -37,6 +38,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_successful_hq_run_this_turn",
+      "label": "The first time each turn you make a successful run on HQ, the Corp loses 1[credit]. If they do, gain 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

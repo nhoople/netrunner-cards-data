@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Draw 2 cards. Install up to 2 cards from HQ (one at a time).",
       "instructions": {
         "op": "seq",
         "effects": [
@@ -27,13 +28,13 @@
           {
             "op": "do",
             "action": {
-              "kind": "may_install_from_hq_paying_costs"
+              "kind": "install_corp_card"
             }
           },
           {
             "op": "do",
             "action": {
-              "kind": "may_install_from_hq_paying_costs"
+              "kind": "install_corp_card"
             }
           }
         ]

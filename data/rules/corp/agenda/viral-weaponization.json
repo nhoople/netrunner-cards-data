@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score_turn_end",
+      "label": "When the turn on which you scored Viral Weaponization ends, do 1 net damage for each card in the grip.",
       "instructions": {
         "op": "do",
         "action": {

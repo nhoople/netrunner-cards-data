@@ -15,6 +15,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "runner_turn_begin",
+      "label": "When the Runner's turn begins, give them 1 tag unless they pay 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

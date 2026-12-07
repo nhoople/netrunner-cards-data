@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score Philotic Entanglement, do 1 net damage for each agenda in the Runner's score area.",
       "instructions": {
         "op": "do",
         "action": {

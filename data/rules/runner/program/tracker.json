@@ -59,7 +59,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "prevent_tracker_run_chosen_first_sub"
+          "kind": "run_chosen_server_prevent_first_subroutine"
         }
       },
       "usableByRunnerOnSelfIce": true

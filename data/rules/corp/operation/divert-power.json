@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Derez any number of cards. You may rez a card, lowering its rez cost by 3 for each card that you derezzed this way.",
       "instructions": {
         "op": "do",
         "action": {

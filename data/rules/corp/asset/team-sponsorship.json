@@ -15,10 +15,16 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever you score an agenda, you may install a card from Archives or HQ, ignoring the install cost.",
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "may_install_from_hq_or_archives_ignore_costs"
+          "kind": "install_corp_card",
+          "from": [
+            "hq",
+            "archives"
+          ],
+          "ignoreInstallCost": true
         }
       }
     }

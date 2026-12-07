@@ -25,6 +25,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this agenda, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

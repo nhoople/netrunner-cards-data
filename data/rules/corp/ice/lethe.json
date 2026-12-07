@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "bypass",
+      "label": "Whenever the Runner bypasses or fully breaks this ice, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {
@@ -31,6 +32,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "fully_break",
+      "label": "Whenever the Runner bypasses or fully breaks this ice, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {

@@ -31,6 +31,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "turn_begin",
+      "label": "When your turn begins, you may pay 1[credit] to place 1 power counter on this upgrade.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

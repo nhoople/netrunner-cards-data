@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Give the Runner 1 tag unless they pay 8[credit].",
       "instructions": {
         "op": "do",
         "action": {

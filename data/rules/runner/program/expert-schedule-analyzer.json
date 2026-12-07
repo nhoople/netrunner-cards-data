@@ -40,6 +40,7 @@
       "trigger": "successful_run",
       "host": "startsRun",
       "hostAbility": "expert-run-hq",
+      "label": "If successful, instead of breaching HQ, you may reveal all cards in HQ.",
       "instructions": {
         "op": "do",
         "action": {

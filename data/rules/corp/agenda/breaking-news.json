@@ -14,6 +14,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, give the Runner 2 tags.",
       "instructions": {
         "op": "do",
         "action": {

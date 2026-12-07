@@ -52,6 +52,7 @@
       "trigger": "run_end",
       "host": "startsRun",
       "hostAbility": "wheels-run",
+      "label": "When that run ends, if it was unsuccessful, take 1 tag.",
       "instructions": {
         "op": "if",
         "cond": {

@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_corp_card_install_each_turn",
+      "label": "The first time each turn you install a card, you may install 1 non-agenda card from HQ in the root of or protecting the same server.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

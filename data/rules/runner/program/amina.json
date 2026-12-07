@@ -37,6 +37,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "fully_break_once_per_turn",
+      "label": "The first time each turn this program fully breaks a piece of ice, the Corp loses 1[credit].",
       "instructions": {
         "op": "do",
         "action": {

@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "successful_run_other_server_once_per_turn",
+      "label": "Once per turn → When the Runner makes a successful run on another server, you may remove 1 hosted advancement counter to do 1 meat damage.",
       "instructions": {
         "op": "choose",
         "chooser": "corp",

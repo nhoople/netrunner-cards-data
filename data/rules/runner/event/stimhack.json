@@ -29,6 +29,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "When that run ends, suffer 1 core damage. This damage cannot be prevented.",
       "instructions": {
         "op": "do",
         "action": {

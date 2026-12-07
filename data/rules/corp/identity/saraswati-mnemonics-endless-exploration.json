@@ -28,8 +28,17 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "install_from_hq_on_remote_root_place_advancement_cannot_score_or_rez_until_next_corp_turn",
-          "amount": 1
+          "kind": "install_corp_card",
+          "cardTypes": [
+            "agenda",
+            "asset",
+            "upgrade"
+          ],
+          "serverKind": "remote",
+          "inRoot": true,
+          "advancements": 1,
+          "cannotScoreOrRezUntilNextTurn": true,
+          "required": true
         }
       }
     }

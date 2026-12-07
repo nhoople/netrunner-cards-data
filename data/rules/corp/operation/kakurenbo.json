@@ -43,8 +43,18 @@
           {
             "op": "do",
             "action": {
-              "kind": "may_install_from_archives_in_remote_root_with_advancements",
-              "amount": 2
+              "kind": "install_corp_card",
+              "from": [
+                "archives"
+              ],
+              "cardTypes": [
+                "agenda",
+                "asset",
+                "upgrade"
+              ],
+              "serverKind": "remote",
+              "inRoot": true,
+              "advancements": 2
             }
           },
           {

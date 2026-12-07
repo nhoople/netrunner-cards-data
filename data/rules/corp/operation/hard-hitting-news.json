@@ -32,6 +32,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Trace[4]. If successful, give the Runner 4 tags.",
       "instructions": {
         "op": "do",
         "action": {

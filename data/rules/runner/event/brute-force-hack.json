@@ -32,6 +32,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Derez a piece of ice that has a rez cost of X or lower.",
       "instructions": {
         "op": "do",
         "action": {

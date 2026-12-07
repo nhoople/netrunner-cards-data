@@ -28,7 +28,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "bypass_current_ice",
+          "kind": "bypass_ice",
           "requireSubtype": "ap"
         }
       },
@@ -48,7 +48,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "bypass_current_ice",
+          "kind": "bypass_ice",
           "requireSubtype": "destroyer"
         }
       },
@@ -68,7 +68,7 @@
       "instructions": {
         "op": "do",
         "action": {
-          "kind": "bypass_current_ice",
+          "kind": "bypass_ice",
           "requireSubtype": "observer"
         }
       },

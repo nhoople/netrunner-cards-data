@@ -19,6 +19,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "encounter",
+      "label": "Threat 4 → When the Runner encounters this ice, give them 1 tag unless they spend [click]. (This ability is active if any player has 4 or more agenda points.)",
       "instructions": {
         "op": "if",
         "cond": {

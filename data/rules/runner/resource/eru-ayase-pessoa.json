@@ -55,6 +55,7 @@
       "trigger": "successful_run",
       "host": "startsRun",
       "hostAbility": "eru-run-archives",
+      "label": "Threat 3 → Whenever you breach R&D during a run on Archives, access 1 additional card. (This ability is active if any player has 3 or more agenda points.)",
       "instructions": {
         "op": "if",
         "cond": {

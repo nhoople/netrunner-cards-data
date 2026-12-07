@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "As an additional cost to play this event, suffer 1 core damage. Gain [click][click][click].",
       "instructions": {
         "op": "do",
         "action": {

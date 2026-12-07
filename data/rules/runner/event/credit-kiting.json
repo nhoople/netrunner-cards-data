@@ -21,6 +21,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install a card from your grip, lowering its install cost by 8[credit], and take 1 tag.",
       "instructions": {
         "op": "seq",
         "effects": [

@@ -11,9 +11,8 @@ Usage:
   python3 scripts/nsg_catalog.py show-pin
   python3 scripts/nsg_catalog.py check
 
-Generators import load_set_cards(code) from the pinned NSG v2 catalog
-(not the live NRDB API). Fails closed on missing pin, HTTP errors, or
-invalid JSON.
+Card facts come from the pinned NSG v2 catalog (not the live NRDB API).
+Fails closed on missing pin, HTTP errors, or invalid JSON.
 """
 
 from __future__ import annotations
@@ -311,20 +310,6 @@ def pack_codes_from_pool(pool: dict) -> set[str]:
     for wave in waves.values():
         if isinstance(wave, dict) and isinstance(wave.get("notes"), str):
             found.update(code.lower() for code in PACK_CODE_RE.findall(wave["notes"]))
-    return found
-
-
-def generator_pack_codes() -> set[str]:
-    """Pack codes the extract scripts fetch from the pinned catalog."""
-    found: set[str] = set()
-    for path in (ROOT / "scripts" / "generate").glob("*.py"):
-        for line in path.read_text(encoding="utf-8").splitlines():
-            if "nsg_catalog.py fetch" not in line:
-                continue
-            tail = line.split("nsg_catalog.py fetch", 1)[1].strip()
-            for token in tail.split():
-                if re.fullmatch(r"[a-z0-9]+", token):
-                    found.add(token)
     return found
 
 

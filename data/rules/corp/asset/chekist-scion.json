@@ -26,6 +26,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "access",
+      "label": "When the Runner accesses this asset while it is installed, give them 1 tag plus 1 tag for each hosted advancement counter.",
       "instructions": {
         "op": "do",
         "action": {

@@ -18,6 +18,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "rez",
+      "label": "When you rez TMI, Trace[2]. If unsuccessful, derez TMI.",
       "instructions": {
         "op": "do",
         "action": {

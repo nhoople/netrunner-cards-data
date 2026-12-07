@@ -34,6 +34,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever you score an agenda, the Runner loses 3[credit].",
       "instructions": {
         "op": "do",
         "action": {

@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install 1 resource from your grip, paying 3[credit] less.",
       "instructions": {
         "op": "do",
         "action": {

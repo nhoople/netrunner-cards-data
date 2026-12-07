@@ -33,6 +33,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "The Runner may suffer 1 core damage. If they do not, they get -3 allotted [click] for their next turn. Remove this operation from the game.",
       "instructions": {
         "op": "choose",
         "chooser": "runner",

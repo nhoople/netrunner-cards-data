@@ -17,6 +17,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "first_corp_card_trash_each_turn",
+      "label": "The first time each turn the Runner trashes a Corp card, give them 1 tag.",
       "instructions": {
         "op": "do",
         "action": {
