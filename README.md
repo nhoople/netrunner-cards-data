@@ -31,7 +31,7 @@ Every folder in the repository is listed here. `tests/test_layout_map.py` (run b
 | `data/formats/card-pools/` | The waves legal in one snapshot of a format |
 | `data/formats/restrictions/` | Ban lists, Most Wanted Lists and balance updates |
 | `bookkeeping/` | The dataset's own bookkeeping, not card data: `nsg-catalog-pin.json` (the pinned Null Signal catalog commit) and `supported-unsupported-allowlist.json` (supported-wave cards allowed to keep an `unsupported` list) |
-| `bookkeeping/manifests/` | One file per wave: the card ids a wave added, which `scripts/build_printings.py` reads |
+| `bookkeeping/manifests/` | One file per wave: the card ids a wave added, which `scripts/build_printings.py` and `scripts/build_catalog_facts.py` read |
 | `scripts/` | The commands (validate, build, check, catalog fetch) and the modules they share |
 | `scripts/baselines/` | The shrink-only label baseline that `scripts/check_labels.py` compares with |
 | `tests/` | The checks CI runs on the scripts, and this layout map check |
