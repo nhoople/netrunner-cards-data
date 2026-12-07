@@ -33,6 +33,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "score",
+      "label": "When you score this agenda, you may create a new remote server by installing up to 3 cards from HQ and/or Archives in the root of and/or protecting that server, ignoring all install costs.",
       "instructions": {
         "op": "do",
         "action": {

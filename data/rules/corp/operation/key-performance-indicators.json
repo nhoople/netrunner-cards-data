@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Resolve 2 of the following in any order: Draw 1 card. Shuffle 1 card from HQ into R&D. Install 1 piece of ice from HQ, ignoring all costs. Place 1 advancement counter on an installed card you can advance. Gain 2[credit].",
       "instructions": {
         "op": "do",
         "action": {

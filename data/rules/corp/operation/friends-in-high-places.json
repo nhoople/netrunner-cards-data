@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install up to 2 cards from Archives (paying all install costs).",
       "instructions": {
         "op": "do",
         "action": {

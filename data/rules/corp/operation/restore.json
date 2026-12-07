@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install and rez 1 card from Archives (paying all costs). Remove all other copies of that card in Archives from the game.",
       "instructions": {
         "op": "do",
         "action": {

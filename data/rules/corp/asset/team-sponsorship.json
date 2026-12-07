@@ -15,6 +15,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_scored",
+      "label": "Whenever you score an agenda, you may install a card from Archives or HQ, ignoring the install cost.",
       "instructions": {
         "op": "do",
         "action": {

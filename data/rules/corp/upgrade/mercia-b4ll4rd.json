@@ -27,6 +27,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "corp_action_phase_end",
+      "label": "When your action phase ends, you may install 1 piece of ice from HQ, paying 1[credit] less. If you do, move this upgrade to the root of the server that piece of ice is protecting.",
       "instructions": {
         "op": "do",
         "action": {

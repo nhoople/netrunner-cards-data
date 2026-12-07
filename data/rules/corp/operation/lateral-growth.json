@@ -16,6 +16,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Gain 4[credit]. You may install 1 card (paying the install cost).",
       "instructions": {
         "op": "seq",
         "effects": [

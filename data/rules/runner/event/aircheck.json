@@ -31,6 +31,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "When that run ends, if it was successful, you may run a remote server.",
       "instructions": {
         "op": "if",
         "cond": {

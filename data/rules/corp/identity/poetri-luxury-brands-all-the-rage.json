@@ -31,6 +31,7 @@
       "class": "conditional",
       "rule": "9.3.7c",
       "trigger": "agenda_stolen",
+      "label": "Whenever an agenda is stolen, you may install 1 non-agenda card from HQ.",
       "instructions": {
         "op": "do",
         "action": {

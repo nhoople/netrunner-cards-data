@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install 1 agenda, asset, or piece of ice from Archives.",
       "instructions": {
         "op": "do",
         "action": {

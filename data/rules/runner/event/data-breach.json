@@ -28,6 +28,7 @@
       "rule": "9.3.7c",
       "trigger": "run_end",
       "host": "runEvent",
+      "label": "If successful, when that run ends, you may run R&D again.",
       "instructions": {
         "op": "if",
         "cond": {

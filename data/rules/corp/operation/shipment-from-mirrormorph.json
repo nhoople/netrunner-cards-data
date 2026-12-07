@@ -13,6 +13,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install up to 3 cards from HQ (one at a time and paying all install costs).",
       "instructions": {
         "op": "do",
         "action": {

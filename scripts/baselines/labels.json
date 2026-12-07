@@ -1,7 +1,7 @@
 {
   "_comment": "Shrink-only baseline for scripts/check_labels.py (CR audit tool 1.4). Regenerate with `python3 scripts/check_labels.py --write`; never add entries by hand.",
   "counts": {
-    "unlabelled": 622,
+    "unlabelled": 597,
     "drift": 388,
     "unsupported": 0
   },
@@ -37,12 +37,6 @@
       "1:play"
     ],
     "aggressive-secretary": [
-      "1:conditional"
-    ],
-    "aircheck": [
-      "1:conditional"
-    ],
-    "alarm-clock": [
       "1:conditional"
     ],
     "algernon": [
@@ -82,9 +76,6 @@
     ],
     "archived-memories": [
       "0:play"
-    ],
-    "arella-salvatore": [
-      "1:conditional"
     ],
     "armed-asset-protection": [
       "0:play"
@@ -231,9 +222,6 @@
     "captain-padma-isbister-intrepid-explorer": [
       "1:conditional"
     ],
-    "casting-call": [
-      "0:play"
-    ],
     "caveat-emptor": [
       "0:play"
     ],
@@ -365,9 +353,6 @@
     "darwin": [
       "2:conditional"
     ],
-    "data-breach": [
-      "1:conditional"
-    ],
     "data-folding": [
       "0:conditional"
     ],
@@ -410,16 +395,10 @@
     "diesel": [
       "0:play"
     ],
-    "digital-rights-management": [
-      "1:play"
-    ],
     "direct-access": [
       "2:conditional"
     ],
     "director-haas": [
-      "2:conditional"
-    ],
-    "director-haas-pet-project": [
       "2:conditional"
     ],
     "dirty-laundry": [
@@ -436,9 +415,6 @@
     ],
     "divested-trust": [
       "0:conditional"
-    ],
-    "doppelganger": [
-      "2:conditional"
     ],
     "dr-lovegood": [
       "1:conditional"
@@ -584,9 +560,6 @@
     "friday-chip": [
       "1:conditional"
     ],
-    "friends-in-high-places": [
-      "1:play"
-    ],
     "fully-operational": [
       "0:play"
     ],
@@ -622,9 +595,6 @@
     ],
     "graft": [
       "0:conditional"
-    ],
-    "greasing-the-palm": [
-      "0:play"
     ],
     "green-level-clearance": [
       "0:play"
@@ -771,9 +741,6 @@
     "katorga-breakout": [
       "1:conditional"
     ],
-    "key-performance-indicators": [
-      "0:play"
-    ],
     "kingmaking": [
       "0:conditional"
     ],
@@ -812,9 +779,6 @@
     ],
     "lat-ethical-freelancer": [
       "1:conditional"
-    ],
-    "lateral-growth": [
-      "0:play"
     ],
     "launch-campaign": [
       "0:conditional",
@@ -946,9 +910,6 @@
     "mental-health-clinic": [
       "0:conditional"
     ],
-    "mercia-b4ll4rd": [
-      "1:conditional"
-    ],
     "meteor-mining": [
       "0:conditional"
     ],
@@ -964,9 +925,6 @@
     "mirrormorph-endless-iteration": [
       "0:conditional"
     ],
-    "mitosis": [
-      "1:play"
-    ],
     "muckraker": [
       "0:conditional"
     ],
@@ -981,9 +939,6 @@
     ],
     "museum-of-history": [
       "2:conditional"
-    ],
-    "mushin-no-shin": [
-      "1:play"
     ],
     "mutual-favor": [
       "0:play"
@@ -1034,9 +989,6 @@
     "next-big-thing": [
       "0:conditional",
       "1:conditional"
-    ],
-    "next-design-guarding-the-net": [
-      "0:conditional"
     ],
     "nfr": [
       "1:conditional"
@@ -1168,9 +1120,6 @@
     "plutus": [
       "1:conditional"
     ],
-    "poetri-luxury-brands-all-the-rage": [
-      "1:conditional"
-    ],
     "pop-up-window": [
       "0:conditional"
     ],
@@ -1194,9 +1143,6 @@
     ],
     "preemptive-action": [
       "2:play"
-    ],
-    "priority-construction": [
-      "1:play"
     ],
     "private-contracts": [
       "0:conditional"
@@ -1315,14 +1261,8 @@
     "respirocytes": [
       "1:conditional"
     ],
-    "restore": [
-      "0:play"
-    ],
     "restructure": [
       "0:play"
-    ],
-    "retirement-plan": [
-      "1:play"
     ],
     "reverse-infection": [
       "0:play"
@@ -1388,9 +1328,6 @@
       "0:conditional"
     ],
     "shipment-from-kaguya": [
-      "0:play"
-    ],
-    "shipment-from-mirrormorph": [
       "0:play"
     ],
     "shipment-from-sansan": [
@@ -1538,9 +1475,6 @@
     "tapwrm": [
       "2:conditional"
     ],
-    "team-sponsorship": [
-      "0:conditional"
-    ],
     "temujin-contract": [
       "1:conditional",
       "4:conditional"
@@ -1610,9 +1544,6 @@
     "too-big-to-fail": [
       "1:play"
     ],
-    "top-down-solutions": [
-      "0:play"
-    ],
     "touch-ups": [
       "1:play"
     ],
@@ -1639,8 +1570,7 @@
       "0:conditional"
     ],
     "trick-shot": [
-      "1:conditional",
-      "2:conditional"
+      "1:conditional"
     ],
     "trickster-taka": [
       "1:conditional",
@@ -1672,9 +1602,6 @@
     ],
     "ubiquitous-vig": [
       "1:conditional"
-    ],
-    "ultraviolet-clearance": [
-      "1:play"
     ],
     "underworld-contact": [
       "0:conditional"

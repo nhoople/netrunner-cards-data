@@ -24,6 +24,7 @@
     {
       "class": "play",
       "rule": "9.3.7d",
+      "label": "Install a piece of ice from HQ protecting a remote server (ignoring all costs). Place 3 advancement tokens on that ice.",
       "instructions": {
         "op": "do",
         "action": {
