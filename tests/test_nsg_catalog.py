@@ -258,17 +258,13 @@ def test_pin_fields() -> None:
 
 
 def main() -> int:
-    test_pool_pack_codes()
-    test_card_blobs()
-    test_id_transforms()
-    test_fact_diff()
-    test_restriction_card_ids()
-    test_ruling_ids()
-    test_printed_numbers()
-    test_printed_face_and_unique()
-    test_influence_problem()
-    test_pin_fields()
-    print("ok")
+    # Every test_ function runs, so a new one cannot be left out by hand.
+    tests = [
+        value for name, value in sorted(globals().items()) if name.startswith("test_")
+    ]
+    for test in tests:
+        test()
+    print(f"nsg_catalog: {len(tests)} tests passed")
     return 0
 
 
