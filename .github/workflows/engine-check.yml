@@ -61,11 +61,12 @@ jobs:
       - name: Prepare pinned data
         run: npm run prepare-data
       - name: Ruling tests
+        id: rulings
         run: npx vitest run tests/rulings --exclude tests/rulings/rulings.test.ts
       # The coverage check (rulings.test.ts) fails on any new cards tag until
       # the pin move regenerates it; here it only reports.
       - name: Rulings no test cites yet
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.rulings.outcome != 'skipped' }}
         run: |
           sed -i "s/^const CARDS_TAG = .*/const CARDS_TAG = \"$TAG\";/" tests/rulings/rulings.test.ts
           UPDATE_RULINGS_COVERAGE=1 npx vitest run tests/rulings/rulings.test.ts > /dev/null || true
