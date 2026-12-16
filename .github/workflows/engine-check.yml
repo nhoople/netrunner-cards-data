@@ -1,0 +1,156 @@
+name: Engine check
+
+# Every cards release, checked against the engine before the engine may pin
+# it (TL-rulings). A release tag (v*) starts it, or run it by hand on a tag.
+# It checks out netrunner-engine's master, points it at the tag
+# (`npx tsx scripts/cards-release.ts pin <tag>`) and runs:
+#
+# - `rulings`: the engine's ruling tests (tests/rulings/rulings-*.test.ts),
+#   one test per official ruling. It also lists the rulings this release
+#   added that no test cites yet, in the run's summary; that list does not
+#   fail.
+# - `full-games`: the full-game playouts (`npm run playouts:full`), seeds
+#   1 to SEEDS of each format, played to the end.
+# - `check`: merges the games against the engine's full-game known list and
+#   fails on a break of a kind no known list holds (an entry with no area).
+#
+# Engine CI refuses a pull request that moves data/cards-pin.json to a tag
+# whose newest finished run here did not pass (`cards-release.ts verify`),
+# so a failure blocks the pin move. The run's name carries the tag; verify
+# finds the run by it.
+
+run-name: engine check ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Cards release tag to check (vX.Y.Z)
+        required: true
+      seeds:
+        description: Full-game seeds per format (1 to this)
+        default: "20"
+
+permissions: {}
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+  SEEDS: ${{ inputs.seeds || '20' }}
+
+jobs:
+  rulings:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: nhoople/netrunner-engine
+          ref: master
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: ".node-version"
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Pin the engine to this cards release
+        run: npx tsx scripts/cards-release.ts pin "$TAG"
+      - name: Prepare pinned data
+        run: npm run prepare-data
+      - name: Ruling tests
+        id: rulings
+        run: npx vitest run tests/rulings --exclude tests/rulings/rulings.test.ts
+      # The coverage check (rulings.test.ts) fails on any new cards tag until
+      # the pin move regenerates it; here it only reports.
+      - name: Rulings no test cites yet
+        if: ${{ !cancelled() && steps.rulings.outcome != 'skipped' }}
+        run: |
+          sed -i "s/^const CARDS_TAG = .*/const CARDS_TAG = \"$TAG\";/" tests/rulings/rulings.test.ts
+          UPDATE_RULINGS_COVERAGE=1 npx vitest run tests/rulings/rulings.test.ts > /dev/null || true
+          node -e '
+            const c = require("./tests/generated/rulings-coverage.json");
+            const t = c.totals;
+            console.log(`Cards ${process.env.TAG}: ${t.rulings ?? "?"} rulings; tested ${t.tested}, filed ${t.filed}, unreachable ${t.unreachable}, uncited ${t.uncited}.`);
+          ' >> "$GITHUB_STEP_SUMMARY"
+
+  full-games:
+    name: full games (${{ matrix.format }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        # The FORMATS in netrunner-engine's tests/playout/harness.ts.
+        format:
+          - learn_to_play_starter
+          - learn_to_play_expanded
+          - startup
+          - core
+          - standard
+          - eternal
+          - standard_meta
+          - startup_meta
+          - sample_decks
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: nhoople/netrunner-engine
+          ref: master
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: ".node-version"
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Pin the engine to this cards release
+        run: npx tsx scripts/cards-release.ts pin "$TAG"
+      - name: Prepare pinned data
+        run: npm run prepare-data
+      - name: Full-game playouts (${{ matrix.format }})
+        run: npm run playouts:full -- --formats ${{ matrix.format }} --seeds "$SEEDS" --json full-games-${{ matrix.format }}.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: full-games-${{ matrix.format }}
+          path: full-games-${{ matrix.format }}.json
+          if-no-files-found: error
+          retention-days: 30
+
+  check:
+    needs: full-games
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: nhoople/netrunner-engine
+          ref: master
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: ".node-version"
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Pin the engine to this cards release
+        run: npx tsx scripts/cards-release.ts pin "$TAG"
+      - name: Prepare pinned data
+        run: npm run prepare-data
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: full-games-*
+          path: ${{ runner.temp }}/full-games
+          merge-multiple: true
+      - name: Merge the games against the known list
+        run: |
+          npm run playouts:full -- --merge "$(ls "$RUNNER_TEMP"/full-games/full-games-*.json | paste -sd, -)" --write-known --summary "$RUNNER_TEMP/summary.md" > /dev/null
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          # The generated table follows the list; then the check fails only on what needs a person.
+          UPDATE_KNOWN_FAILURES=1 npx vitest run tests/known-failures/known-failures.test.ts > /dev/null || true
+      - name: No break of a new kind
+        run: npx vitest run tests/known-failures/known-failures.test.ts
