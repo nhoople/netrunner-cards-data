@@ -60,9 +60,12 @@ jobs:
         run: npx tsx scripts/cards-release.ts pin "$TAG"
       - name: Prepare pinned data
         run: npm run prepare-data
+      # tests/generated/tricky-cards.json ranks cards by their rulings, so any
+      # rulings change makes it stale until the pin move regenerates it; it is
+      # written fresh here (UPDATE_TRICKY_CARDS) and the ruling tests still run.
       - name: Ruling tests
         id: rulings
-        run: npx vitest run tests/rulings --exclude tests/rulings/rulings.test.ts
+        run: UPDATE_TRICKY_CARDS=1 npx vitest run tests/rulings --exclude tests/rulings/rulings.test.ts
       # The coverage check (rulings.test.ts) fails on any new cards tag until
       # the pin move regenerates it; here it only reports.
       - name: Rulings no test cites yet
