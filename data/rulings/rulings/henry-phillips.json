@@ -1,0 +1,15 @@
+{
+  "cardId": "henry-phillips",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-26",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner is tagged and breaks more than one subroutine with a single ability (e.g. with [Berserker](/en/card/12041)), how many credits does the Corp gain?",
+      "answer": "The Corp gains 2<span class=\"icon icon-credit\"></span> for each subroutine broken."
+    }
+  ]
+}

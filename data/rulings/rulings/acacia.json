@@ -1,0 +1,16 @@
+{
+  "cardId": "acacia",
+  "rulings": [
+    {
+      "dateUpdate": "2018-02-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_20",
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 20](http://ancur.wikia.com/wiki/Down_the_White_Nile_UFAQ) [Michael Boggs]\nCan the Runner prevent Acacia from being trashed and still gain the credits?",
+      "answer": "Yes."
+    }
+  ]
+}

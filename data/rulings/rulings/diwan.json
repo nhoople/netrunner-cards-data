@@ -1,0 +1,15 @@
+{
+  "cardId": "diwan",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-01",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan Diwan increase the install cost of an upgrade installed in the root of a central server?",
+      "answer": "No. Cards installed in the root of a central server are not in that central server."
+    }
+  ]
+}

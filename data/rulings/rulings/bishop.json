@@ -1,0 +1,23 @@
+{
+  "cardId": "bishop",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Bishop only moves from a piece of ice protecting a central server to\na piece of ice protecting a remote server, and vice versa. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Bishop can be hosted on any piece of ice if it is already hosted on\nanother non-ice card. [Official FAQ]"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "afshar",
+  "rulings": [
+    {
+      "dateUpdate": "2019-04-27",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat happens if Afshar is protecting HQ and gains additional subroutines?",
+      "answer": "The additional subroutines can be broken normally. Afshar’s ability only affects its printed subroutines."
+    }
+  ]
+}

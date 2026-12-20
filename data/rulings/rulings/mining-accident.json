@@ -1,0 +1,15 @@
+{
+  "cardId": "mining-accident",
+  "rulings": [
+    {
+      "dateUpdate": "2017-10-17",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Corp has less than 5<span class=\"icon icon-credit\"></span> when the Runner plays Mining Accident, must they take the bad publicity?",
+      "answer": "Yes."
+    }
+  ]
+}

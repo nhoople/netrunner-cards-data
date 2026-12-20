@@ -1,0 +1,14 @@
+{
+  "cardId": "trick-of-light",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Trick of Light can only be used to move advancement tokens from\nan installed card to another installed card. [Official FAQ]"
+    }
+  ]
+}

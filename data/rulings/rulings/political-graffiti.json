@@ -1,0 +1,16 @@
+{
+  "cardId": "political-graffiti",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIf the Runner adds Political Graffiti to an [AstroScript Pilot Program](/en/card/01081), is the AstroScript worth negative 1 agenda point or 1 agenda point?",
+      "answer": "It would be worth 1 agenda point.\n\nIf the Runner adds Political Graffiti to a [Project Beale](/en/card/02115) with an agenda counter on it, how many agenda points is the Beale worth?",
+      "followUpCut": true
+    }
+  ]
+}

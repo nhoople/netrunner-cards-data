@@ -1,0 +1,14 @@
+{
+  "cardId": "recon",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner can jack out the first time they encounter a piece\nof ice with Recon, even if it was not the outermost piece of ice\nprotecting the server. [Official FAQ]"
+    }
+  ]
+}

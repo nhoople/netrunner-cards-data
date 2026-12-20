@@ -1,0 +1,16 @@
+{
+  "cardId": "indian-union-stock-exchange",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nDoes “out-of-faction” refer to cards not belonging to the Corp’s identity faction or to cards not belonging to Weyland?",
+      "answer": "Out-of-faction refers to cards that do not belong to the faction of the Corp’s identity.\n\nIf the Corp is playing a Weyland identity, does the parenthetical text on Indian Union Stock Exchange allow it to still trigger off of itself?",
+      "followUpCut": true
+    }
+  ]
+}

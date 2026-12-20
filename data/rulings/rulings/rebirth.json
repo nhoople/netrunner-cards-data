@@ -1,0 +1,16 @@
+{
+  "cardId": "rebirth",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan [Andromeda](/en/card/02083) play Rebirth and change into [Boris \"Syfr\" Kovac](/en/card/00008)?",
+      "answer": "No, the factioned identities from the Hardwired draft are for \"draft format only\" as indicated on the cards.\n\nCan [Apex](/en/card/09029), [Adam](/en/card/09037), and [Sunny Lebeau](/en/card/09045) play Rebirth?",
+      "followUpCut": true
+    }
+  ]
+}

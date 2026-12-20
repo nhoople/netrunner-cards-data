@@ -1,0 +1,15 @@
+{
+  "cardId": "encore",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-21",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner play two Encores on the same turn?",
+      "answer": "If the Runner has enough clicks in a single turn to run successfully on R&D, HQ, and Archives then play two Encores, then the Runner takes two additional turns after that one."
+    }
+  ]
+}

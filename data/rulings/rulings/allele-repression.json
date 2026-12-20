@@ -1,0 +1,14 @@
+{
+  "cardId": "allele-repression",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Allele Repression can add itself to HQ as part of the resolution of its\neffect. [Official FAQ]"
+    }
+  ]
+}

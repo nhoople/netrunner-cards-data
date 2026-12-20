@@ -1,0 +1,15 @@
+{
+  "cardId": "mca-austerity-policy",
+  "rulings": [
+    {
+      "dateUpdate": "2017-10-17",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use the second ability on MCA Austerity Policy on the same turn the third power counter is placed on it?",
+      "answer": "Yes. Only the first ability is limited to once per turn."
+    }
+  ]
+}

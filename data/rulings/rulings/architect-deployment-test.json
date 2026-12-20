@@ -1,0 +1,15 @@
+{
+  "cardId": "architect-deployment-test",
+  "rulings": [
+    {
+      "dateUpdate": "2019-04-27",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat happens to the cards the Corp looked at but did not install when resolving Architect Deployment Test’s ability?",
+      "answer": "They remain in R&D in the same order they were found."
+    }
+  ]
+}

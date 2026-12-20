@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2021-10-10",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Does placing advancement counters with [Seamless Launch](/en/card/30040) meet the trigger condition for “when you advance” abilities like the one on [Oaktown Renovation](/en/card/31072)?",
       "answer": "No. Advancing a card results in placing an advancement counter on it, but placing advancement counters does not by itself count as advancing a card."
     }

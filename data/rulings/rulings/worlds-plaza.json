@@ -1,0 +1,14 @@
+{
+  "cardId": "worlds-plaza",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Worlds Plaza may be accessed and trashed, thereby trashing all of its\nhosted cards, before the cards hosted on it are accessed. [Official FAQ]"
+    }
+  ]
+}

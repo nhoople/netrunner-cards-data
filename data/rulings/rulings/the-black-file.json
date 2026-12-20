@@ -1,0 +1,16 @@
+{
+  "cardId": "the-black-file",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIf both players have at least 7 agenda points while The Black File is installed, does the game end in a tie or the Runner winning?",
+      "answer": "The Runner wins and the Corp loses.\n\nIf a tournament game ends due to time while The Black File is installed and the Corp has at least 7 agenda points, what happens?",
+      "followUpCut": true
+    }
+  ]
+}

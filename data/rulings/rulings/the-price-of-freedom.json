@@ -1,0 +1,15 @@
+{
+  "cardId": "the-price-of-freedom",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan the Corp still place advancement counters on cards through card abilities while suffering the effects of The Price of Freedom?",
+      "answer": "Yes, only the action of advancing cards is forbidden."
+    }
+  ]
+}

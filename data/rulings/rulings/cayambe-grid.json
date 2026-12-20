@@ -1,0 +1,15 @@
+{
+  "cardId": "cayambe-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2020-04-23",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "uprising_release_notes"
+      ],
+      "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nCan the Corp use Cayambe Grid to place advancement tokens on Border Control?",
+      "answer": "Yes. Cayambe Grid's first ability does not require you to choose a piece of ice you can advance.\n\nWhat is an \"advanced piece of ice?\""
+    }
+  ]
+}

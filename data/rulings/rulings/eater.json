@@ -1,0 +1,14 @@
+{
+  "cardId": "eater",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Runner access Archives after using Eater, all cards are turned\nfaceup but no individual cards are accessed. [Official FAQ]"
+    }
+  ]
+}

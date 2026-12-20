@@ -1,0 +1,15 @@
+{
+  "cardId": "mganga",
+  "rulings": [
+    {
+      "dateUpdate": "2017-12-29",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIs Mganga trashed when the Corp and the Runner spend the same number of credits or a different number of credits?",
+      "answer": "Both."
+    }
+  ]
+}

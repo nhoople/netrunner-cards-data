@@ -1,0 +1,23 @@
+{
+  "cardId": "e3-feedback-implants",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "e3 Feedback Implants triggers itself, so the Runner can break all\nsubroutines on a **bioroid** ice by paying credits after spending a\nsingle click. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If multiple subroutines are broken at the same time, e3 Feedback\nImplants triggers once for each subroutine. [Official FAQ]"
+    }
+  ]
+}

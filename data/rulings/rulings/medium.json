@@ -1,0 +1,14 @@
+{
+  "cardId": "medium",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Before accessing cards from R&D at step 4.5 of a run, the Runner chooses how many cards they want to access when using Medium. [Official FAQ]"
+    }
+  ]
+}

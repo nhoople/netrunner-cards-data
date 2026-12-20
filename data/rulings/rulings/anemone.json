@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2022-10-22",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "If the Corp uses a card ability to rez [Anemone](https://netrunnerdb.com/en/card/33043) at a time other than while the Runner is approaching it, will they be able to use its ability?",
       "answer": "Yes, as long as there is a run in progress and [Anemone](https://netrunnerdb.com/en/card/33043) is protecting the attacked server."
     }

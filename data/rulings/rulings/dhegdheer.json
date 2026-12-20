@@ -1,0 +1,15 @@
+{
+  "cardId": "dhegdheer",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDhegdheer's middle ability is worded like a conditional ability that triggers *after* the install action. Does Dhegdheer actually reduce the cost to install programs on it?",
+      "answer": "Yes. Interpret the text as if it read \"Lower the install cost of programs you install on Dhegdheer by 1.\""
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cardId": "noise-hacker-extraordinaire",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Cards trashed by Noise’s ability are placed facedown in Archives. [Official FAQ]"
+    }
+  ]
+}

@@ -110,7 +110,7 @@ def test_restriction_card_ids() -> None:
 
 
 def test_ruling_ids() -> None:
-    from build_rulings import ruling_record, text_to_id, verified_rulings
+    from build_rulings import ruling_record, text_to_id
 
     assert text_to_id("Account Siphon") == "account_siphon"
     assert text_to_id("Aesop's Pawnshop") == "aesops_pawnshop"
@@ -135,12 +135,69 @@ def test_ruling_ids() -> None:
     )
     assert question["rulesTeamVerified"] is True
     assert "text" not in question
-    kept = verified_rulings(
+    assert question["source"] == "rules_team"
+    assert question["sourceIds"] == ["nsg_rules_team"]
+    assert "followUpCut" not in question
+
+
+def test_ruling_sources() -> None:
+    from build_rulings import source_of
+
+    def source(text: str, verified: bool = False, field: str = "question") -> tuple:
+        return source_of({field: text, "nsg_rules_team_verified": verified})
+
+    assert source("#### Uprising Release Notes\nQ?") == (
+        "release_notes",
+        ["uprising_release_notes"],
+    )
+    assert source("#### Downfall Release Notes\nQ?") == (
+        "release_notes",
+        ["downfall_release_notes"],
+    )
+    assert source("#### UFAQ [Damon Stone]\nQ?") == ("faq", ["damon_stone"])
+    assert source("#### [ANCUR] UFAQ [Michael Boggs]\nQ?") == (
+        "faq",
+        ["michael_boggs"],
+    )
+    assert source("#### [UFAQ 24] (Michael Boggs)\nQ?", verified=True) == (
+        "faq",
+        ["ufaq_24"],
+    )
+    assert source("#### NISEI Rules Team Update\nQ?") == (
+        "rules_team",
+        ["nsg_rules_team"],
+    )
+    # A text ruling's tag need not be its last bracket, and a link is no tag.
+    assert source(
+        "It does not. [Official FAQ] [So [Fetal AI](/en/card/02032) does not.]",
+        field="text_ruling",
+    ) == ("faq", ["official_faq"])
+    assert source("Yes. [MWL v1.2]", field="text_ruling") == ("mwl", [])
+    assert source("Q?", verified=True) == ("rules_team", ["nsg_rules_team"])
+    assert source("Q?") == ("unattributed", [])
+
+
+def test_card_rulings_keep_verified_numbers_and_mark_cut_follow_ups() -> None:
+    from build_rulings import card_rulings, cut_question
+
+    assert cut_question({"answer": "Yes.\n\nWhat if it is rezzed?"}) == (
+        "What if it is rezzed?"
+    )
+    assert cut_question({"answer": "Yes, does it?"}) is None
+    assert cut_question({"answer": "Yes.\n\nNo."}) is None
+    assert cut_question({"text": "Yes.\n\nWhy?"}) is None
+    rulings = card_rulings(
         [
             {
                 "date_update": "2017-04-08",
                 "nsg_rules_team_verified": False,
-                "text_ruling": "Unverified.",
+                "text_ruling": "Unverified. [Official FAQ]",
+            },
+            {
+                "date_update": "2021-03-01",
+                "nsg_rules_team_verified": False,
+                "question": "#### Uprising Release Notes\nDoes it?",
+                "answer": "Yes.\n\nAnd if it is facedown?",
             },
             {
                 "date_update": "2022-05-27",
@@ -150,7 +207,13 @@ def test_ruling_ids() -> None:
             },
         ]
     )
-    assert len(kept) == 1 and kept[0]["rulesTeamVerified"] is True
+    assert [r["rulesTeamVerified"] for r in rulings] == [True, False, False]
+    assert [r["dateUpdate"] for r in rulings] == [
+        "2022-05-27",
+        "2017-04-08",
+        "2021-03-01",
+    ]
+    assert [r.get("followUpCut") for r in rulings] == [None, None, True]
 
 
 def test_printed_numbers() -> None:

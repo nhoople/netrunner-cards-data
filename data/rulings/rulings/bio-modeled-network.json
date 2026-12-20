@@ -1,0 +1,15 @@
+{
+  "cardId": "bio-modeled-network",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-11",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner prevent all of the first instance of net damage in a turn using both [Net Shield](/en/card/01045) and Bio-Modeled Network?",
+      "answer": "Yes. The Runner can trash Bio-Modeled Network, preventing all but the first damage, then pay 1<span class=\"icon icon-credit\"></span> using Net Shield to prevent that damage."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cardId": "wyrm",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner can only use Wyrm to lower the strength of a currently\nencountered piece of ice, and only if Wyrm is of equal or higher\nstrength than that ice. [Official FAQ]"
+    }
+  ]
+}

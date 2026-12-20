@@ -1,0 +1,16 @@
+{
+  "cardId": "mumbad-virtual-tour",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIf the Runner does not have 5<span class=\"icon icon-credit\"></span> but has an installed [Imp](/en/card/02003) that they haven’t used yet, is the Runner forced to use the Imp to trash Mumbad Virtual Tour?",
+      "answer": "Yes. The Runner is able to trash Mumbad Virtual Tour, so they must do so.\n\nIf the Runner has only 2<span class=\"icon icon-credit\"></span> but a full [Ghost Runner](/en/card/06040) installed, is the Runner forced to spend the credits from Ghost Runner to trash Mumbad Virtual Tour?",
+      "followUpCut": true
+    }
+  ]
+}

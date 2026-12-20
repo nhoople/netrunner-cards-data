@@ -1,0 +1,15 @@
+{
+  "cardId": "calibration-testing",
+  "rulings": [
+    {
+      "dateUpdate": "2017-12-29",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Corp moves Calibration Testing to HQ, can they use it to place advancement tokens on an agenda in HQ?",
+      "answer": "No. Only installed cards can host advancement tokens."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "clones-are-not-people",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIs \"Clones are not People\" trashed while in the score area if another current is played or an agenda is stolen?",
+      "answer": "No. \"Clones are not People\" is added to the Corp's score area as a blank agenda."
+    }
+  ]
+}

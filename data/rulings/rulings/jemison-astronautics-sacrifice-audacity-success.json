@@ -1,0 +1,16 @@
+{
+  "cardId": "jemison-astronautics-sacrifice-audacity-success",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-11",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Corp place the advancement tokens from the ability on Jemison Astronautics onto multiple cards?",
+      "answer": "No, all the advancement tokens must be placed on the same card.\n\nIf the Corp, playing as Jemison Astronautics, forfeits [Hostile Takeover](/en/card/01094) hosting [Political Graffiti](/en/card/10039), how many advancement tokens do they place on a card?",
+      "followUpCut": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "cardId": "pawn",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Pawn can move onto a piece of ice hosting another **caïssa**, but other\n**caïssa** programs cannot move onto a piece of ice hosting Pawn. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner cannot choose the Pawn that is being trashed as the\nprogram to install with Pawn because the trash and install are part\nof the same effect. [Official FAQ]"
+    }
+  ]
+}

@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2022-09-10",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Does the Runner gain a credit when they sabotage and have [Demolisher](/en/card/26002) installed?",
       "answer": "No, the Corp is trashing the cards when resolving a sabotage effect."
     }

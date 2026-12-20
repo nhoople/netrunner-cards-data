@@ -1,0 +1,14 @@
+{
+  "cardId": "mark-yale",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Corp spends an agenda counter for Mark Yale’s paid ability, they also gain 1<span class=\"icon icon-credit\"></span> from his conditional ability. [Official FAQ]"
+    }
+  ]
+}

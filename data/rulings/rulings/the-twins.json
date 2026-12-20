@@ -1,0 +1,14 @@
+{
+  "cardId": "the-twins",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner cannot jack out before encountering the ice again. [Official FAQ]"
+    }
+  ]
+}

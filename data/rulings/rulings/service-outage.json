@@ -1,0 +1,15 @@
+{
+  "cardId": "service-outage",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner initiate an effect that makes a run while Service Outage is active, then decline to pay the additional cost? If so, does that count as the “first run” on their turn?",
+      "answer": "Yes, the additional cost can be declined (and the run does not initiate). This does not count as the first run, as no run was initiated."
+    }
+  ]
+}

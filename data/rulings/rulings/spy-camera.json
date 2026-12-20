@@ -1,0 +1,15 @@
+{
+  "cardId": "spy-camera",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-01",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nDoes \"Limit 6 per deck.\" apply during a draft?",
+      "answer": "Yes. As it is part of the card text, this limit applies even during a draft."
+    }
+  ]
+}

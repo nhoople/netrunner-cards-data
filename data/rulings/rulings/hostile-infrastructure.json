@@ -1,0 +1,23 @@
+{
+  "cardId": "hostile-infrastructure",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Hostile Infrastructure does not resolve when the Corp trashes his or\nher cards, even as a result of a Runner ability (e.g. [Noise](/en/card/01001) forcing the Corp to trash the top card of R&D). [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2019-10-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If Hostile Infrastructure and any other Corp cards are trashed\nsimultaneously, Hostile Infrastructure will trigger for each\ncard trashed and do 1 net damage that many times. [Official FAQ/Updated for clarity Oct. 2019] [Relevant if playing [Apocalypse](/en/card/09030).]"
+    }
+  ]
+}

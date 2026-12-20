@@ -1,0 +1,15 @@
+{
+  "cardId": "dedicated-processor",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-25",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf Dedicated Processor is hosted on an icebreaker that is hosted on [Baba Yaga](/en/card/11088), does Baba Yaga gain \"2<span class=\"icon icon-credit\"></span>: +4 strength.\"?",
+      "answer": "Yes."
+    }
+  ]
+}

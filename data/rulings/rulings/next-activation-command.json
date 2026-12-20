@@ -1,0 +1,16 @@
+{
+  "cardId": "next-activation-command",
+  "rulings": [
+    {
+      "dateUpdate": "2020-04-10",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "uprising_release_notes"
+      ],
+      "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nCan Quetzal break a barrier subroutine when NEXT Activation Command is active?",
+      "answer": "No. Quetzal is a non-icebreaker card.\n\nCan the Runner click through bioroids if NEXT Activation Command is active?",
+      "followUpCut": true
+    }
+  ]
+}

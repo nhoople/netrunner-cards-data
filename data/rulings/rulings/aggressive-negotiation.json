@@ -1,0 +1,14 @@
+{
+  "cardId": "aggressive-negotiation",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-07",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Aggressive Negotiation can be played if the Corp scores an agenda\nduring step 1.1 of their draw phase. [Official FAQ]"
+    }
+  ]
+}

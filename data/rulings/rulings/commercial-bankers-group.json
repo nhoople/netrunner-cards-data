@@ -1,0 +1,15 @@
+{
+  "cardId": "commercial-bankers-group",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIf the only piece of ice protecting Commercial Bankers Group  is returned to hand by [Blue Sun](/en/card/06068) at the start of the Corp's turn, does the ability of the political asset still trigger?",
+      "answer": "Yes. If the Corp chooses to trigger Blue Sun before triggering the ability on Commercial Bankers Group, then when that ability resolves the \"if\" clause will be true and allow resolution."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cardId": "same-old-thing",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner cannot use Same Old Thing to play priority events. [Official FAQ]"
+    }
+  ]
+}

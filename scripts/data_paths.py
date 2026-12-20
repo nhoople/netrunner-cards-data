@@ -8,8 +8,8 @@
   set type, cycle, and layout records.
 - `data/formats/`: which cards are legal where. Formats, card pools,
   restrictions, and rotations.
-- `data/rulings/`: verified rulings, one file per title, and the ruling
-  sources.
+- `data/rulings/`: rulings, one file per title, each marked with its source
+  and whether the rules team verified it, and the ruling sources.
 
 The dataset's own bookkeeping sits outside `data/`, in `bookkeeping/`: the
 per-wave manifests the generators write, the supported-but-unsupported

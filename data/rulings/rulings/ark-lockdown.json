@@ -1,0 +1,15 @@
+{
+  "cardId": "ark-lockdown",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Corp name a card that is not in the heap when playing Ark Lockdown?",
+      "answer": "Yes. Abilities are only checked for their potential to change the game state to determine whether those abilities can be triggered. Once an ability begins resolving, it does not have to change the game state."
+    }
+  ]
+}

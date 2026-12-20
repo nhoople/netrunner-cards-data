@@ -1,0 +1,23 @@
+{
+  "cardId": "scavenge",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner can trash a program as [the] additional cost, and then\nreinstall that same program. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "As part of the install action, the Runner can trash installed\nprograms. [Official FAQ]"
+    }
+  ]
+}

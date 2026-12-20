@@ -1,0 +1,16 @@
+{
+  "cardId": "bloom",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-11",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nWhere does the Corp install the ice for Bloom's second subroutine?",
+      "answer": "The ice is installed in the position closer to the server than Bloom where the Runner would approach it after passing Bloom.\n\nIf the Corp uses [Wormhole](/en/card/07013) to resolve Bloom's first subroutine, where can the Corp install the ice?",
+      "followUpCut": true
+    }
+  ]
+}

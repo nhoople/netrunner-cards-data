@@ -1,0 +1,15 @@
+{
+  "cardId": "net-mercur",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nWhat does \"for anything\" on Net Mercur mean?",
+      "answer": "For the purposes of spending credits, credits on Net Mercur act like credits in your credit pool. However, if an effect makes the Runner lose all credits in their credit pool, credits on Net Mercur are not lost."
+    }
+  ]
+}

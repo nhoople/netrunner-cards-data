@@ -1,0 +1,14 @@
+{
+  "cardId": "nerve-agent",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Before accessing cards from HQ at step 4.5 of a run, the Runner\nchooses how many cards they want to access when using\nNerve Agent. [Official FAQ]"
+    }
+  ]
+}

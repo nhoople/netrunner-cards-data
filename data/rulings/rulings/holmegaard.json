@@ -1,0 +1,15 @@
+{
+  "cardId": "holmegaard",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes the trace for the subroutine on Holmegaard need to be successful to stop the Runner from accessing cards?",
+      "answer": "Yes. Interpret the text as if it said \"If successful\"."
+    }
+  ]
+}

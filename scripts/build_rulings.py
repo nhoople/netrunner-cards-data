@@ -1,9 +1,19 @@
 #!/usr/bin/env python3
 """Write data/rulings/rulings/<cardId>.json from the pinned Null Signal catalog.
 
-The catalog stores a NetrunnerDB ruling snapshot at v2/rulings/. Only
-rulings the rules team has verified are kept. A ruling explains the current
-text. It does not replace the rules file.
+The catalog stores a NetrunnerDB ruling snapshot at v2/rulings/. Every ruling
+on a card in the corpus is kept, each marked with where it came from
+(`source`, `sourceIds`) and whether the NSG rules team verified it. A ruling
+explains the current text. It does not replace the rules file.
+
+Numbering is stable: a card's rules-team-verified rulings come first, in the
+catalog's order, then the others. The engine cites a ruling as `card#n`, so a
+verified ruling keeps its number when unverified ones are added.
+
+NetrunnerDB's copy cut some answers short: a record keeps its first question
+and answer, then the next question with no answer. Such a record keeps that
+question and is marked `followUpCut`; the answer is in the document its
+`sourceIds` name in ruling-sources.json.
 
 Usage: python3 scripts/build_rulings.py
 """
@@ -33,12 +43,72 @@ def text_to_id(title: str) -> str:
     return "_".join(part for part in re.split(r"[^a-z0-9]+", text) if part)
 
 
+# `source`: what kind of document a ruling came from.
+SOURCE_KINDS = (
+    "rules_team",
+    "release_notes",
+    "faq",
+    "mwl",
+    "unattributed",
+)
+
+HEADING = re.compile(r"^####(.*)\n")
+# A bracketed tag that is not a link: `[Official FAQ]`, not `[Title](/en/...)`.
+TAG = re.compile(r"\[([^\]\[\n]{1,60})\](?!\()")
+UFAQ_NUMBER = re.compile(r"UFAQ (\d+)\b")
+
+
+def source_of(raw: dict) -> tuple[str, list[str]]:
+    """The source kind and the ruling-sources.json ids a ruling names.
+
+    NetrunnerDB keeps no source field: a Q&A ruling names its source in a
+    `####` heading line, and a text ruling in a `[...]` tag, usually the last.
+    A verified ruling with neither is the rules team's own.
+    """
+    text = raw.get("question") or raw.get("text_ruling") or ""
+    found = HEADING.match(text)
+    label = ""
+    if found:
+        label = re.sub(r"\([^)]*\)", "", found.group(1))
+    elif "text_ruling" in raw:
+        label = " ".join(TAG.findall(text))
+    ids: list[str] = []
+    kind = ""
+    if "Uprising Release Notes" in label:
+        kind, ids = "release_notes", ["uprising_release_notes"]
+    elif "Downfall Release Notes" in label:
+        kind, ids = "release_notes", ["downfall_release_notes"]
+    elif "Rules Team" in label:
+        kind, ids = "rules_team", ["nsg_rules_team"]
+    elif "UFAQ" in label:
+        kind = "faq"
+        number = UFAQ_NUMBER.search(label)
+        if number:
+            ids.append(f"ufaq_{number.group(1)}")
+        if "Boggs" in label:
+            ids.append("michael_boggs")
+        if "Damon Stone" in label:
+            ids.append("damon_stone")
+    elif "Official FAQ" in label:
+        kind, ids = "faq", ["official_faq"]
+    elif "MWL" in label:
+        kind = "mwl"
+    elif raw.get("nsg_rules_team_verified") is True:
+        kind, ids = "rules_team", ["nsg_rules_team"]
+    else:
+        kind = "unattributed"
+    return kind, ids
+
+
 def ruling_record(raw: dict) -> dict:
     if not isinstance(raw, dict):
         raise ValueError("ruling is not an object")
+    kind, ids = source_of(raw)
     record = {
         "dateUpdate": raw["date_update"],
         "rulesTeamVerified": raw["nsg_rules_team_verified"],
+        "source": kind,
+        "sourceIds": ids,
     }
     if "text_ruling" in raw:
         record["text"] = raw["text_ruling"]
@@ -48,12 +118,30 @@ def ruling_record(raw: dict) -> dict:
     return record
 
 
-def verified_rulings(raw_list: list[dict]) -> list[dict]:
-    return [
-        ruling_record(raw)
-        for raw in raw_list
-        if raw.get("nsg_rules_team_verified") is True
-    ]
+def cut_question(record: dict) -> str | None:
+    """The unanswered question a cut record's answer ends with, if any."""
+    answer = record.get("answer")
+    if not isinstance(answer, str):
+        return None
+    lines = [line.strip() for line in answer.strip().split("\n") if line.strip()]
+    if len(lines) < 2 or not lines[-1].endswith("?"):
+        return None
+    return lines[-1]
+
+
+def card_rulings(raw_list: list[dict]) -> list[dict]:
+    """Verified rulings first, in catalog order, so their numbers stay put."""
+    verified: list[dict] = []
+    others: list[dict] = []
+    for raw in raw_list:
+        record = ruling_record(raw)
+        if cut_question(record) is not None:
+            record["followUpCut"] = True
+        if raw.get("nsg_rules_team_verified") is True:
+            verified.append(record)
+        else:
+            others.append(record)
+    return verified + others
 
 
 def known_ids() -> set[str]:
@@ -87,7 +175,7 @@ def main() -> int:
 
     written = 0
     skipped = 0
-    unverified = 0
+    counts = {"verified": 0, "other": 0, "cut": 0}
     for path in sorted(source.glob("*.json")):
         raw_list = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(raw_list, list) or not raw_list:
@@ -100,10 +188,13 @@ def main() -> int:
         if card_id is None:
             skipped += 1
             continue
-        rulings = verified_rulings(raw_list)
-        if not rulings:
-            unverified += 1
-            continue
+        rulings = card_rulings(raw_list)
+        for ruling in rulings:
+            if ruling["rulesTeamVerified"]:
+                counts["verified"] += 1
+            else:
+                counts["other"] += 1
+            counts["cut"] += bool(ruling.get("followUpCut"))
         dest = OUT / f"{card_id}.json"
         if dest.exists():
             raise SystemExit(
@@ -116,8 +207,10 @@ def main() -> int:
         )
         written += 1
     print(
-        f"Wrote {written} ruling files to {OUT.relative_to(ROOT)}; "
-        f"skipped {unverified} with no verified ruling and {skipped} outside the corpus"
+        f"Wrote {written} ruling files to {OUT.relative_to(ROOT)} "
+        f"({counts['verified']} verified, {counts['other']} not verified, "
+        f"{counts['cut']} with a cut follow-up); "
+        f"skipped {skipped} outside the corpus"
     )
     return 0
 

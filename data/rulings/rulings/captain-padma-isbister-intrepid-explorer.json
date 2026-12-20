@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2022-09-10",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Can a player charge cards that have 2 or more power counters?",
       "answer": "Yes, a card that has 2 power counters qualifies as having at least 1 power counter."
     }

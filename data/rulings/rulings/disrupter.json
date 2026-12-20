@@ -1,0 +1,14 @@
+{
+  "cardId": "disrupter",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Disrupter cannot be used once the Corp has bid during a trace\nattempt. It must be used when the trace is being initiated, and it\nprevents the entire trace before re-initiating it with a base trace\nstrength of 0. [Official FAQ]"
+    }
+  ]
+}

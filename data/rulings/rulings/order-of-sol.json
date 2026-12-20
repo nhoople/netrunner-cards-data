@@ -1,0 +1,14 @@
+{
+  "cardId": "order-of-sol",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner gains 1 credit even during the resolution of another\nability (e.g., paying the cost to play a [Sure Gamble](/en/card/01050) with 5 credits in\ntheir credit pool). [Official FAQ]"
+    }
+  ]
+}

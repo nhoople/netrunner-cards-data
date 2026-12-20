@@ -1,0 +1,16 @@
+{
+  "cardId": "aumakua",
+  "rulings": [
+    {
+      "dateUpdate": "2017-10-17",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf there are cards installed in the root of a central server, how many times does Aumakua trigger?",
+      "answer": "Aumakua triggers once after the whole access step.\n\nDoes Aumakua trigger after the Runner accesses Archives?",
+      "followUpCut": true
+    }
+  ]
+}

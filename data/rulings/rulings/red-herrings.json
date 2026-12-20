@@ -1,0 +1,14 @@
+{
+  "cardId": "red-herrings",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-07",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Runner accesses an agenda from R&D and does not pay the\nadditional cost to steal it, they do not reveal it to the Corp. [Official FAQ]"
+    }
+  ]
+}

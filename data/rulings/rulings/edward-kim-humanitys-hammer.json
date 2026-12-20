@@ -1,0 +1,14 @@
+{
+  "cardId": "edward-kim-humanitys-hammer",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the first operation Edward Kim accesses is in Archives, then he\ncannot trash another operation with his ability that turn. [Official FAQ]"
+    }
+  ]
+}

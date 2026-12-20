@@ -1,0 +1,14 @@
+{
+  "cardId": "housekeeping",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Runner has 1 card in his or her grip and installs it,\nHousekeeping has no effect and does not prevent the install. (Only\nforced trashing through damage can result in a flatline.) [Official FAQ]"
+    }
+  ]
+}

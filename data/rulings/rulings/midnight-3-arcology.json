@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2022-10-22",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "What does “skip your discard step this turn” mean?",
       "answer": "You will not discard cards due to exceeding your maximum hand size this turn."
     }

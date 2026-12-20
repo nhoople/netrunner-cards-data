@@ -1,0 +1,23 @@
+{
+  "cardId": "keyhole",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The card trashed by Keyhole is trashed faceup. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If Keyhole is trashed during a run it initiated, the replacement effect\nis still resolved. [Official FAQ]"
+    }
+  ]
+}
