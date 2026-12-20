@@ -1,0 +1,14 @@
+{
+  "cardId": "rsvp",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner can spend zero credits after the subroutine on RSVP\nresolves to trash cards or trigger paid abilities. [Official FAQ] [eg to trash [Project Junebug](/en/card/01069), or use [Yog.0](/en/card/01014)]"
+    }
+  ]
+}

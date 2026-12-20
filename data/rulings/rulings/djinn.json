@@ -1,0 +1,23 @@
+{
+  "cardId": "djinn",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner cannot move other installed programs to Djinn when it is installed. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "When the Runner installs a program, they have the choice of installing it directly into their rig or on Djinn. Thy cannot move programs onto Djinn at a later point. [Official FAQ]"
+    }
+  ]
+}

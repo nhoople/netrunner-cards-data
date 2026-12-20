@@ -1,0 +1,15 @@
+{
+  "cardId": "shipment-from-tennin",
+  "rulings": [
+    {
+      "dateUpdate": "2017-06-23",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp play Shipment from Tennin on their first turn?",
+      "answer": "No. The Runner does not have a last turn to reference."
+    }
+  ]
+}

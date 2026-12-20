@@ -1,0 +1,14 @@
+{
+  "cardId": "itinerant-protesters",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp does not lose the game if they have a negative hand\nsize. [Official FAQ]"
+    }
+  ]
+}

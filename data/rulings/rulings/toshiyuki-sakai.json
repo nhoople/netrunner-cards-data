@@ -1,0 +1,14 @@
+{
+  "cardId": "toshiyuki-sakai",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The card that is swapped with Toshiyuki Sakai is installed. This halts\nthe resolution of the accessing step, taking the Runner back to the\nbeginning of accessing the newly installed card. [Official FAQ]"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "savant",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner use Savant to break 1 code gate subroutine?",
+      "answer": "Yes. Because the ability does not say \"if able\", it will resolve as much as possible when used."
+    }
+  ]
+}

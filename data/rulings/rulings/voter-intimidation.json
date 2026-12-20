@@ -1,0 +1,15 @@
+{
+  "cardId": "voter-intimidation",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nThe Runner has a copy of [Fan Site](/en/card/08085) in their score area. Can the Corp play Voter Intimidation?",
+      "answer": "Yes. Cards that move to a zone as agendas are considered to be agendas for all purposes."
+    }
+  ]
+}

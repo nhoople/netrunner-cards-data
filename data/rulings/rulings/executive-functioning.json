@@ -1,0 +1,15 @@
+{
+  "cardId": "executive-functioning",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes the trace for the subroutine on Executive Functioning need to be successful to do the brain damage?",
+      "answer": "Yes. Interpret the text as if it said \"If successful\"."
+    }
+  ]
+}

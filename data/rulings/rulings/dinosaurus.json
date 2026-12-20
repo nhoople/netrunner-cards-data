@@ -1,0 +1,23 @@
+{
+  "cardId": "dinosaurus",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If there is an icebreaker already installed on Dinosaurus, the Runner\ncan install a different icebreaker onto Dinosaurus, trashing the\npreviously installed icebreaker. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Runner has no free MU but a Dinosaurus that is not currently\nhosting an icebreaker, he can install an icebreaker on Dinosaurus\nwithout trashing a program. Declaring where a program is hosted is part of the install action, and so the memory cost of the program\ndoes not need to be taken into account. [Official FAQ]"
+    }
+  ]
+}

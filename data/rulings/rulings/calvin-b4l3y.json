@@ -1,0 +1,15 @@
+{
+  "cardId": "calvin-b4l3y",
+  "rulings": [
+    {
+      "dateUpdate": "2019-04-27",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nDoes Calvin B4L3Y’s last ability trigger when it’s unrezzed or not installed?",
+      "answer": "No."
+    }
+  ]
+}

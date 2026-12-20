@@ -1,0 +1,16 @@
+{
+  "cardId": "the-noble-path",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan the Runner play The Noble Path if it is the only card in their grip?",
+      "answer": "Yes. There is no stipulation on the card that requires at least one card to be trashed.\n\nDoes The Noble Path prevent the damage dealt by [Dedicated Response Team](/en/card/02118)?",
+      "followUpCut": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cardId": "always-be-running",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Programs that make a run, such as Sneakdoor Beta, Keyhole, etc., **do\nnot** fulfill the requirement to make a run on Always Be Running. [Official FAQ]"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cardId": "wormhole",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The subroutine that resolves is not considered to be on Wormhole\n(e.g. when the Corp uses Wormhole with cards like [Data Raven](/en/card/01088) or\n[Viktor 2.0](/en/card/03019), the power counters are placed on those cards and not\nWormhole). [Official FAQ]"
+    }
+  ]
+}

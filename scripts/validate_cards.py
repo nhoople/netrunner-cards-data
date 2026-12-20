@@ -526,11 +526,17 @@ def check_printings(card_ids: dict[str, Path], waves: dict) -> int:
     return errors
 
 
+# Where a ruling came from; build_rulings.py's SOURCE_KINDS.
+RULING_SOURCE_KINDS = ("rules_team", "release_notes", "faq", "mwl", "unattributed")
+
+
 def check_rulings(card_ids: dict[str, Path]) -> int:
     directory = RULINGS_DIR
     if not directory.is_dir():
         print(f"rulings directory missing: {directory.relative_to(ROOT)}")
         return 1
+    sources = json.loads(REFERENCE_FILES["ruling-sources.json"].read_text("utf-8"))
+    source_ids = {entry["id"] for entry in sources}
     errors = 0
     for path in sorted(directory.glob("*.json")):
         raw = json.loads(path.read_text(encoding="utf-8"))
@@ -556,8 +562,17 @@ def check_rulings(card_ids: dict[str, Path]) -> int:
             ):
                 print(f"{where}: dateUpdate is missing")
                 errors += 1
-            if ruling.get("rulesTeamVerified") is not True:
-                print(f"{where}: rulesTeamVerified is not true")
+            if not isinstance(ruling.get("rulesTeamVerified"), bool):
+                print(f"{where}: rulesTeamVerified is not true or false")
+                errors += 1
+            if ruling.get("source") not in RULING_SOURCE_KINDS:
+                print(
+                    f"{where}: source {ruling.get('source')!r} is not one of {RULING_SOURCE_KINDS}"
+                )
+                errors += 1
+            ids = ruling.get("sourceIds")
+            if not isinstance(ids, list) or any(id_ not in source_ids for id_ in ids):
+                print(f"{where}: sourceIds {ids!r} must name ruling-sources.json ids")
                 errors += 1
             has_text = bool(isinstance(ruling.get("text"), str) and ruling["text"])
             has_question = bool(
@@ -570,7 +585,21 @@ def check_rulings(card_ids: dict[str, Path]) -> int:
             if has_text == (has_question or has_answer) or (has_question != has_answer):
                 print(f"{where}: needs text, or a question and an answer")
                 errors += 1
-            allowed = {"dateUpdate", "rulesTeamVerified", "text", "question", "answer"}
+            if "followUpCut" in ruling and (
+                ruling["followUpCut"] is not True or not has_answer
+            ):
+                print(f"{where}: followUpCut is only true, on a question and answer")
+                errors += 1
+            allowed = {
+                "dateUpdate",
+                "rulesTeamVerified",
+                "source",
+                "sourceIds",
+                "followUpCut",
+                "text",
+                "question",
+                "answer",
+            }
             extra = set(ruling) - allowed
             if extra:
                 print(f"{where}: unknown fields {sorted(extra)}")

@@ -1,0 +1,16 @@
+{
+  "cardId": "kill-switch",
+  "rulings": [
+    {
+      "dateUpdate": "2018-04-06",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_22",
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 22](http://ancur.wikia.com/wiki/The_Devil_and_the_Dragon_UFAQ) [Michael Boggs]\nIs the Runner required to reveal agendas accessed from R&D while Kill Switch is active?",
+      "answer": "Yes."
+    }
+  ]
+}

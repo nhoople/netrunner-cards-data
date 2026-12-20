@@ -1,0 +1,15 @@
+{
+  "cardId": "digital-rights-management",
+  "rulings": [
+    {
+      "dateUpdate": "2020-04-15",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "uprising_release_notes"
+      ],
+      "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nCan the Corp play Digital Rights Management on the first turn of the game?",
+      "answer": "No. The \"Play only if…\" restriction is not satisfied, because there is no \"Runner's last turn\" to check as to whether there were any successful runs on HQ."
+    }
+  ]
+}

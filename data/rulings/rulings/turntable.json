@@ -1,0 +1,14 @@
+{
+  "cardId": "turntable",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Agendas switched with Turntable keep any hosted counters or cards\non them, but their text is not active. [Official FAQ]"
+    }
+  ]
+}

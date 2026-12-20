@@ -1,0 +1,14 @@
+{
+  "cardId": "bank-job",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner can take credits from Bank Job if they made a\nsuccessful run on an empty server. [Official FAQ]"
+    }
+  ]
+}

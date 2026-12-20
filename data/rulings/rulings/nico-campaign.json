@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2021-10-10",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "If the Runner trashes [Nico Campaign](/en/card/30037), does the Corp draw a card?",
       "answer": "No. The Corp only draws a card if [Nico Campaign](/en/card/30037) is trashed by its own ability."
     }

@@ -1,0 +1,15 @@
+{
+  "cardId": "khan-savvy-skiptracer",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes Khan’s ability trigger if an encountered ice is trashed?",
+      "answer": "Yes. Ice that is uninstalled while it is being approached or encountered is immediately passed."
+    }
+  ]
+}

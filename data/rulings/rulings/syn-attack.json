@@ -1,0 +1,15 @@
+{
+  "cardId": "syn-attack",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Corp choose to discard 2 cards if they have 1 or fewer cards in HQ?",
+      "answer": "No, in that case they must choose to draw 4 cards."
+    }
+  ]
+}

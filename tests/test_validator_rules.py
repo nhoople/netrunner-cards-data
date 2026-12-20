@@ -444,6 +444,8 @@ def test_a_pack_card_with_no_printing_in_that_pack_fails() -> None:
 RULING = {
     "dateUpdate": "2020-01-01",
     "rulesTeamVerified": True,
+    "source": "rules_team",
+    "sourceIds": ["nsg_rules_team"],
     "question": "Can I?",
     "answer": "Yes.",
 }
@@ -505,9 +507,41 @@ def test_a_ruling_with_no_date_fails() -> None:
         fails_once(one_ruling(dateUpdate=bad), "dateUpdate is missing")
 
 
-def test_a_ruling_the_rules_team_has_not_verified_fails() -> None:
-    for bad in (None, False, "true"):
-        fails_once(one_ruling(rulesTeamVerified=bad), "rulesTeamVerified is not true")
+def test_a_ruling_the_rules_team_has_not_verified_passes() -> None:
+    passes(
+        one_ruling(
+            rulesTeamVerified=False,
+            source="faq",
+            sourceIds=["ufaq_24", "michael_boggs"],
+        )
+    )
+
+
+def test_a_ruling_with_no_verified_mark_fails() -> None:
+    for bad in (None, "true", 1):
+        fails_once(
+            one_ruling(rulesTeamVerified=bad), "rulesTeamVerified is not true or false"
+        )
+
+
+def test_a_ruling_with_no_known_source_fails() -> None:
+    for bad in (None, "forum", ""):
+        fails_once(one_ruling(source=bad), "is not one of")
+
+
+def test_a_ruling_naming_an_unknown_source_id_fails() -> None:
+    for bad in (None, "nsg_rules_team", ["ufaq_99"], ["nsg_rules_team", "forum"]):
+        fails_once(one_ruling(sourceIds=bad), "must name ruling-sources.json ids")
+    passes(one_ruling(source="unattributed", sourceIds=[]))
+
+
+def test_a_cut_follow_up_is_marked_only_on_a_question() -> None:
+    passes(one_ruling(followUpCut=True, answer="Yes.\n\nAnd then?"))
+    fails_once(one_ruling(followUpCut=False), "followUpCut is only true")
+    fails_once(
+        one_ruling(question=None, answer=None, text="It does.", followUpCut=True),
+        "followUpCut is only true",
+    )
 
 
 def test_a_ruling_with_both_or_neither_text_and_question_fails() -> None:
@@ -523,7 +557,7 @@ def test_a_ruling_with_both_or_neither_text_and_question_fails() -> None:
 
 
 def test_a_ruling_with_an_unknown_field_fails() -> None:
-    fails_once(one_ruling(source="forum"), "unknown fields ['source']")
+    fails_once(one_ruling(restoredFrom="forum"), "unknown fields ['restoredFrom']")
 
 
 # --- check_legality -------------------------------------------------------

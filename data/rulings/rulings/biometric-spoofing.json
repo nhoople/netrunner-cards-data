@@ -1,0 +1,15 @@
+{
+  "cardId": "biometric-spoofing",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner use Biometric Spoofing to prevent 1 damage?",
+      "answer": "Yes. Because the ability does not say \"if able\", it will resolve as much as possible when used."
+    }
+  ]
+}

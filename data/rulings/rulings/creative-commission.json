@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2021-10-10",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Can the Runner play [Creative Commission](/en/card/30020) if they only have 1 click left?",
       "answer": "Yes. The Runner only needs to spend the 1 click required for the basic action to play an event. The second sentence on [Creative Commission](/en/card/30020) is part of its effect, not a cost to play the card."
     }

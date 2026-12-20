@@ -1,0 +1,23 @@
+{
+  "cardId": "the-cleaners",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Cleaners adds an additional point of damage to the source of\nthe damage before any damage is prevented. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Cleaners can add unpreventable meat damage if the source is\nalso unpreventable. [Official FAQ]"
+    }
+  ]
+}

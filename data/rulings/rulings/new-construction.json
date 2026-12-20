@@ -1,0 +1,15 @@
+{
+  "cardId": "new-construction",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan the Corp install ice with New Construction's ability?",
+      "answer": "No, ice is installed protecting a server not in a server."
+    }
+  ]
+}

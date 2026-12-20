@@ -1,0 +1,15 @@
+{
+  "cardId": "harishchandra-ent-where-youre-the-star",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nIf a tagged Runner is damaged while playing against Harischandra Ent., how is the damage resolved?",
+      "answer": "Damage is still random. In practice, the Runner should hide and shuffle their grip, suffer damage as normal, then reveal their grip again."
+    }
+  ]
+}

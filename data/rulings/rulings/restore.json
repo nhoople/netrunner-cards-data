@@ -1,0 +1,16 @@
+{
+  "cardId": "restore",
+  "rulings": [
+    {
+      "dateUpdate": "2017-10-17",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use Restore to install an agenda from Archives and remove any other copies of that agenda from the game?",
+      "answer": "Yes.\n\nCan the Corp use Restore to install an asset, upgrade, or ice from Archives that they don't have enough credits to rez?",
+      "followUpCut": true
+    }
+  ]
+}

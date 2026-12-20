@@ -1,0 +1,16 @@
+{
+  "cardId": "tranquility-home-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2020-04-10",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "uprising_release_notes"
+      ],
+      "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nDoes Tranquility Home Grid's \"Remote server only.\" restriction apply even while it is unrezzed?",
+      "answer": "Yes. It cannot even be installed into the root of a central server.\n\nCan Tranquility Home Grid be swapped to a central server?",
+      "followUpCut": true
+    }
+  ]
+}

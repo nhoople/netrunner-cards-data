@@ -1,0 +1,14 @@
+{
+  "cardId": "restoring-face",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp can trash a facedown card, but must reveal it to the\nRunner. The card is still trashed facedown. [Official FAQ]"
+    }
+  ]
+}

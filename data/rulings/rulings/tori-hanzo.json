@@ -1,0 +1,23 @@
+{
+  "cardId": "tori-hanzo",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The first net damage can be prevented/avoided before Tori Hanzō’s\nreplacement ability resolves. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the first instance of net damage is prevented by another effect or\nreplaced with Tori Hanzō’s own effect, Tori Hanzō cannot trigger for\nthe remainder of the run. [Official FAQ]"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "cardId": "marilyn-campaign",
+  "rulings": [
+    {
+      "dateUpdate": "2022-04-24",
+      "rulesTeamVerified": false,
+      "source": "unattributed",
+      "sourceIds": [],
+      "question": "If [Marilyn Campaign](https://netrunnerdb.com/en/card/31042) is installed but unrezzed, can the Corp still shuffle it into R&D when it is trashed?",
+      "answer": "No. The interrupt ability on [Marilyn Campaign](https://netrunnerdb.com/en/card/31042) is not active while the source card is unrezzed."
+    }
+  ]
+}

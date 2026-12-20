@@ -1,0 +1,14 @@
+{
+  "cardId": "targeted-marketing",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp cannot gain 10 credits when the Runner plays a current\nthat trashes Targeted Marketing (if the current was named when\nTargeted Marketing was played). Targeted Marketing is trashed\nbefore its ability resolves. [Official FAQ]"
+    }
+  ]
+}

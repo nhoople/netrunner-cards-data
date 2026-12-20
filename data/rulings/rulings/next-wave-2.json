@@ -1,0 +1,15 @@
+{
+  "cardId": "next-wave-2",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-11",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Corp use [Bifrost Array](/en/card/06081) or [24/7 News Cycle](/en/card/09019) to trigger the ability on NEXT Wave 2?",
+      "answer": "No, NEXT Wave 2 does not have an explicit “when scored” ability on it because its ability has an additional condition."
+    }
+  ]
+}

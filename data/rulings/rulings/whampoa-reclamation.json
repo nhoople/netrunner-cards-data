@@ -1,0 +1,16 @@
+{
+  "cardId": "whampoa-reclamation",
+  "rulings": [
+    {
+      "dateUpdate": "2017-06-23",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use the ability on Whampoa Reclamation to add the card used to pay for the ability to the bottom of R&D?",
+      "answer": "Yes.\n\nCan the Corp use Whampoa Reclamation while there are no cards in Archives?",
+      "followUpCut": true
+    }
+  ]
+}

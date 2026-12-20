@@ -1,0 +1,15 @@
+{
+  "cardId": "georgia-emelyov",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan the Corp move Georgia Emelyov to a new remote server?",
+      "answer": "No. Georgia Emelyov must be moved to another server that already exists. New remote servers can only be made during installations."
+    }
+  ]
+}

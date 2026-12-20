@@ -1,0 +1,16 @@
+{
+  "cardId": "contaminate",
+  "rulings": [
+    {
+      "dateUpdate": "2018-05-07",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_23",
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 23](http://ancur.wikia.com/wiki/Whispers_in_Nalubaale_UFAQ) [Michael Boggs]\nCan the Runner play Contaminate if the only installed Runner cards are virus programs and a [Hivemind](/en/card/07042) with a virus counter on it?",
+      "answer": "No."
+    }
+  ]
+}

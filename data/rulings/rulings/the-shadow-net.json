@@ -1,0 +1,15 @@
+{
+  "cardId": "the-shadow-net",
+  "rulings": [
+    {
+      "dateUpdate": "2017-08-29",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner use The Shadow Net to play a priority event?",
+      "answer": "No. The first click would have been spent to use The Shadow Net instead of on playing the priority event."
+    }
+  ]
+}

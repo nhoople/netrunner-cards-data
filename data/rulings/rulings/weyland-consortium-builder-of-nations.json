@@ -1,0 +1,16 @@
+{
+  "cardId": "weyland-consortium-builder-of-nations",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes Builder of Nations trigger when a piece of ice with advancement tokens on it is trashed?",
+      "answer": "Yes. When an encountered piece of ice is uninstalled, the encounter immediately ends.\n\nDoes Builder of Nations trigger for a piece of ice without any advancement tokens on it that is protecting a server in which [Satellite Grid](/en/card/07023) is installed and rezzed?",
+      "followUpCut": true
+    }
+  ]
+}

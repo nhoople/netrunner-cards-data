@@ -1,0 +1,15 @@
+{
+  "cardId": "seidr-adaptive-barrier",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-11",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes Seidr Adaptive Barrier have +1 strength from itself?",
+      "answer": "Yes."
+    }
+  ]
+}

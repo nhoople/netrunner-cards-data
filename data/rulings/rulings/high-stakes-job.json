@@ -1,0 +1,15 @@
+{
+  "cardId": "high-stakes-job",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-01",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nWhen does High-Stakes Job trigger?",
+      "answer": "High-Stakes Job triggers as soon as a successful run ends, similar to [Dirty Laundry](/en/card/03052) or [Doppelgänger](/en/card/02064)?"
+    }
+  ]
+}

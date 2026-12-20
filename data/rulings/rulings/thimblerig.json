@@ -1,0 +1,17 @@
+{
+  "cardId": "thimblerig",
+  "rulings": [
+    {
+      "dateUpdate": "2020-06-18",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_24",
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nIf the Runner uses Inversificator to swap Thimblerig in for another piece of ice, can the Corp then swap Thimblerig away with another piece of ice?",
+      "answer": "No. Thimblerig was not the ice installed in the position the Runner is passing at the time that the pass occurred.\n\nIf the Runner passes Thimblerig, then Corp swaps it with a [Kakugo](/en/card/12013), does the Runner suffer 1 net damage?",
+      "followUpCut": true
+    }
+  ]
+}

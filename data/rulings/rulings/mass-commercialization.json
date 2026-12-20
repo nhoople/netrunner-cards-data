@@ -1,0 +1,15 @@
+{
+  "cardId": "mass-commercialization",
+  "rulings": [
+    {
+      "dateUpdate": "2017-06-23",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf [Tennin Institute](/en/card/05003) has placed an advancement token on a Runner card, does that increase the credits gained from Mass Commercialization?",
+      "answer": "Yes."
+    }
+  ]
+}

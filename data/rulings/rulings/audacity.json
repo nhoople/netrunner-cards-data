@@ -1,0 +1,15 @@
+{
+  "cardId": "audacity",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-25",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nDoes Audacity count itself toward the required number of cards in HQ?",
+      "answer": "Yes."
+    }
+  ]
+}

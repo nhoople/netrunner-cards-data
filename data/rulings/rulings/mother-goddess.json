@@ -1,0 +1,14 @@
+{
+  "cardId": "mother-goddess",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Mother Goddess only gains the subtypes of other ice while it is\nrezzed. [Official FAQ]"
+    }
+  ]
+}

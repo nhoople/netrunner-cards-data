@@ -4,6 +4,10 @@
     {
       "dateUpdate": "2021-10-11",
       "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Is [Hansei Review](/en/card/30048) a card in HQ while its own ability is resolving?",
       "answer": "No. Operations and events are placed into the play area before they begin to resolve."
     }

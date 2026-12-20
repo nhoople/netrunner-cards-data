@@ -1,0 +1,16 @@
+{
+  "cardId": "storgotic-resonator",
+  "rulings": [
+    {
+      "dateUpdate": "2019-04-27",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nDoes Storgotic Resonator get a counter when the Corp clears a Runner current matching the Runner’s identity faction?",
+      "answer": "No. Currents are trashed by the game rules, not by a player.\n\nDoes Storgotic Resonator get a counter when the Corp trashes a daemon hosting a card matching the Runner’s identity faction?",
+      "followUpCut": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "chrysalis",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nCan the Runner use [Political Operative](/en/card/10043) to trash a rezzed Chrysalis?",
+      "answer": "Yes."
+    }
+  ]
+}

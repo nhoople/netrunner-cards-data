@@ -25,7 +25,7 @@ Every folder in the repository is listed here. `tests/test_layout_map.py` (run b
 | `data/print/printed/` | One file per title: the printed text |
 | `data/print/printings/` | One file per printing |
 | `data/rulings/` | Rulings: the folder below and `ruling-sources.json` (where a ruling came from) |
-| `data/rulings/rulings/` | One file per title with a verified ruling |
+| `data/rulings/rulings/` | One file per title with a ruling |
 | `data/formats/` | Which cards are legal where: the three folders below and `rotations.json` (rotation dates and the waves that left a format) |
 | `data/formats/formats/` | One file per format |
 | `data/formats/card-pools/` | The waves legal in one snapshot of a format |
@@ -63,7 +63,7 @@ Tags before `v1.148.0` use the earlier flat layout: the same files without the g
 | [`data/formats/restrictions/`](data/formats/restrictions/) | Ban lists, Most Wanted Lists, and balance updates: banned and restricted titles, influence points, and agenda caps |
 | [`data/formats/rotations.json`](data/formats/rotations.json) | Rotation dates and the waves that left a format |
 | **Rulings** | |
-| [`data/rulings/rulings/`](data/rulings/rulings/) | One file per title with a rules-team-verified ruling (`<id>.json`). Taken from the pinned catalog's `v2/rulings/` snapshot of the NetrunnerDB rulings API. Unverified rulings are left out. A ruling explains the card text; an erratum changes the text itself |
+| [`data/rulings/rulings/`](data/rulings/rulings/) | One file per title with a ruling (`<id>.json`). Taken from the pinned catalog's `v2/rulings/` snapshot of the NetrunnerDB rulings API. Each ruling has `rulesTeamVerified` (the NSG rules team verified it), `source` (`rules_team`, `release_notes`, `faq`, `mwl` or `unattributed`) and `sourceIds` (ids in `ruling-sources.json`, read from the ruling's heading or tag). A title's verified rulings come first, so their numbers stay put when others are added. `followUpCut: true` marks a ruling whose answer ends in a follow-up question NetrunnerDB's copy cut off; its answer is in the source document. A ruling explains the card text; an erratum changes the text itself |
 | `data/rulings/ruling-sources.json` | The catalog's ruling sources: where a ruling came from |
 
 `corpusOrder` in [`data/rules/pool.json`](data/rules/pool.json) is the release order, and every wave there is supported. The order is FFG Core through Kitara, Reign and Reverie, Magnum Opus (`mor` absorbed), System Core 2019, Downfall, Uprising, then Gateway through Vantage Point. Floor **`v1.147.8`**.
@@ -84,7 +84,6 @@ Tags before `v1.148.0` use the earlier flat layout: the same files without the g
 
 | Item | Upstream | Why it waits |
 | --- | --- | --- |
-| Unverified rulings | `v2/rulings/` | Only rulings with `nsg_rules_team_verified` are kept |
 | Translations | `v2/translations/` | Locale display, not play |
 | Pronouns, pronunciation, narrative text | fields on `v2/cards/` | Display flavor, not used by the engine or the table. Designer credit is no longer deferred: the catalog's `attribution` field is stored on `data/print/printed/` |
 | Prebuilt decks | `prebuilts.json` | Six published deck lists |
@@ -132,7 +131,7 @@ console.log(pool.corpusOrder, marjanah.title);
 
 **Authoritative list:** [`data/rules/pool.json`](data/rules/pool.json) — **68/68** waves `supported` (`corpusOrder`, each wave’s `status`, and its card counts). The summary above is the boundary. Pack membership and card counts live in the pool. Card files are grouped by side and type.
 
-**What the data contains:** Card files are grouped by side and type. Each title has `deckLimit` and a printed sentence. Printings, verified rulings, format pools, ban lists, and rotations are separate files.
+**What the data contains:** Card files are grouped by side and type. Each title has `deckLimit` and a printed sentence. Printings, rulings, format pools, ban lists, and rotations are separate files.
 
 **Next:** Idle / absorb-only until next NSG pack after VP or CR bump. Skip `napd`/draft/championship; defer `tdc`. GitHub Releases only at set-complete or explicit manual — not per-slice.
 

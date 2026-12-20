@@ -1,0 +1,15 @@
+{
+  "cardId": "mumbad-construction-co",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "####UFAQ [Damon Stone]\nDoes moving an advancement token from Mumbad Construction Co. to a public agenda trigger its ability?",
+      "answer": "No. Neither placing nor moving advancement tokens is considered the same as advancing a card."
+    }
+  ]
+}

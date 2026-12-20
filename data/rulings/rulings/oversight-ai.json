@@ -1,0 +1,32 @@
+{
+  "cardId": "oversight-ai",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Playing Oversight AI does not give [Haas-Bioroid: Engineering the Future](/en/card/01054) 1<span class=\"icon icon-credit\"></span> for an install. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Oversight AI is treated as a condition counter, and is no longer an\noperation, while it is active. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Oversight AI is trashed to the Archives if the host ice is uninstalled. [Official FAQ]"
+    }
+  ]
+}

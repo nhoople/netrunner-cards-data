@@ -1,0 +1,15 @@
+{
+  "cardId": "top-hat",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-14",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nDoes Top Hat allow the Runner to see the top cards of R&D before choosing which to access?",
+      "answer": "No."
+    }
+  ]
+}

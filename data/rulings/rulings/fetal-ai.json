@@ -1,0 +1,14 @@
+{
+  "cardId": "fetal-ai",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner must pay the 2<span class=\"icon icon-credit\"></span> to steal Fetal AI from Archives. [Official FAQ]"
+    }
+  ]
+}

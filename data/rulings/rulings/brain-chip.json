@@ -1,0 +1,14 @@
+{
+  "cardId": "brain-chip",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Runner has negative agenda points, Brain Chip does not lower\nhis or her hand size or MU: these cannot be increased by a negative\nnumber. [Official FAQ] [Negative agenda points can be gained from [News Team](/en/card/09009) or [Shi.Kyū](/en/card/05011).]"
+    }
+  ]
+}

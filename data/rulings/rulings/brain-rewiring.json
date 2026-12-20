@@ -1,0 +1,15 @@
+{
+  "cardId": "brain-rewiring",
+  "rulings": [
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nWhat is randomized by Brain Rewiring? Which cards are selected from the grip, or the order they are put on the bottom of the stack?",
+      "answer": "Both."
+    }
+  ]
+}

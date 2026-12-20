@@ -1,0 +1,15 @@
+{
+  "cardId": "golden",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-12",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####UFAQ [Michael Boggs]\nCan the Runner use Golden to derez [Troll](/en/card/06108)?",
+      "answer": "No. The Runner cannot use Golden to break any subroutines on Troll, so the usage requirement for Golden has no way of being satisfied."
+    }
+  ]
+}

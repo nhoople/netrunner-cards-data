@@ -1,0 +1,14 @@
+{
+  "cardId": "taurus",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the Corp’s trace strength is 5 or greater, Taurus trashes a piece\nof hardware even if the trace was unsuccessful. This also applies to\n[Gemini](/en/card/06084), [Sagittarius](/en/card/06082), and [Virgo](/en/card/06109). [Official FAQ]"
+    }
+  ]
+}

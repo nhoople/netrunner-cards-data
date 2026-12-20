@@ -1,0 +1,33 @@
+{
+  "cardId": "false-lead",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "False Lead cannot be forfeited unless the Runner can lose 2 clicks. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp can forfeit 2 copies of False Lead at 1.1 to force the Runner\nto lose 4 clicks. The turn advances to the Runner’s discard phase\nafter 1.2 resolves and the Runner has no clicks. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2020-04-23",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "uprising_release_notes"
+      ],
+      "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nThis card is a reprint. Has anything changed about how False Lead works?",
+      "answer": "No. The original wording of False Lead used an “if able” clause to accomplish the same thing as the condition in the new wording, but we feel that the new wording is much clearer."
+    }
+  ]
+}

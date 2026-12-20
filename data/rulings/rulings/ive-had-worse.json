@@ -1,0 +1,23 @@
+{
+  "cardId": "ive-had-worse",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Runner trashes all cards from the damage before drawing for\nI’ve Had Worse. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "I’ve Had Worse cannot prevent the Runner from being flatlined if\nthe Runner takes more damage than the number of cards in their grip. [Official FAQ]"
+    }
+  ]
+}

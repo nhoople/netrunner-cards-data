@@ -1,0 +1,32 @@
+{
+  "cardId": "power-shutdown",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp must choose X before trashing cards from R&D. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp cannot choose a number that is greater than the number\nof cards in R&D. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The Corp can play Power Shutdown even if the Runner has no\ninstalled cards. [Official FAQ]"
+    }
+  ]
+}

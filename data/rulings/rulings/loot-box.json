@@ -1,0 +1,15 @@
+{
+  "cardId": "loot-box",
+  "rulings": [
+    {
+      "dateUpdate": "2019-04-27",
+      "rulesTeamVerified": false,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat happens if Loki gains Loot Box’s subroutines and they resolve?",
+      "answer": "With the recent changes to self-reference templating, “this ice” refers to Loki and Loki will trash itself when the subroutines resolve."
+    }
+  ]
+}

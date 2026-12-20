@@ -1,0 +1,15 @@
+{
+  "cardId": "lewi-guilherme",
+  "rulings": [
+    {
+      "dateUpdate": "2017-12-29",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nAt the start of the Runner's turn, can they choose to trash Lewi Guilherme and use [Fall Guy](/en/card/04106) to prevent Lewi from being trashed?",
+      "answer": "Yes."
+    }
+  ]
+}

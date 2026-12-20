@@ -1,0 +1,15 @@
+{
+  "cardId": "helheim-servers",
+  "rulings": [
+    {
+      "dateUpdate": "2017-07-21",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use a Helheim Servers installed in the root of HQ if there is no ice protecting HQ?",
+      "answer": "No. The effect does not have the potential to cause a change in the game state, so it cannot be used."
+    }
+  ]
+}

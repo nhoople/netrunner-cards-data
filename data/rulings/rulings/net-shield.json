@@ -1,0 +1,23 @@
+{
+  "cardId": "net-shield",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Net Shield can prevent a single point of net damage each turn. It\ndoes not prevent all net damage from a single source. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-08",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "Multiple Net Shields cannot prevent more damage. [Official FAQ]"
+    }
+  ]
+}

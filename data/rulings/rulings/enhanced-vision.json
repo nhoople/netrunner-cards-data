@@ -1,0 +1,14 @@
+{
+  "cardId": "enhanced-vision",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "The revealed card is no longer revealed during the access phase; it\nimmediately returns to its unrevealed state after the Corp shows the\ncard to the Runner. [Official FAQ]"
+    }
+  ]
+}

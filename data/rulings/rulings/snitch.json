@@ -1,0 +1,23 @@
+{
+  "cardId": "snitch",
+  "rulings": [
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the outermost piece of ice on a server is unrezzed, the Runner\ncan use Snitch to look at it and then decide to jack out before\nencountering it. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2017-04-09",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "official_faq"
+      ],
+      "text": "If the expose effect is prevented, the Runner can still jack out. [Official FAQ]"
+    }
+  ]
+}
