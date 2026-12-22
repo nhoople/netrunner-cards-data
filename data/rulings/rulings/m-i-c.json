@@ -1,0 +1,15 @@
+{
+  "cardId": "m-i-c",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp trash M.I.C to end the run after the runner has broken Envelopment’s “End the run” subroutines, but before the “Trash this ice” subroutine resolves?",
+      "answer": "Yes."
+    }
+  ]
+}

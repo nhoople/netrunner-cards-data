@@ -2,15 +2,14 @@
   "cardId": "netchip",
   "rulings": [
     {
-      "dateUpdate": "2017-05-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nThere are four NetChips installed, and one of them is hosting an [Endless Hunger](/en/card/09033). A different NetChip is trashed. Is the Endless Hunger trashed as a result?",
-      "answer": "Yes, as the hosting restriction applies at all times. Cards can host any other game object by default, but abilities can define limitations on the capability to host.\n\nThere are four NetChips installed, and one of them is hosting an Endless Hunger. At the start of the Runner’s turn, [Dr. Lovegood](/en/card/09042) blanks the text of that NetChip. Is the Endless Hunger trashed as a result?",
-      "followUpCut": true
+      "answer": "Yes, as the hosting restriction applies at all times. Cards can host any other game object by default, but abilities can define limitations on the capability to host.\n\nThere are four NetChips installed, and one of them is hosting an Endless Hunger. At the start of the Runner’s turn, [Dr. Lovegood](/en/card/09042) blanks the text of that NetChip. Is the Endless Hunger trashed as a result?\n\nNo. Because cards can host any other game object by default, NetChip losing the restriction causes it to have no hosting restrictions, and the Endless Hunger remains. The Runner may, however, be forced to trash Endless Hunger (and/or other programs) because it will count against their MU until the end of the turn.\n\nDoes \"Limit 6 per deck.\" apply during a draft?\n\nYes. As it is part of the card text, this limit applies even during a draft."
     }
   ]
 }

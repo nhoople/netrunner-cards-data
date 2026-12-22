@@ -11,7 +11,39 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nIf the Runner uses Inversificator to swap Thimblerig in for another piece of ice, can the Corp then swap Thimblerig away with another piece of ice?",
       "answer": "No. Thimblerig was not the ice installed in the position the Runner is passing at the time that the pass occurred.\n\nIf the Runner passes Thimblerig, then Corp swaps it with a [Kakugo](/en/card/12013), does the Runner suffer 1 net damage?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2023-10-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the runner passes a piece of ice after fully breaking it, and uses Inversificator to swap it to another position, can \"when the runner passes this ice\" abilities on that ice still resolve?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-09-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner uses Inversificator to swap Thimblerig in for another piece of ice, can the Corp then swap Thimblerig away with another piece of ice?",
+      "answer": "No. Thimblerig was not the ice installed and broken in the position the Runner is passing at the time that the pass occurred.\n\nUpdated (2023.09)."
+    },
+    {
+      "dateUpdate": "2023-10-10",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_24",
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ 24 [Michael Boggs]\nIf the Runner passes Thimblerig, then Corp swaps it with a Kakugo, does the Runner suffer 1 net damage?",
+      "answer": "No. Kakugo was not the ice in the position being passed at the time that its trigger condition would have been met."
     }
   ]
 }

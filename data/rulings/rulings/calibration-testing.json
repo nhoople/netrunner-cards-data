@@ -2,8 +2,8 @@
   "cardId": "calibration-testing",
   "rulings": [
     {
-      "dateUpdate": "2017-12-29",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-10-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

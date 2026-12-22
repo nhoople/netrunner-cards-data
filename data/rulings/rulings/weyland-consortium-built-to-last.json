@@ -9,7 +9,8 @@
         "nsg_rules_team"
       ],
       "question": "What does “if it had no advancement counters” mean?",
-      "answer": "Usually, it simply refers to the first time you advance a card."
+      "answer": "Usually, it simply refers to the first time you advance a card.",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2021-10-11",
@@ -30,6 +31,16 @@
       ],
       "question": "If the Corp is playing [Weyland Consortium: Built to Last](/en/card/30059) and uses [Success](/en/card/12078) to advance a card multiple times at once, how many credits do they gain?",
       "answer": "Success advances its target multiple times in sequence, not simultaneously. Only the first advancement can meet [Weyland Consortium: Built to Last](/en/card/30059)'s trigger condition, so the Corp can gain 2<span class=\"icon icon-credit\"></span>."
+    },
+    {
+      "dateUpdate": "2021-10-11",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What does “if it had no advancement counters” mean?",
+      "answer": "Usually, it simply refers to the first time you advance a card.\n\nMore precisely, the ability on Weyland Consortium: Built to Last meets its trigger condition if there are no advancement counters hosted on a card at the time the Corp advances it. The ability does not look any further back into the history of the card and when or whether it had any hosted counters. This condition is written in the past tense because by the time the ability resolves, advancing is complete, and now the card will have a hosted advancement counter."
     }
   ]
 }

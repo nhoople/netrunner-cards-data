@@ -9,7 +9,18 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Runner still steal an agenda if they prevent some or all of the net damage incurred by Ben Musashi?",
-      "answer": "If the Runner prevents even a single point of the net damage incurred by Ben Musashi, then they have not paid the additional cost to steal the agenda and therefore do not steal it."
+      "answer": "If the Runner prevents even a single point of the net damage incurred by Ben Musashi, then they have not paid the additional cost to steal the agenda and therefore do not steal it.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner still steal an agenda if they prevent some or all of the net damage incurred by Ben Musashi?",
+      "answer": "No. If the Runner decides to steal the agenda, they must take the 2 damage (they cannot use any interrupt to prevent the cost).\n\nUpdated (2025.10)."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "lilypad",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the runner has LilyPAD installed and installs Begemot, what order do those abilities resolve in?",
+      "answer": "Both abilities meet their trigger condition at the same time, so the Runner chooses the order they resolve in."
+    }
+  ]
+}

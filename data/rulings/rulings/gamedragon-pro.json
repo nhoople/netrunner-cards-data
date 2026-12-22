@@ -1,0 +1,25 @@
+{
+  "cardId": "gamedragon-pro",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has an installed Echelon hosting GAMEDRAGON™ Pro. During a run, they use Echelon's last ability to increase its strength. If GAMEDRAGON™ Pro is then trashed, does Echelon's strength increase remain active for encounters later in the run?",
+      "answer": "No. GAMEDRAGON™ Pro modifies the durations of effects that increase the strength of its host icebreaker, but it only applies this modification while it remains hosted. Once it is trashed or otherwise leaves its host, each such effect returns to its original duration, and will no longer apply if that duration has expired."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner encounters a piece of ice during a run, and during that encounter, they use the last ability on Echelon to increase Echelon's strength. If the Runner installs a GAMEDRAGON™ Pro during that encounter and hosts it on Echelon, will the previous strength increase last for the remainder of the run?",
+      "answer": "Yes. GAMEDRAGON™ Pro modifies the durations of strength increases to its host icebreaker as long as it remains hosted. As long as an effect increasing the host icebreaker’s strength is still active when GAMEDRAGON™ Pro becomes hosted, it can modify the duration of that effect."
+    }
+  ]
+}

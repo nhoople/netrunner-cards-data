@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Endless Hunger can only break subroutines that read exactly “<span class=\"icon icon-subroutine\"></span> End\nthe run.” It cannot break subroutines that use the words “end the\nrun” as only part of its effect, e.g. on [Tsurugi](/en/card/04074) or [Pop-up Window](/en/card/02056). [Official FAQ]"
+      "text": "Endless Hunger can only break subroutines that read exactly “<span class=\"icon icon-subroutine\"></span> End\nthe run.” It cannot break subroutines that use the words “end the\nrun” as only part of its effect, e.g. on [Tsurugi](/en/card/04074) or [Pop-up Window](/en/card/02056). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-08-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use Endless Hunger to break the Diviner or Ballista subroutines?",
+      "answer": "No. Endless Hunger can only break subroutines that read exactly \"End the run.\" It cannot break subroutines that use the words \"end the run\" as only part of its effect.\n\nUpdated (2025.08)."
     }
   ]
 }

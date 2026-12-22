@@ -1,0 +1,25 @@
+{
+  "cardId": "amelia-earhart",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner accesses cards in or in the root of other servers during a run on HQ or R&D, such as with Otoroshi or Beatriz Friere Gonzalez, do those accesses count toward Amelia Earhart’s trigger condition?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner accesses 1 card in R&D and 2 upgrades in the root of R&D during a run, do they put a power counter on Amelia Earhart at the end of the run?",
+      "answer": "Yes."
+    }
+  ]
+}

@@ -29,7 +29,18 @@
         "nsg_rules_team"
       ],
       "question": "Can the Runner use [Carnivore](/en/card/30003) if the last subroutine on [Ansel 1.0](/en/card/30038) resolved earlier in the run?",
-      "answer": "No. That subroutine prohibits the Runner from trashing cards they access in any way, not just by using the basic trash ability."
+      "answer": "No. That subroutine prohibits the Runner from trashing cards they access in any way, not just by using the basic trash ability.",
+      "supersededBy": 4
+    },
+    {
+      "dateUpdate": "2026-11-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Carnivore if the last subroutine on Ansel 1.0 resolved earlier in the run?",
+      "answer": "The Runner may pay the cost of trashing 2 cards from their grip, but cannot trash the accessed card. Ansel 1.0's subroutine prohibits the Runner from trashing cards they access in any way, not just by using the basic trash ability."
     }
   ]
 }

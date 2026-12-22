@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Agendas installed faceup with Casting Call are not active (unless\nthose agendas can be installed faceup through their own abilities). [Official FAQ] [Example agendas that can be installed faceup: [Oaktown Renovation](/en/card/08058),\n [Underway Renovation](/en/card/08077), [Hollywood Renovation](/en/card/08098).]"
+      "text": "Agendas installed faceup with Casting Call are not active (unless\nthose agendas can be installed faceup through their own abilities). [Official FAQ] [Example agendas that can be installed faceup: [Oaktown Renovation](/en/card/08058),\n [Underway Renovation](/en/card/08077), [Hollywood Renovation](/en/card/08098).]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the agenda hosting Casting Call is uninstalled, Casting Call is\ntrashed. [Official FAQ]"
+      "text": "If the agenda hosting Casting Call is uninstalled, Casting Call is\ntrashed. [Official FAQ]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-08-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use the ability on Oracle Thinktank if it is installed by Casting Call?",
+      "answer": "No. Agendas installed faceup with Casting Call are not active (unless those agendas can be installed faceup through their own abilities, e.g. Oaktown Renovation).\n\nWhat happens if the agenda hosting Casting Call is returned to HQ from Hermes?\n\nIf the agenda hosting Casting Call is uninstalled, Casting Call is trashed.\n\nUpdated (2024.08)."
     }
   ]
 }

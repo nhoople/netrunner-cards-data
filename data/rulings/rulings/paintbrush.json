@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner does not make a run during the turn they use\nPaintbrush, then the condition no longer applies and the ice loses\nany subtypes gained from Paintbrush. [Official FAQ]"
+      "text": "If the Runner does not make a run during the turn they use\nPaintbrush, then the condition no longer applies and the ice loses\nany subtypes gained from Paintbrush. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-07-31",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow long does the Paintbrush's effect last if the Runner does not make a run after using Paintbrush?",
+      "answer": "Paintbrush's effect will expire when the turn passes to the corp's turn.\n\nUpdated (2025.07)."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "mr-hendrik",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if the Runner accesses multiple installed copies of Mr. Hendrik in the root of the same server?",
+      "answer": "Each copy is resolved separately, at the time that particular card is accessed. If the Corp pays the 2[credit] every time and the Runner loses all their [click] to prevent damage from the first copy, they will not be able to use the prevention effect on the second copy."
+    }
+  ]
+}

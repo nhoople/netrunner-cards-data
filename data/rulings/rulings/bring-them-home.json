@@ -1,0 +1,15 @@
+{
+  "cardId": "bring-them-home",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "In what order are the cards revealed by Bring Them Home added to the top of the Runner’s stack?",
+      "answer": "The revealed cards are added to the top of the stack in a random order."
+    }
+  ]
+}

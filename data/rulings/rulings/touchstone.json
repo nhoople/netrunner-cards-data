@@ -1,0 +1,15 @@
+{
+  "cardId": "touchstone",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner plays an event that installs Touchstone, can a credit be placed on it that turn?",
+      "answer": "No. Trigger conditions that care about “playing an event” are met before resolving abilities on that event. Touchstone will not become active until after that step has passed for the event that installed it, and any subsequent events played will not be the first time the Runner played an event that turn, so those events will not meet its trigger condition either."
+    }
+  ]
+}

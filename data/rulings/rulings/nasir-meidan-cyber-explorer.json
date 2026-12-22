@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Nasir loses any bad publicity credits he has when his ability resolves. [Official FAQ]"
+      "text": "Nasir loses any bad publicity credits he has when his ability resolves. [Official FAQ]",
+      "supersededBy": 5
     },
     {
       "dateUpdate": "2017-04-09",
@@ -26,7 +27,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Abilities which increase the rez cost of ice give Nasir more credits\nwhen his ability resolves. Likewise, abilities which reduce the rez\ncost of ice give Nasir fewer credits. [Official FAQ]"
+      "text": "Abilities which increase the rez cost of ice give Nasir more credits\nwhen his ability resolves. Likewise, abilities which reduce the rez\ncost of ice give Nasir fewer credits. [Official FAQ]",
+      "supersededBy": 5
     },
     {
       "dateUpdate": "2017-04-09",
@@ -35,7 +37,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Abilities which require the Corp to pay an additional cost to rez ice\ndo not give Nasir more credits when his ability resolves. [Official FAQ]"
+      "text": "Abilities which require the Corp to pay an additional cost to rez ice\ndo not give Nasir more credits when his ability resolves. [Official FAQ]",
+      "supersededBy": 5
+    },
+    {
+      "dateUpdate": "2025-01-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes Nasir also lose bad publicity credits?",
+      "answer": "Yes. Nasir also loses any bad publicity credits he has when his ability resolves.\n\nHow many credits does Nasir gain if he plays Tread Lightly and Corp rezzes Tithe?\n\nNasir gains 4[credit]. Abilities which increase the rez cost of ice give Nasir more credits when his ability resolves. Likewise, abilities which reduce the rez cost of ice give Nasir fewer credits.\n\nHow many credits does Nasir gain if he plays Bribery and Corp rezzes Tithe as the first unrezzed piece of ice?\n\nNasir gains 1[credit]. Abilities which require the Corp to pay an additional cost to rez ice do not give Nasir more credits when Nasir's ability resolves.\n\nUpdated (2025.01)."
     }
   ]
 }

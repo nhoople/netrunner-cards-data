@@ -10,8 +10,7 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Runner play Guinea Pig when it is the only card left in the grip?",
-      "answer": "Yes.\n\nIf the Runner plays Guinea Pig with [Dadiana Chacon](/en/card/12049) installed and exactly 4<span class=\"icon icon-credit\"></span> in their credit pool, does the Runner flatline?",
-      "followUpCut": true
+      "answer": "Yes.\n\nIf the Runner plays Guinea Pig with [Dadiana Chacon](/en/card/12049) installed and exactly 4<span class=\"icon icon-credit\"></span> in their credit pool, does the Runner flatline?\n\nDadiana's ability triggers after the Runner pays the play cost of Guinea Pig but before the Guinea Pig's abilities resolve. As long as the Runner has at least 3 other cards in their grip, they do not die from Dadiana's ability. After the damage resolves, the Runner continues resolving Guinea Pig as normal.\n\nAudited by NISEI Rules (2022.05)."
     }
   ]
 }

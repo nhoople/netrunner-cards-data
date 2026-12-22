@@ -1,0 +1,25 @@
+{
+  "cardId": "yakov-erikovich-avdakov",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp rezzes two copies of Yakov Erikovich Avdakov, causing one to be trashed due to uniqueness, does the Corp gain credits?",
+      "answer": "No. Cards that are trashed due to uniqueness are considered to be trashed by the game, not by a player."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes Yakov Erikovich Avdakov first, and then they trash another card from the root of the same server, does the Corp get credits from Yakov’s ability the second time?",
+      "answer": "No. While Yakov Erikovich Avdakov’s ability does remain active long enough to pay the Corp for Yakov itself being trashed, it does not have the “persistent” ability flag, so the ability does not apply to any subsequent trashing that occurs."
+    }
+  ]
+}

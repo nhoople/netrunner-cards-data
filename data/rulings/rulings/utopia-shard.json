@@ -2,8 +2,8 @@
   "cardId": "utopia-shard",
   "rulings": [
     {
-      "dateUpdate": "2022-04-24",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If the Runner returns [Utopia Shard](https://netrunnerdb.com/en/card/06100) to their grip with [Steve Cambridge](https://netrunnerdb.com/en/card/13001), can they then install [Utopia Shard](https://netrunnerdb.com/en/card/06100)?",

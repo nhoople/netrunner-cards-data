@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The card that is swapped with Toshiyuki Sakai is installed. This halts\nthe resolution of the accessing step, taking the Runner back to the\nbeginning of accessing the newly installed card. [Official FAQ]"
+      "text": "The card that is swapped with Toshiyuki Sakai is installed. This halts\nthe resolution of the accessing step, taking the Runner back to the\nbeginning of accessing the newly installed card. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens when Toshiyuki Sakai is swapped?",
+      "answer": "The card that is swapped with Toshiyuki Sakai is consider as a new install. The Runner is no longer accessing Toshiyuki Sakai. They have to access the rest of the unaccessed cards except the newly installed card in any order. They may choose to access the newly installed card.\n\nUpdated (2025.06)."
     }
   ]
 }

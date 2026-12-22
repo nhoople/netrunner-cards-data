@@ -1,0 +1,25 @@
+{
+  "cardId": "beatriz-friere-gonzalez",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Beatriz Friere Gonzalez to run HQ and has WAKE Implant v2A-JRJ installed, which abilities can they use?",
+      "answer": "The Runner can use both abilities on WAKE Implant v2A-JRJ: the successful run on HQ causes them to place a power counter on it, and the breach of R&D allows them to spend power counters from it, including the one just placed."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Beatriz Friere Gonzalez to run HQ and breach R&D, does Conduit get a virus counter?",
+      "answer": "No. The run is still a run on HQ, and Conduit’s ability cares about runs on R&D."
+    }
+  ]
+}

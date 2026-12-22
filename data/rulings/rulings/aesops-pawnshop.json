@@ -2,8 +2,8 @@
   "cardId": "aesops-pawnshop",
   "rulings": [
     {
-      "dateUpdate": "2022-04-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can [Aesop’s Pawnshop](https://netrunnerdb.com/en/card/31035) be used multiple times in a turn to trash multiple cards?",

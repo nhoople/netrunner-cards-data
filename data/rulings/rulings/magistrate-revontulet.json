@@ -1,0 +1,15 @@
+{
+  "cardId": "magistrate-revontulet",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner accesses an agenda in R&D while Magistrate Revontulet is rezzed. If they cannot or do not want to pay the additional cost to steal it, do they have to reveal to the Corp that they accessed an agenda?",
+      "answer": "No."
+    }
+  ]
+}

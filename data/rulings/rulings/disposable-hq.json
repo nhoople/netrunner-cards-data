@@ -2,15 +2,14 @@
   "cardId": "disposable-hq",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIn what order are the cards added to the bottom of R&D with Disposable HQ?",
-      "answer": "In the order of the Corp’s choice. Disposable HQ implicitly gives the choice to the Corp due to being a Corp card effect. ([CBI Raid](/en/card/10022), for example, specifies the choice because it is a Runner card effect.)\n\nDoes Disposable HQ trigger from Archives?",
-      "followUpCut": true
+      "answer": "In the order of the Corp’s choice. Disposable HQ implicitly gives the choice to the Corp due to being a Corp card effect. ([CBI Raid](/en/card/10022), for example, specifies the choice because it is a Runner card effect.)\n\nDoes Disposable HQ trigger from Archives?\n\nYes, \"when accessed\" abilities trigger from any server, whether or not the card is active, unless the ability specifically says otherwise."
     }
   ]
 }

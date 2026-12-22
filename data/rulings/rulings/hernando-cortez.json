@@ -2,15 +2,14 @@
   "cardId": "hernando-cortez",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-17",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf a piece of ice will gain a subroutine from an effect like [Sensei](/en/card/02034) or [Komainu](/en/card/05017), does that subroutine factor into the additional cost for Hernando Cortez as well?",
-      "answer": "No. Those effects cause the next piece of ice encountered to gain a subroutine, but ice is rezzed during the approach.\n\nHow many credits is the additional cost incurred for rezzing a piece of ice with flexible subroutines while Hernando Cortez's ability is active (such as [NEXT Silver](/en/card/06002), [Ashigaru](/en/card/06064), [Tour Guide](/en/card/08118), etc.)?",
-      "followUpCut": true
+      "answer": "No. Those effects cause the next piece of ice encountered to gain a subroutine, but ice is rezzed during the approach.\n\nHow many credits is the additional cost incurred for rezzing a piece of ice with flexible subroutines while Hernando Cortez's ability is active (such as [NEXT Silver](/en/card/06002), [Ashigaru](/en/card/06064), [Tour Guide](/en/card/08118), etc.)?\n\nThe abilities that cause these pieces of ice to gain/lose subroutines are only active once the pieces of ice have been successfully rezzed. Because costs are always paid before the rez, Hernando Cortez will not add an additional cost to these pieces of ice."
     }
   ]
 }

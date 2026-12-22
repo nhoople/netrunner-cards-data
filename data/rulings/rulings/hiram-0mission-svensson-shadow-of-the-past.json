@@ -1,0 +1,95 @@
+{
+  "cardId": "hiram-0mission-svensson-shadow-of-the-past",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When Hiram “0mission” Svensson looks at the top card of R&D, does it count as exposing a card?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Hiram “0mission” Svensson, and has an installed copy of Read-Write Share hosting a piece of hardware. If the Runner trashes Read-Write Share without using its paid ability, resulting in the hosted hardware being trashed, can they look at the top card of R&D?",
+      "answer": "No. When hosted cards are trashed due to their host becoming uninstalled, those cards are considered to be trashed by the game, not by any player, so Hiram's trigger condition is not met."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes Maglectric Rapid (748 Mod) using its conditional ability, can the Runner use Hiram “0mission” Svensson to look at the top of R&D before deciding which card to derez?",
+      "answer": "Yes. Trashing Maglectric Rapid (748 Mod) is a nested cost, and paying a cost is always followed by a checkpoint. In that checkpoint, the game sees that Hiram “0mission” Svensson ability has met its trigger condition, so the ability becomes pending and resolves before the game returns to the rest of the ability on Maglectric Rapid (748 Mod)."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Hiram “0mission” Svensson suffers net damage as a result of Semak-samun's subroutine and a piece of hardware is trashed, can the Runner look at the top card of R&D?",
+      "answer": "Yes. Semak-samun's subroutine allows the Runner to suffer net damage as a nested cost to stop the “End the run” effect from resolving. In this case, the Runner is the source of the net damage, so the hardware was trashed by the Runner."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp does net damage to Hiram “0mission” Svensson and a piece of hardware is trashed, can the Runner look at the top card of R&D?",
+      "answer": "No. The Corp is the source of the net damage, so the hardware was trashed by the Corp."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Hiram “0mission” Svensson, and uses Cataloguer's [click] ability and its last power counter to breach R&D. Does the Runner breach R&D first, or do they look at the top card of R&D first?",
+      "answer": "The Runner looks at the top card of R&D first. When the Runner pays the trigger cost of Cataloguer's ability, a checkpoint occurs before the ability resolves, and it is at this point that Cataloguer sees that it has no more hosted power counters. The “When it is empty, trash it.” ability on Cataloguer resolves as a “chain reaction” and the Runner trashes Cataloguer. This effect in turn meets the trigger condition of Hiram's ability, which resolves next. Finally, once all the reactions to the trigger cost are finished resolving, the Runner proceeds to resolve the ability they originally paid for, and breaches R&D."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Hiram “0mission” Svensson, and has an installed copy of Time Bomb. When Time Bomb explodes, does the Runner look at the top card of R&D before or after cards are trashed from the sabotage 3 effect?",
+      "answer": "The Runner looks at the top card of R&D after the Corp trashes cards from the sabotage effect. The instruction “trash this hardware and sabotage 3.” in Time Bomb's ability resolves in its entirety before the game checks for any conditional abilities that met their trigger conditions from its effects."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Hiram “0mission” Svensson, and installs Boomerang. Can the Runner choose to look at the top card of R&D before deciding what ice to target with Boomerang?",
+      "answer": "Yes. Both Hiram's ability to look at the top card of R&D and Boomerang's ability to choose a piece of ice meet their trigger conditions at the same time, so the Runner can resolve them in the order of their choice."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Hiram “0mission” Svensson's ability trigger when the Runner installs a unique hardware that causes an installed piece of hardware to be trashed?",
+      "answer": "Yes, the Runner installed a piece of hardware, which meets Hiram “0mission” Svensson's trigger condition. However, the ability will only resolve once. It does not meet its trigger condition for the hardware that is trashed, because cards trashed due to the uniqueness rule are considered to be trashed by the game, not by any player."
+    }
+  ]
+}

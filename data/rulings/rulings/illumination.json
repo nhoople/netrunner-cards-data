@@ -1,0 +1,25 @@
+{
+  "cardId": "illumination",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Illumination to install LilyPAD and a program, can they draw a card with LilyPAD's ability and choose the card they drew as the third card to install with Illumination?",
+      "answer": "Yes. The Runner chooses each card they will install (or chooses not to install any more cards) only after the previous installations are complete. They are free to install cards they drew during those previous installations."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Illumination to install Open Market and another job or connection resource, can they spend credits from the Open Market to pay the install costs of the other cards?",
+      "answer": "Yes. Each installation is completed in full, including resolving “when installed” abilities such as the one that loads credits onto Open Market, before proceeding to the next installation."
+    }
+  ]
+}

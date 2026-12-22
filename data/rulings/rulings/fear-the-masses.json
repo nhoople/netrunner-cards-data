@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nWhen does the Runner reveal extra copies of Fear the Masses to force the Corp to trash additional cards?",
       "answer": "The Runner reveals the other copies during the access cards step (4.5) before any cards have been trashed from Fear the Masses' effect.\n\nDoes \"Limit 6 per deck.\" apply during a draft?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-06-11",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen does the Runner reveal extra copies of Fear the Masses to force the Corp to trash additional cards?",
+      "answer": "During the Success Phase after the HQ run is declared successful, the Runner has the option to reveal other copies to force the Corp to trash X cards, where X is equal to 1 plus the number of cards revealed\n\nUpdated (2024.06)."
+    },
+    {
+      "dateUpdate": "2024-06-06",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nDoes \"Limit 6 per deck.\" apply during a draft?",
+      "answer": "Yes. As it is part of the card text, this limit applies even during a draft."
     }
   ]
 }

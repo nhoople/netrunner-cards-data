@@ -1,0 +1,25 @@
+{
+  "cardId": "physarum-entangler",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If AgInfusion: New Miracles for a New World moves the Runner to encounter a piece of ice, can the Runner use an ability like Simulchip to install Physarum Entangler before the encounter begins, allowing them to bypass the ice they will encounter?",
+      "answer": "No, the “when encountered” trigger occurs immediately after the Corp uses AgInfusion. The Runner does not get priority to use paid abilities before the encounter trigger, thus cannot install Physarum Entangler in time to use it to bypass that ice."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Physarum Entangler interact with Anansi?",
+      "answer": "If the Runner bypasses Anansi using Physarum Entangler, the Corp will do 3 net damage."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cardId": "the-wizard-s-chest",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner installs Bug Out Bag using The Wizard’s Chest, what is the value of X?",
+      "answer": "If the Runner installs Bug Out Bag, ignoring all costs, X is defined to be 0, and no power counters will be placed on Bug Out Bag."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if the Runner does not have 2 cards of the chosen type in their stack when using The Wizard’s Chest’s ability?",
+      "answer": "In this case, the Runner sets aside their entire stack. If 1 card of the chosen type was set aside, the Runner may install that card"
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if the Runner chooses not to install either of the cards set aside by The Wizard’s Chest?",
+      "answer": "If the Runner chooses not to install a card set aside by The Wizard’s Chest, all set-aside cards are shuffled back into the stack."
+    }
+  ]
+}

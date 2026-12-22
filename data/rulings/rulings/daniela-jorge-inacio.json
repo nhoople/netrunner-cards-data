@@ -1,0 +1,25 @@
+{
+  "cardId": "daniela-jorge-inacio",
+  "rulings": [
+    {
+      "dateUpdate": "2025-07-02",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Carnivore, Charm Offensive, or a similar effect to trash Daniela Jorge Inácio, do they have to add cards to the bottom of their stack?",
+      "answer": "Yes. The additional cost to trash Daniela Jorge Inácio applies to any instruction that tells the Runner to trash the card, not just the basic trash ability."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the “at random” refer to which cards are taken from the Runner’s grip, or the order that those cards are added to the bottom of the stack?",
+      "answer": "Both."
+    }
+  ]
+}

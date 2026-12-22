@@ -1,0 +1,15 @@
+{
+  "cardId": "lionsmane",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp somehow resolves Lionsmane's third subroutine outside of a run. Can the Runner pay the “jack out” nested cost to avoid damage?",
+      "answer": "Yes."
+    }
+  ]
+}

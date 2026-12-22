@@ -2,15 +2,14 @@
   "cardId": "political-graffiti",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner adds Political Graffiti to an [AstroScript Pilot Program](/en/card/01081), is the AstroScript worth negative 1 agenda point or 1 agenda point?",
-      "answer": "It would be worth 1 agenda point.\n\nIf the Runner adds Political Graffiti to a [Project Beale](/en/card/02115) with an agenda counter on it, how many agenda points is the Beale worth?",
-      "followUpCut": true
+      "answer": "It would be worth 1 agenda point.\n\nIf the Runner adds Political Graffiti to a [Project Beale](/en/card/02115) with an agenda counter on it, how many agenda points is the Beale worth?\n\nProject Beale will have +1 and -1 point, so it will be worth 2 agenda points.\n\nThe Runner makes a run with Political Graffiti when the Corp has a Hostile Takeover and no other agendas in their score area. During the run, the Corp rezzes an Archer, forfeiting the Hostile Takeover. What happens when the run is successful?\n\nPolitical Graffiti’s \"if successful\" ability is not optional, so resolve as much of it as you can. When the run is successful, there is nothing to host Political Graffiti on, so the Runner does not access cards, and then trashes Political Graffiti once the run ends.\n\nThe Runner steals a copy of Breaking News, uses Turntable to give it to the Corp, and then plays Political Graffiti on that Breaking News. Is the Corp allowed to play Punitive Counterstrike on their turn?\n\nThe Corp can always play Punitive Counterstrike because it always initiates a trace. But if no other agendas were stolen during the Runner’s turn, Punitive Counterstrike would not do any damage.\n\nThe Runner applies Political Graffiti to an Accelerated Beta Test. Later, they steal a Domestic Sleepers and use Turntable to swap it with the Accelerated Beta Test. How many points is the Accelerated Beta Test worth?\n\nThe Accelerated Beta Test is worth 1 point. While cards in the Runner’s score area are inactive, cards hosted on them can still be active."
     }
   ]
 }

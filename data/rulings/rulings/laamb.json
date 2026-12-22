@@ -2,16 +2,25 @@
   "cardId": "laamb",
   "rulings": [
     {
-      "dateUpdate": "2018-05-07",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 23](http://ancur.wikia.com/wiki/Whispers_in_Nalubaale_UFAQ) [Michael Boggs]\nDoes Laamb have to match the strength of an encountered piece of ice to give it barrier?",
-      "answer": "No. Just like bypassing a piece of ice with [Femme Fatale](/en/card/20029), Laamb has a \"when encountered\" ability that is usable regardless of strength.\n\nCan the Runner install [Paperclip](/en/card/11024) from their heap after giving  apiece of ice barrier with Laamb?",
-      "followUpCut": true
+      "answer": "No. Just like bypassing a piece of ice with [Femme Fatale](/en/card/20029), Laamb has a \"when encountered\" ability that is usable regardless of strength.\n\nCan the Runner install [Paperclip](/en/card/11024) from their heap after giving  apiece of ice barrier with Laamb?\n\nNo. The ice was not a barrier at the time Paperclip's ability would have met its trigger condition."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Laamb to make a piece of ice into a barrier, then bypass it with Curupira?",
+      "answer": "No. Curupira’s ability can only become pending at the beginning of the encounter, in the same reaction window in which Laamb’s ability becomes pending, but it only does so if the encountered ice is a barrier. Since the ice does not become a barrier until Laamb’s ability resolves, it is too late for Curupira’s ability to meet its trigger condition."
     }
   ]
 }

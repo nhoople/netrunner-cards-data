@@ -2,15 +2,14 @@
   "cardId": "salsette-slums",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner access a card and then later in the turn uses [Political Operative](/en/card/10043) to trash it, can they use Salsette Slums to remove that card from the game?",
-      "answer": "No, Salsette Slums can only be used while accessing the card.\n\nCan the Runner choose not to use Salsette Slums the first time they trash an accessed card and then use it later to remove the second card trashed that turn from the game?",
-      "followUpCut": true
+      "answer": "No, Salsette Slums can only be used while accessing the card.\n\nCan the Runner choose not to use Salsette Slums the first time they trash an accessed card and then use it later to remove the second card trashed that turn from the game?\n\nYes. Because Salsette Slums can only be used “once per turn”, it is the Runner’s choice when to do so.\n\nIf the Runner has multiple copies of Salsette Slums installed, can they remove from game multiple trashed cards?\n\nYes, each installed copy can be used once per turn.\n\nWhen the Runner removes a card from the game with Salsette Slums, do they take damage from Hostile Infrastructure?\n\nNo. The accessed card is removed from the game instead of trashed, so Hostile Infrastructure does not trigger."
     }
   ]
 }

@@ -2,15 +2,14 @@
   "cardId": "counter-surveillance",
   "rulings": [
     {
-      "dateUpdate": "2021-11-03",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf the Runner uses Counter Surveillance to run on R&D, but they have fewer credits than tags by the time the run is successful, what happens?",
-      "answer": "The Runner cannot pay the full cost, so the Runner’s access step is replaced with accessing no cards.\n\nIf the Runner uses [Eater](/en/card/07040) during a run initiated by Counter Surveillance, what happens?",
-      "followUpCut": true
+      "answer": "The Runner cannot pay the full cost, so the Runner’s access step is replaced with accessing no cards.\n\nIf the Runner uses [Eater](/en/card/07040) during a run initiated by Counter Surveillance, what happens?\n\nThe effect on Counter Surveillance is required, so the Runner pays the credits but then accesses no cards."
     }
   ]
 }

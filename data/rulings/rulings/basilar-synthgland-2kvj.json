@@ -1,0 +1,15 @@
+{
+  "cardId": "basilar-synthgland-2kvj",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the effect of Basilar Synthgland 2KVJ give the Runner an extra [click] on the turn it is installed?",
+      "answer": "No, the additional [click] is only gained when the Runner receives their allotted [click]s at the beginning of their turn."
+    }
+  ]
+}

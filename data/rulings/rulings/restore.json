@@ -2,15 +2,14 @@
   "cardId": "restore",
   "rulings": [
     {
-      "dateUpdate": "2017-10-17",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-05",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use Restore to install an agenda from Archives and remove any other copies of that agenda from the game?",
-      "answer": "Yes.\n\nCan the Corp use Restore to install an asset, upgrade, or ice from Archives that they don't have enough credits to rez?",
-      "followUpCut": true
+      "answer": "Yes.\n\nCan the Corp use Restore to install an asset, upgrade, or ice from Archives that they don't have enough credits to rez?\n\nYes, as long as they are able to pay any install costs.\n\nIf the Corp cannot rez the card installed with Restore (either because they cannot afford to do so or because it is an agenda), do they have to reveal it?\n\nYes. The Corp must reveal the installed card to confirm that it cannot be rezzed and to confirm any other cards in Archives that must be removed from the game."
     }
   ]
 }

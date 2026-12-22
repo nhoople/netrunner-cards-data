@@ -1,0 +1,15 @@
+{
+  "cardId": "thunderbolt-armaments-peace-through-power",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is the strength increase from Thunderbolt Armaments: Peace Through Power permanent?",
+      "answer": "No. The “for the remainder of the run” duration from Thunderbolt Armaments: Peace Through Power applies to both the strength increase and the additional subroutine."
+    }
+  ]
+}

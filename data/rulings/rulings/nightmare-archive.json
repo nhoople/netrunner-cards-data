@@ -1,0 +1,25 @@
+{
+  "cardId": "nightmare-archive",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner prevent the core damage from Nightmare Archive?",
+      "answer": "Yes. This damage is not a cost; rather, adding Nightmare Archive to the Runner’s score area is a cost, and the core damage is part of the default effect that happens if the cost is not paid. So abilities that prevent damage can apply normally."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Esâ Afontov: Eco-Insurrectionist accesses Nightmare Archive from HQ and takes 1 core damage, can the Corp choose to discard that copy of Nightmare Archive to the subsequent sabotage effect?",
+      "answer": "No. Conditional abilities like the one on Esâ Afontov: Eco-Insurrectionist only become pending at the next checkpoint after their trigger condition is met. The sentence “If they do not, do 1 core damage and remove this asset from the game.” is a single instruction, and will resolve completely before the Runner can resolve Esâ Afontov’s ability."
+    }
+  ]
+}

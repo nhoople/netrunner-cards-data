@@ -1,0 +1,35 @@
+{
+  "cardId": "juli-moreira-lee",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Juli Moreira Lee meet her trigger condition multiple times per turn by taking an action on multiple resources?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If taking an action on an installed resource causes that resource to become uninstalled, such as Light the Fire!’s ability or taking the last 3 credits from Telework Contract, can the Runner still gain a click using Juli Moreira Lee’s ability?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What constitutes an “action” for the sake of Juli Moreira Lee’s ability?",
+      "answer": "An action is a paid ability whose cost begins with [click]. Examples include the abilities with a [click] cost on Red Team, Smartware Distributor, and Telework Contract. Abilities that do not begin with {click}, such as the paid abilities on Always Be Running or No Free Lunch, are not actions."
+    }
+  ]
+}

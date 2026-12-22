@@ -1,0 +1,25 @@
+{
+  "cardId": "superdeep-borehole",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use effects that remove bad publicity to get rid of bad publicity hosted on Superdeep Borehole?",
+      "answer": "No. The Corp does not have permission to spend, remove, or otherwise interact with counters hosted on their cards unless an ability explicitly allows it."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does bad publicity hosted on Superdeep Borehole give credits to the Runner?",
+      "answer": "No. Only bad publicity the Corp actually \"has\" are counted when giving the Runner credits during a run, and the Corp doesn’t “have” the bad publicity counters hosted on Superdeep Borehole until they take them off it."
+    }
+  ]
+}

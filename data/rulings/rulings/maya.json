@@ -9,7 +9,18 @@
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the Runner use Maya to add an accessed card to the bottom of R&D even after trashing it or stealing it?",
-      "answer": "Yes. Maya triggers after the access has ended, so the state of the accessed card does not matter for the resolution of Maya's effect."
+      "answer": "Yes. Maya triggers after the access has ended, so the state of the accessed card does not matter for the resolution of Maya's effect.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-10-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use Maya to add an accessed card to the bottom of R&D even after trashing it or stealing it?",
+      "answer": "No. The reference to that card no longer exists when it's moved outside of R&D.\n\nUpdated (2025.10)."
     }
   ]
 }

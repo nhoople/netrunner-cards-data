@@ -1,0 +1,15 @@
+{
+  "cardId": "front-company",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Front Company prevent the first run during a turn from being redirected to a remote server via effects like Slipstream or AgInfusion: New Miracles for a New World?",
+      "answer": "No. This restriction only prohibits the Runner from declaring a remote server as the initial attacked server."
+    }
+  ]
+}

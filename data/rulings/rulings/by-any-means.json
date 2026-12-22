@@ -2,15 +2,14 @@
   "cardId": "by-any-means",
   "rulings": [
     {
-      "dateUpdate": "2017-12-29",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-10-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner plays By Any Means and then accesses an [Archangel](/en/card/09013), can the Runner trash the Archangel before encountering it?",
-      "answer": "Yes. Whenever more than one ability meet their trigger conditions, first the active player's abilities resolve, then the inactive player's abilities resolve. If one of those abilities moves the card being accessed to a different zone, no further \"when accessed\" abilities can resolve.\n\nIf the Runner plays By Any Means and then accesses an advanced [Project Junebug](/en/card/01069), can the Corp deal net damage?",
-      "followUpCut": true
+      "answer": "Yes. Whenever more than one ability meet their trigger conditions, first the active player's abilities resolve, then the inactive player's abilities resolve. If one of those abilities moves the card being accessed to a different zone, no further \"when accessed\" abilities can resolve.\n\nIf the Runner plays By Any Means and then accesses an advanced [Project Junebug](/en/card/01069), can the Corp deal net damage?\n\nNo. Similarly to the above example, Corp abilities like Project Junebug resolve after Runner abilities during a run on the Runner's turn, so Project Junebug will be trashed before its ability resolves.\n\nCan the Runner still steal accessed agenda after playing By Any Means?\n\nNo. During a turn in which By Any Means has been played, the Runner can only steal agendas from Archives."
     }
   ]
 }

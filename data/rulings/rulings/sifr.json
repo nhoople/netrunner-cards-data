@@ -2,15 +2,14 @@
   "cardId": "sifr",
   "rulings": [
     {
-      "dateUpdate": "2017-04-21",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-19",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan Şifr be used on [Lotus Field](/en/card/06003)?",
-      "answer": "No. Lotus Field cannot have its strength lowered.\n\nWhat is the strength of [Wraparound](/en/card/04096) if there is no fracter installed and the Runner uses Şifr? What if the Runner then installs [Paperclip](/en/card/11024) from the heap?",
-      "followUpCut": true
+      "answer": "No. Lotus Field cannot have its strength lowered.\n\nWhat is the strength of [Wraparound](/en/card/04096) if there is no fracter installed and the Runner uses Şifr? What if the Runner then installs [Paperclip](/en/card/11024) from the heap?\n\nWraparound will be 0 strength until the end of the encounter or until another strength modifier is applied. It will still be 0 after Paperclip is installed, as Wraparound losing the +7 strength modifier is not the same as applying a -7 modifier.\n\nThe Runner has a Parasite hosting four virus counters and installed on a rezzed Architect, and they have an Atman with no power counters on it. Can the Runner use Şifr to set Architect’s strength to 0 so they can break it with Atman?\n\nNo. Şifr can only lower the strength of an ice to 0, it cannot raise it."
     },
     {
       "dateUpdate": "2017-04-28",
@@ -18,6 +17,16 @@
       "source": "mwl",
       "sourceIds": [],
       "text": "NAPD Most Wanted List - Level 3: Each copy of this card costs 3 universal influence, which is separate & in addition to the normal printed influence, and counts against all Identities influence limits, even those in the same faction. [MWL v1.2]"
+    },
+    {
+      "dateUpdate": "2024-01-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nThe Corp has a rezzed Sandburg and 14[credit]. The Runner has a Faust installed. If the Runner uses Şifr when they encounter Bulwark, what is Bulwark’s final strength?",
+      "answer": "Bulwark’s final strength once the runner has the ability to use paid abilities to break subroutines is 3. Due to simultaneous effects, when Şifr is used, it sets the value to a specific value of 0 first, then increasing modifiers are applied after, so the result is 2. Then when Bulwark’s on encounter ability resolves causing the Corp to go from 14[credit] to 16[credit], Sandburg’s effect updates and the final strength becomes 3."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "sacrifice-zone-expansion",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp spend hosted advancement counters from Sacrifice Zone Expansion after they score it?",
+      "answer": "No. When an agenda is scored, all its hosted advancement counters are removed."
+    }
+  ]
+}

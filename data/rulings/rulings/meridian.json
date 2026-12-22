@@ -10,8 +10,7 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nIf the Runner takes Meridian as a -1 point agenda, does the Corp still gain 4<span class=\"icon icon-credit\"></span>?",
-      "answer": "No.\n\nIf Meridian is hosting a [Sub Boost](/en/card/07025) when the Runner chooses to add Meridian to their score area, does the run still end?",
-      "followUpCut": true
+      "answer": "No.\n\nIf Meridian is hosting a [Sub Boost](/en/card/07025) when the Runner chooses to add Meridian to their score area, does the run still end?\n\nNo. Once Meridian is uninstalled, all hosted cards and counters are trashed, the encounter ends, and the Runner passes the position Meridian had occupied.\n\nWhat happens if the Corp uses Wormhole to resolve Meridian's subroutine?\n\nThe subroutine resolves as normal. The Runner can add Meridian to their score area; if they don't the run ends and the Corp gains 4[credit].\n\nAudited by NISEI Rules (2022.07)."
     },
     {
       "dateUpdate": "2022-07-08",
@@ -22,6 +21,16 @@
       ],
       "question": "####[NISEI](http://nisei.net) [NISEI Rules Team Update]\nWhat happens if the Corp uses [Loki](/en/card/12069) to copy Meridian's subroutine?",
       "answer": "Because of the text update to Meridian to remove the self-reference, the subroutine resolves as normal. The Runner can add Loki to their score area; if they don't the run ends and the Corp gains 4<span class=\"icon icon-credit\"></span>.\n\nUpdated (2022.07)."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner to prevent Meridian from ending the run, what happens?",
+      "answer": "Meridian’s subroutine offers the Runner an opportunity to pay the cost of adding Meridian to their score area to prevent it from ending the run. If the runner chooses not to pay that cost and uses Banner’s ability, the Corp will gain 4[credit], but will be prevented from ending the run."
     }
   ]
 }

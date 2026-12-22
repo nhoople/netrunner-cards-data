@@ -2,14 +2,14 @@
   "cardId": "special-report",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp play Special Report and choose to shuffle 0 cards into R&D?",
-      "answer": "Yes.\n\nCan the Corp play Special Report when it is the only card in HQ."
+      "answer": "Yes.\n\nCan the Corp play Special Report when it is the only card in HQ.\n\nYes, Special Report can shuffle R&D even if you have no other cards in HQ, so it has the potential to change the game state and can be played.\n\nCan the Corp play Special Report when there are no cards in R&D?\n\nYes, unless there would be no cards in HQ when Special Report is played, in which case it does not have the potential to changed the game state."
     }
   ]
 }

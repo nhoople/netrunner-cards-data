@@ -2,8 +2,8 @@
   "cardId": "datasucker",
   "rulings": [
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Is [Leech](/en/card/30008) a functional reprint of [Datasucker](/en/card/01008)?",

@@ -17,7 +17,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Ice that is swapped is installed, but the install cost of the ice being\nswapped does not have to be paid. [Official FAQ]"
+      "text": "Ice that is swapped is installed, but the install cost of the ice being\nswapped does not have to be paid. [Official FAQ]",
+      "supersededBy": 6
     },
     {
       "dateUpdate": "2017-04-09",
@@ -26,7 +27,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner exposes an ice with [Snitch](/en/card/02045), Midori can still swap the\nice unless the Runner jacks out with Snitch. [Official FAQ]"
+      "text": "If the Runner exposes an ice with [Snitch](/en/card/02045), Midori can still swap the\nice unless the Runner jacks out with Snitch. [Official FAQ]",
+      "supersededBy": 6
     },
     {
       "dateUpdate": "2017-04-09",
@@ -35,7 +37,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Midori must already be rezzed before the run in order to use her on\nthe first piece of ice protecting the server. [Official FAQ]"
+      "text": "Midori must already be rezzed before the run in order to use her on\nthe first piece of ice protecting the server. [Official FAQ]",
+      "supersededBy": 6
     },
     {
       "dateUpdate": "2017-04-09",
@@ -44,7 +47,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Ice installed with Midori can be rezzed with the [Amazon Industrial Zone](/en/card/02038). [Official FAQ]"
+      "text": "Ice installed with Midori can be rezzed with the [Amazon Industrial Zone](/en/card/02038). [Official FAQ]",
+      "supersededBy": 6
+    },
+    {
+      "dateUpdate": "2026-11-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow much does the Corp pay to swap new ice to the outermost position of a 3 ice server?",
+      "answer": "No cost. While the ice that is swapped is considered installed, the install cost of the ice being swapped does not have to be paid.\n\nWhat happens if the Runner exposes an ice with Snitch?\n\nMidori can still swap the ice unless the Runner jacks out with Snitch.\n\nCan the Corp use Midori on the first piece of ice?\n\nYes, but Midori must be rezzed before the ice is approached to use her on the first piece of ice protecting the server.\n\nCan the newly swapped ice be rezzed with Amazon Industrial Zone?\n\nYes.\n\nUpdated (2026.11)."
     }
   ]
 }

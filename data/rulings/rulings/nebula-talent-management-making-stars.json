@@ -1,0 +1,15 @@
+{
+  "cardId": "nebula-talent-management-making-stars",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays a terminal operation and gains [click] with Gemilang Arena. Will the Corp be able to take an action with that click?",
+      "answer": "No. When a player’s action phase ends, the game proceeds to the discard phase, where there are no opportunities to take actions."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "active-policing",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Active Policing’s threat ability allow the Corp to reduce the Runner’s allotted clicks for their next turn by a total of 2?",
+      "answer": "Yes."
+    }
+  ]
+}

@@ -9,7 +9,38 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nIf the Corp is playing Mirrormorph and the third action they take on their turn is to play a Terminal operation, do they get a bonus action?",
-      "answer": "Yes. Playing an operation is not normally considered complete until step 8.6.11, after the “after you resolve” ability from the Terminal ends the action phase. If Mirrormorph were already pending at that time, it would be cancelled as per rule 5.4.3b, but it only meets its trigger condition at the next checkpoint after that (5.4.3d). Therefore Mirrormorph’s ability is the very next thing to happen after the action phase is ended."
+      "answer": "Yes. Playing an operation is not normally considered complete until step 8.6.11, after the “after you resolve” ability from the Terminal ends the action phase. If Mirrormorph were already pending at that time, it would be cancelled as per rule 5.4.3b, but it only meets its trigger condition at the next checkpoint after that (5.4.3d). Therefore Mirrormorph’s ability is the very next thing to happen after the action phase is ended.",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Petty Cash from Archives using its ability. Does this count as playing an operation for the purpose of Wage Workers? Does this count as a different action for the purpose of MirrorMorph: Endless Iteration?",
+      "answer": "The action on Petty Cash is different from the basic action to play an operation. As such, neither action counts towards taking the other action 3 times for Wage Workers, and both actions can be used in the same turn while still meeting the stipulations of MirrorMorph's ability."
+    },
+    {
+      "dateUpdate": "2023-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp is playing Mirrormorph: Endless Iteration and the third action they take on their turn is to play a Terminal operation, do they get a bonus action?",
+      "answer": "No. A player can only take actions during the action phase of their turn. If an effect directs a player to take an action outside of that player’s action phase, instead that player does nothing. However, the Corp can still use MirrorMorph to gain a credit."
+    },
+    {
+      "dateUpdate": "2023-05-24",
+      "rulesTeamVerified": true,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "#### NISEI Downfall Release Notes [NISEI Rules Team]\nIf the Corp clears Employee Strike with one of their three actions (or between), does MirrorMorph trigger?",
+      "answer": "Yes.\n\nIf the Corp’s third action is to install a Calvin B4L3Y, can they rez Calvin and use its action with MirrorMorph?\n\nNo, there is no window to rez cards between completing your third action and resolving MirrorMorph’s ability.\n\nIs there a paid ability window for the Runner to install Clot with Clone Chip after the Corp’s third action, or can the Corp immediately use the bonus action to place the final advancement counter on an agenda and score it in the next paid ability window?\n\nThere is no paid ability window between completing the Corp’s third action and resolving MirrorMorph’s ability. Clot must be installed before the third action (or in the middle of it, if the action includes a nested timing structure with a paid ability window) to be able to stop the Corp from scoring with their extra action."
     }
   ]
 }

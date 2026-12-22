@@ -9,8 +9,7 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nDoes the Corp gain the bonuses from Black Level Clearance if the Runner jacks out before Black Level Clearance allows the Runner to?",
-      "answer": "No. The latter part of the ability is conditional on the first part.\n\nIf the Runner jacks out with Black Level Clearance, does the Runner take a tag from [John Masanori](/en/card/04009)?",
-      "followUpCut": true
+      "answer": "No. The latter part of the ability is conditional on the first part.\n\nIf the Runner jacks out with Black Level Clearance, does the Runner take a tag from [John Masanori](/en/card/04009)?\n\nNo. The run has already been declared successful, so it does not become unsuccessful.\n\nWhat happens if the Corp has two Black Level Clearances installed in the same server?\n\nBoth copies of Black Level Clearance meet their trigger conditions simultaneously, and the Corp chooses the order in which they trigger one at a time. When the first one resolves, either the Runner jacks out or takes a brain damage. If the Runner jacks out, the Corp gains 5[credit], draws a card, and trashes that copy of Black Level Clearance, but as the run has ended before the other copy of Black Level Clearance triggers, the second one fails to resolve. If the Runner takes a brain damage from the first Black Level Clearance, then the second one triggers and resolves as normal."
     }
   ]
 }

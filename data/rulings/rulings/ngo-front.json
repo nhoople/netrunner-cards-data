@@ -2,8 +2,8 @@
   "cardId": "ngo-front",
   "rulings": [
     {
-      "dateUpdate": "2022-10-22",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-29",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can the Corp use [Pravdivost Consulting](https://netrunnerdb.com/en/card/33048) to put a counter on [NGO Front](https://netrunnerdb.com/en/card/21039) and then use [NGO Front](https://netrunnerdb.com/en/card/21039)’s ability before the Runner breaches the attacked server?",

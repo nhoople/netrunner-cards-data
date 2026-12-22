@@ -1,0 +1,25 @@
+{
+  "cardId": "gourmand",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is it safe to feed Gourmand if it’s not after midnight?",
+      "answer": "No, it’s always after midnight."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the runner uses Gourmand to trash Hostile Architecture, which happens first: drawing a card or 2 meat damage?",
+      "answer": "The damage happens first. Each sentence of Gourmand's ability is a separate instruction, so after the first instruction has the Runner trash Hostile Architecture, its ability will resolve and deal 2 meat damage. Then, the Runner will continue resolving Gourmand's ability and draw 1 card."
+    }
+  ]
+}

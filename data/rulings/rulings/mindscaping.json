@@ -1,0 +1,25 @@
+{
+  "cardId": "mindscaping",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has no tags, can the Corp play Mindscaping and choose to deal 0 damage?",
+      "answer": "Yes. In order to play a card, it must have the potential to change the game state, and the option of choosing to draw cards and gain credits meets this requirement. However, players are not required to choose a mode that actually changes the game state."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the “up to” mean that you can choose to do less net damage than the number of tags the Runner has?",
+      "answer": "No, the Corp must do X damage. “Up to” is a limit on how large X can be."
+    }
+  ]
+}

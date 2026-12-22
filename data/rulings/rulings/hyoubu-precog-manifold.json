@@ -9,8 +9,7 @@
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nIf Hyoubu Precog Manifold ends the run, is the run still successful?",
-      "answer": "Yes. Once the run is declared successful, it can't stop being successful. The Runner just won't access cards if the run ends before they have the chance.\n\nIf the Runner makes a run using Sneakdoor Beta while Hyoubu Precog Manifold is active, and the chosen server is HQ, can Hyoubu Precog Manifold's ability resolve?",
-      "followUpCut": true
+      "answer": "Yes. Once the run is declared successful, it can't stop being successful. The Runner just won't access cards if the run ends before they have the chance.\n\nIf the Runner makes a run using Sneakdoor Beta while Hyoubu Precog Manifold is active, and the chosen server is HQ, can Hyoubu Precog Manifold's ability resolve?\n\nYes. Under the errata from CR 1.4, Sneakdoor Beta changes the attacked server to HQ just before the run is declared successful, so the trigger condition of Hyoubu Precog Manifold's last ability is met."
     }
   ]
 }

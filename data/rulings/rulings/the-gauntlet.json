@@ -2,8 +2,8 @@
   "cardId": "the-gauntlet",
   "rulings": [
     {
-      "dateUpdate": "2017-04-14",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

@@ -2,8 +2,8 @@
   "cardId": "best-defense",
   "rulings": [
     {
-      "dateUpdate": "2018-02-13",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-12-16",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_20",
@@ -21,7 +21,18 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 10](http://ancur.wikia.com/wiki/Intervention_UFAQ) [Michael Boggs]\nCan Best Defense trash a Corp card?",
-      "answer": "No."
+      "answer": "No.",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2023-12-16",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan Best Defense trash a Corp card?",
+      "answer": "No. Corp cards don't have install costs.\n\nAudited by NSG Rules (2023.12)."
     }
   ]
 }

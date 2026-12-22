@@ -2,16 +2,15 @@
   "cardId": "bacterial-programming",
   "rulings": [
     {
-      "dateUpdate": "2018-02-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-08-31",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_20",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 20](http://ancur.wikia.com/wiki/Down_the_White_Nile_UFAQ) [Michael Boggs]\nIf the Runner steals Bacterial Programming from **R&D** with accesses remaining, what happens if the Corp uses the ability on Bacterial Programming?",
-      "answer": "The Runner continues accessing cards from R&D as normal, starting with whatever card is now on top of R&D, and proceeding down through as many cards as they have accesses remaining.\n\nIf the Runner steals Bacterial Programming from **HQ** with accesses remaining, what happens if the Corp uses the ability on Bacterial Programming to add any cards to HQ?",
-      "followUpCut": true
+      "answer": "The Runner continues accessing cards from R&D as normal, starting with whatever card is now on top of R&D, and proceeding down through as many cards as they have accesses remaining.\n\nIf the Runner steals Bacterial Programming from **HQ** with accesses remaining, what happens if the Corp uses the ability on Bacterial Programming to add any cards to HQ?\n\nThe Corp randomizes any cards added to HQ together with the remaining unaccessed cards in HQ, then the Runner continues the accesses as normal. Note that cards entering HQ cannot change the total number of accesses the Runner has.\n\nIf the Runner steals Bacterial Programming from Archives, what happens if the Corp uses the ability on Bacterial Programming to trash any cards?\n\nThe cards trashed by Bacterial Programming enter Archives facedown. The Runner must access those facedown cards like any other cards that have not been accessed yet. The accessed facedown cards are returned to Archives facedown when the access phase ends."
     }
   ]
 }

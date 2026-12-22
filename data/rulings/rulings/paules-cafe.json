@@ -2,8 +2,8 @@
   "cardId": "paules-cafe",
   "rulings": [
     {
-      "dateUpdate": "2020-03-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-10-08",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "uprising_release_notes"

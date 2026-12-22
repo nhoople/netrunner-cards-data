@@ -1,0 +1,55 @@
+{
+  "cardId": "hush",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If a piece of ice requires the Corp to pay an additional cost to rez it, does that ability apply when Hush is hosted on that ice?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Hush is hosted on Surveyor, what is the value of X used for Surveyor’s strength and subroutines?",
+      "answer": "Hush causes Surveyor to lose the ability that defines the value of X, so X is equal to 0 by default."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If a piece of ice is hosting Hush and Eavesdrop, is Eavesdrop’s ability active?",
+      "answer": "Yes, Eavesdrop’s ability is granted to the condition counter, not the ice itself."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Hush be installed on a rezzed Tithonium?",
+      "answer": "No, Hush’s ability to make Tithonium lose all abilities only becomes active after it is installed. This means that Tithonium is not a valid location to install Hush."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Magnet interact with Hush?",
+      "answer": "If Hush is hosted on a rezzed Magnet (including becoming hosted by being moved with Magnet’s conditional ability), the static abilities printed on the two cards are each dependent on the other, creating a “loop”. To resolve a dependency loop, the abilities of a hosted object are applied before abilities of the host object. Therefore, Hush’s static ability is applied first, and Magnet loses both its static ability and its conditional ability. Hush keeps all of its abilities, as do any other programs hosted on that copy of Magnet."
+    }
+  ]
+}

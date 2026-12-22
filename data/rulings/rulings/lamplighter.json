@@ -1,0 +1,25 @@
+{
+  "cardId": "lamplighter",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner steals an agenda from a server protected by Lamplighter, and there are no other cards in the root of or protecting that server. When Lamplighter’s ability trashes it, can the Corp use Ob Superheavy Logistics to install and rez AMAZE Amusements in the root of that server?",
+      "answer": "No. The server ceases to exist in the same checkpoint that recognizes Ob Superheavy Logistics's trigger condition has been met, before the Corp searches for a card."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner steals an agenda from a server where an unrezzed copy of Lamplighter is installed, does this cause Lamplighter to trash itself?",
+      "answer": "No, Lamplighter's ability is only active while it is rezzed."
+    }
+  ]
+}

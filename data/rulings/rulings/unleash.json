@@ -1,0 +1,25 @@
+{
+  "cardId": "unleash",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing as Synapse Global and removes a tag to play Unleash. What order do those cards’ abilities resolve in?",
+      "answer": "Synapse Global's ability will resolve before the play abilities on Unleash. In order to play an operation, the Corp first pays its play cost and additional costs, which in this case means removing a tag. After the cost is paid, a checkpoint occurs, and the game recognizes that Synapse Global's ability has met its trigger condition. The ability resolves and allows the Corp to reveal and install a card from HQ. Then the Corp continues the procedure for playing an operation, resolving Unleash's play abilities and rezzing a piece of ice, which could be the same card they just installed with Synapse Global."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Unleash be played targeting a piece of ice that is already rezzed to fire one of its subroutines?",
+      "answer": "No. You cannot target already rezzed ice with an instruction to rez a piece of ice. If Unleash is played while there is no valid target to rez, no subroutine can be resolved, because “that ice” in the second instruction refers to the piece of ice that was rezzed in the first instruction, and there is no such piece of ice."
+    }
+  ]
+}

@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the number of recurring credits available on [Pheromones](/en/card/02086) has decreased (e.g. from the Corp using [Cyberdex Virus Suite](/en/card/07027) during the run on R&D), can the Runner still use Mirror to replace a recurring credit if the number of credits still hosted on Pheromones is greater than or equal the number of virus counters?",
       "answer": "No. Recurring credits can only be replaced up to the value shown on the card, never over it.\n\nCan the Runner use Mirror's ability to replace a spent recurring credit on [Whizzard: Master Gamer](/en/card/02001)?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-05-17",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the number of recurring credits available on Pheromones has decreased (e.g. from the Corp using Cyberdex Virus Suite during the run on R&D), can the Runner still use Mirror to replace a recurring credit if the number of credits still hosted on Pheromones is greater than or equal the number of virus counters?",
+      "answer": "No. Recurring credits can only be replaced up to the value shown or calculated from text on the card, never over it.\n\nUpdated (2024.05)."
+    },
+    {
+      "dateUpdate": "2024-05-17",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nCan the Runner use Mirror's ability to replace a spent recurring credit on Whizzard: Master Gamer?",
+      "answer": "Mirror's ability does not require the choice of a card, so it can replace a recurring credit on any active card whether or not it is installed.\n\nCan the Runner use Mirror's ability to replace a spent recurring credit on a Corp card?\n\nYes.\n\nIf the number of recurring credits available on Pheromones has increased, can the Runner \"replace\" the new recurring credit using Mirror's ability?\n\nNo. The Recurring credit must have actually been spent in order to be replaced.\n\nThe Runner starts the turn with 1 virus counter on Pheromones. The Runner then makes a run on HQ, during which the Runner spends the credit on Pheromones and the Corp uses Cyberdex Virus Suite. The Runner makes a second run on HQ, bringing the number of virus counters on Pheromones to 2. If the Runner then makes two successful runs on R&D, can Mirror replace a spent credit on Pheromones both times?\n\nThe first Mirror trigger can replace a recurring credit, but the second Mirror trigger cannot. Mirror cares only whether the card hosted recurring credits that were spent since the last replacement, but the game will only allow Mirror to replace a credit if there is \"room\" for the recurring credit to be replaced."
     }
   ]
 }

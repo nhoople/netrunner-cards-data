@@ -1,0 +1,15 @@
+{
+  "cardId": "stick-and-poke",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner chooses a server with Tsakhia \"Bankhar\" Gantulga and then encounters a Palisade protecting that server as the first encounter of the turn. If the Runner also controls Stick and Poke and does not break any subroutines, what subroutines will the Corp resolve?",
+      "answer": "The Corp will resolve 2 “[subroutine] Do 1 net damage.” subroutines."
+    }
+  ]
+}

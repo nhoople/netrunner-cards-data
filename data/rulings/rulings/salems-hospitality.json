@@ -11,6 +11,26 @@
       "question": "####UFAQ [Damon Stone]\nCan the Corp play Salem's Hospitality while the Runner has an empty grip?",
       "answer": "No. Salem's Hospitality has no potential to change the game state, so the Corp cannot choose to take that action.\n\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
       "followUpCut": true
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
+      "answer": "No. It is assumed that the Corp's deck is legal.\n\nAudited by NSG Rules (2024.06)."
+    },
+    {
+      "dateUpdate": "2026-11-19",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?",
+      "answer": "Nothing happens. Just like with Cerebral Static against The Professor, the deck building aspect of a card only matters during deck building and not during the game."
     }
   ]
 }

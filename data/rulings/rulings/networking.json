@@ -9,7 +9,18 @@
         "nsg_rules_team"
       ],
       "question": "If you play [Networking](https://netrunnerdb.com/en/card/31020) and choose to add it to your grip, do you draw 1 card with [Aniccam](https://netrunnerdb.com/en/card/26084)?",
-      "answer": "No, [Networking](https://netrunnerdb.com/en/card/31020) adding itself to HQ prevents the default trashing of a resolved event."
+      "answer": "No, [Networking](https://netrunnerdb.com/en/card/31020) adding itself to HQ prevents the default trashing of a resolved event.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-01-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If you play Networking and choose to add it to your grip, do you draw 1 card with Aniccam?",
+      "answer": "No, Networking adding itself to the grip prevents the default trashing of a resolved event."
     }
   ]
 }

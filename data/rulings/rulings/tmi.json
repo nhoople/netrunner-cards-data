@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "TMI can be rezzed multiple times while the Runner approaches\nit. Timing structure of a run 2.3 is a window that allows the\napproached piece of ice to be rezzed. There is no limit to the number\nof times a Corp can rez an approached piece of ice if it is derezzed\nduring this window. [Official FAQ]"
+      "text": "TMI can be rezzed multiple times while the Runner approaches\nit. Timing structure of a run 2.3 is a window that allows the\napproached piece of ice to be rezzed. There is no limit to the number\nof times a Corp can rez an approached piece of ice if it is derezzed\nduring this window. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-04-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp rez TMI multiple times during the same paid ability window?",
+      "answer": "Yes. There is no limit to the number of times a Corp can rez the approached piece of ice during the approach paid ability window.\n\nUpdated (2026.04)."
     }
   ]
 }

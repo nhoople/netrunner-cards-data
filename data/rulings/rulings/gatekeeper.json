@@ -1,0 +1,15 @@
+{
+  "cardId": "gatekeeper",
+  "rulings": [
+    {
+      "dateUpdate": "2023-09-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner force the corp to shuffle R&D by letting the first Gatekeeper sub fire, even if the Corp does not draw or reveal any agendas?",
+      "answer": "Yes."
+    }
+  ]
+}

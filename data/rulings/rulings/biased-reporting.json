@@ -2,15 +2,14 @@
   "cardId": "biased-reporting",
   "rulings": [
     {
-      "dateUpdate": "2017-07-21",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nWhen the Runner trashes cards during Biased Reporting, which player gains the credits?",
-      "answer": "The Runner.\n\nDoes the Corp gain credits before or after the Runner trashes cards to Biased Reporting?",
-      "followUpCut": true
+      "answer": "The Runner.\n\nDoes the Corp gain credits before or after the Runner trashes cards to Biased Reporting?\n\nResolve card effects in the order printed. The Runner trashes any number of installed cards of the chosen type, then the Corp gains 2[credit] for each remaining installed card of the chosen type."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "clan-vengeance",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Perfect Recall to prohibit the Runner from trashing copies of a particular card. What happens if the Runner is directed to trash a copy of that card, but the card is not visible to them, such as an unrezzed card the Runner trashes with Light the Fire! or a card in HQ the Runner trashes with Clan Vengeance?",
+      "answer": "The card is trashed normally and receives no special treatment. Perfect Recall cannot stop the Runner from trashing cards if they are unable to see that the card matches the restriction."
+    }
+  ]
+}

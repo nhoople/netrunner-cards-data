@@ -1,0 +1,35 @@
+{
+  "cardId": "poetri-luxury-brands-all-the-rage",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Note: Card visibility during a breach of HQ will be clarified in an imminent update to the Comprehensive Rules. The question and answer below are given according to those updated rules.\nThe Runner breaches HQ, accesses 1 or more cards that they do not steal or trash, and then steals an agenda, allowing the Corp to install a card from HQ with Poétrï Luxury Brands. What information does the Corp have to give the Runner about the card they install this way?",
+      "answer": "Cards that are accessed in HQ should remain visible to the Runner until they leave HQ or the breach ends. If the Corp installs a card that the Runner had previously accessed in this breach, the Runner will see which card the Corp installed. If the Corp installs a card that has not been accessed, the Runner will only know that one of the not yet accessed cards was installed."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner steals an agenda from a remote server. Can the Corp use Poétrï Luxury Brands' ability to install a copy of Byte! from HQ in the root of the server the Runner is breaching, to force the Runner to access it?",
+      "answer": "The Corp can install a copy of Byte! in the root of the server the Runner is breaching, but they cannot force the Runner to access it. When a card enters the root of a server in the middle of breaching that server, the Runner declares at that time whether the new card becomes a candidate for access or not."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Poétrï Luxury Brands' ability to install a card from R&D. Is it open information which position in R&D that card came from?",
+      "answer": "Yes."
+    }
+  ]
+}

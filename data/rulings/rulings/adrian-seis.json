@@ -1,0 +1,15 @@
+{
+  "cardId": "adrian-seis",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner is prevented from spending credits, for example from the subroutine on RSVP, what bid can the runner make during Adrian Seis’s Psi Game?",
+      "answer": "The runner can only choose to bid 0 credits."
+    }
+  ]
+}

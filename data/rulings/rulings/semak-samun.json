@@ -1,0 +1,35 @@
+{
+  "cardId": "semak-samun",
+  "rulings": [
+    {
+      "dateUpdate": "2025-07-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner has AirbladeX (JSRF Ed.) installed. Can they choose to suffer 3 net damage for Semak-samun's subroutine, and then prevent that damage with AirbladeX (JSRF Ed.) ?",
+      "answer": "No. Suffering 3 net damage for Semak-samun's ability is a nested cost, and costs cannot be prevented."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner chooses to suffer 3 net damage from Semak-samun's subroutine. Can the Corp use Prāna Condenser to prevent 1 of that net damage?",
+      "answer": "No. Semak-samun's ability has the Runner suffer damage directly, so the Corp is not considered to be “doing damage”. Prāna Condenser's ability can only prevent damage that would be dealt by the Corp."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Semak-samun gains subroutines, does its ability prohibit the Runner from breaking those subroutines with a non-fracter card?",
+      "answer": "No. Semak-samun's ability only affects its printed subroutine."
+    }
+  ]
+}

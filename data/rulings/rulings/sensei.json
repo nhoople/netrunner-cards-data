@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Sensei only adds a single “End the run.” subroutine after all of the\nother subroutines on the next piece of ice, not a subroutine after\neach subroutine on the ice. [Official FAQ]"
+      "text": "Sensei only adds a single “End the run.” subroutine after all of the\nother subroutines on the next piece of ice, not a subroutine after\neach subroutine on the ice. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-03-21",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow are the additional subroutines added if Sensei fires and is the first of three pieces of ice on a remote server?",
+      "answer": "In each of the next encounters, Sensei adds a single \"End the run.\" subroutine after all the subroutines on that ice. It does not add a new subroutine after each other subroutine.\n\nUpdated (2026.03)."
     }
   ]
 }

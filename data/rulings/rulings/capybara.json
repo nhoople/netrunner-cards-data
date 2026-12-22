@@ -1,0 +1,25 @@
+{
+  "cardId": "capybara",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner derezzes a bioroid ice with Capybara, can Haas-Bioroid: Architects of Tomorrow trigger when the runner passes that ice?",
+      "answer": "Yes. Both Capybara and Haas-Bioroid: Architects of Tomorrow become pending in the same reaction window. The “rezzed bioroid ice” condition has already been checked by the time Capybara’s ability resolves and derezzes the ice. The ice does not need to still be rezzed when Haas-Bioroid: Architects of Tomorrow’s ability resolves."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner bypasses Anansi with an encounter bypass ability (e.g. Inside Job), and then uses the effect of Capybara to derez Anansi, do they still take 3 net damage?",
+      "answer": "No. Both Capybara’s and Anansi’s abilities become pending when the Runner bypasses Anansi, but the active player’s abilities resolve first. If the Runner uses Capybara to derez Anansi, the pending ability from Anansi will not resolve because its source card is inactive."
+    }
+  ]
+}

@@ -2,15 +2,24 @@
   "cardId": "the-noble-path",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the Runner play The Noble Path if it is the only card in their grip?",
-      "answer": "Yes. There is no stipulation on the card that requires at least one card to be trashed.\n\nDoes The Noble Path prevent the damage dealt by [Dedicated Response Team](/en/card/02118)?",
-      "followUpCut": true
+      "answer": "Yes. There is no stipulation on the card that requires at least one card to be trashed.\n\nDoes The Noble Path prevent the damage dealt by [Dedicated Response Team](/en/card/02118)?\n\nNo. Dedicated Response Team triggers when the run ends, so ability on The Noble Path has already ended by the time the damage is dealt.\n\nDoes The Noble Path prevent damage from both Runner and Corp card abilities?\n\nYes, even damage suffered from Runner abilities like Spinal Modem is prevented."
+    },
+    {
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes The Noble Path prevent the damage dealt by Checkpoint?",
+      "answer": "Yes. Checkpoint triggers when the run is declared successful during the Success Phase, which is still part of the run.\n\nUpdated (2024.06)."
     }
   ]
 }

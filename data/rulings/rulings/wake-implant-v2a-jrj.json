@@ -1,0 +1,15 @@
+{
+  "cardId": "wake-implant-v2a-jrj",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the meat damage suffered from installing WAKE Implant v2A-JRJ be prevented?",
+      "answer": "Yes. The meat damage suffered as a result of installing WAKE Implant v2A-JRJ is not a cost, so installing WAKE Implant v2A-JRJ is not contingent on the damage actually being suffered."
+    }
+  ]
+}

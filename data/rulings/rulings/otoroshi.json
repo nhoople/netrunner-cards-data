@@ -2,8 +2,8 @@
   "cardId": "otoroshi",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-09-01",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
@@ -13,8 +13,8 @@
       "answer": "Yes."
     },
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-09-01",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If the Runner runs HQ or R&D, accesses a card during the run due to [Otoroshi](/en/card/22038), and then the run ends unsuccessfully, can they still claim 1[c] from [Zahya Sadeghi](/en/card/30010)'s ability?",

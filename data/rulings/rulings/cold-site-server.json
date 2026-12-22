@@ -1,0 +1,15 @@
+{
+  "cardId": "cold-site-server",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner spend bad publicity credits to pay the additional cost from Cold Site Server?",
+      "answer": "No. Additional costs to run must be paid when the attacked server is declared, at step 6.9.1a of the run. The bad publicity fund is only filled afterward, at step 6.9.1b."
+    }
+  ]
+}

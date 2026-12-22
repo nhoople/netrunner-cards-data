@@ -2,8 +2,8 @@
   "cardId": "en-passant",
   "rulings": [
     {
-      "dateUpdate": "2022-04-22",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can the Runner play [En Passant](https://netrunnerdb.com/en/card/31003) to trash a piece of ice that was passed while rezzed and then subsequently derezzed, such as by playing [Emergency Shutdown](https://netrunnerdb.com/en/card/31016)?",

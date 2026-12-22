@@ -1,0 +1,15 @@
+{
+  "cardId": "cataloguer",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has both Cataloguer and World Tree installed, can they use Cataloguer’s breach replacement effect and then trash Cataloguer for World Tree’s effect?",
+      "answer": "No. The Runner can choose to resolve Cataloguer before World Tree, creating a lingering effect that will allow them to spend a power counter in a later step, when they would normally breach R&D. However, if the Runner trashes Cataloguer before reaching that step, there will no longer be any hosted power counters for the Runner to spend, preventing them from using the breach replacement effect. In that case, the runner would breach R&D normally."
+    }
+  ]
+}

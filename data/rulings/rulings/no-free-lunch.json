@@ -10,6 +10,16 @@
       ],
       "question": "Can the Runner trash [No Free Lunch](/en/card/33020) to gain credits while another ability is resolving, such as when they are installing a card with [Gachapon](/en/card/26069) or contesting a trace from [Punitive Counterstrike](/en/card/31078)?",
       "answer": "No. The Runner can only use [No Free Lunch](/en/card/33020) when they have priority in a paid ability window."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use No Free Lunch to remove a tag gained from the rezzing of Ping before the Corp can remove that tag with B-1001 to end the run?",
+      "answer": "No. The Corp has priority when they rez Ping, and its ability resolves in the immediately-following reaction window. After the ability resolves, the Corp receives priority again in the same paid ability window, and they can end the run with B-1001 before the Runner’s next opportunity to use a paid ability."
     }
   ]
 }

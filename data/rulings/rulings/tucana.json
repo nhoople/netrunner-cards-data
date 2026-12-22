@@ -1,0 +1,55 @@
+{
+  "cardId": "tucana",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Tucana to install and rez Biawak. If the Corp cannot afford to pay Biawak's rez cost with credits, are they required to forfeit an agenda?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-09-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the first time the Corp installs a card in a turn is with Tucana, does 419: Amoral Scammer trigger?",
+      "answer": "Yes. An \"install and rez\" effect follows all the normal steps of installing a card, followed by all the normal steps of rezzing a card. 419: Amoral Scammer's ability meets its trigger condition during the install steps, and resolves before the card is considered rezzed."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp search for ice with Tucana and install it if they can't afford the rez cost?",
+      "answer": "Yes. The ice will remain unrezzed, but the Corp must reveal it to show that they could not rez it."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp search for ice with Tucana, install it, and then decline to pay the rez cost?",
+      "answer": "No. However, the Corp could decline to pay any additional costs to rez that ice. In that case, the Corp would not pay its rez cost either. The ice would remain unrezzed, and the Corp would be required to reveal the ice to show that it has an additional cost that they have declined to pay."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the 3[credit] discount from Tucana be spread across the rez and install costs of that ice?",
+      "answer": "Yes."
+    }
+  ]
+}

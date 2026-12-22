@@ -1,0 +1,15 @@
+{
+  "cardId": "ampere-cybernetics-for-anyone",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How can the Corp build a deck with enough agenda points using Ampère: Cybernetics For Anyone?",
+      "answer": "The Corp can include up to 8 faction agendas (up to 2 from each of the 4 Corp factions), and the rest of their agenda points must come from neutral agendas. There is no specific limit to the number of neutral agendas in an Ampère: Cybernetics For Anyone deck. Neutral agendas do not belong to any faction, and unlike faction agendas, they have influence values (often 0), so no special permission to include them in a deck is needed. Note that the Corp can still only include 1 copy of any particular agenda card (neutral or not), as required by the first ability on Ampère: Cybernetics For Anyone."
+    }
+  ]
+}

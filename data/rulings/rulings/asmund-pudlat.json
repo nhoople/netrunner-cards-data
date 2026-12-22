@@ -1,0 +1,25 @@
+{
+  "cardId": "asmund-pudlat",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner fails to find any cards with Asmund Pudlat’s first ability, does Asmund Pudlat trash itself the next time the Runner’s turn begins?",
+      "answer": "Yes. If there are no cards hosted on Asmund Pudlat, the last instruction of its second ability will trash it, regardless of whether a card was added to the grip by the previous instruction."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner search for 1 virus and 1 weapon with Asmund Pudlat?",
+      "answer": "Yes. Asmund Pudlat can search for 2 virus cards, 2 weapon cards, or 1 of each. The Runner can also fail to find 2 different cards and host only 1 virus or weapon card on Asmund Pudlat."
+    }
+  ]
+}

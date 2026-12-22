@@ -2,15 +2,14 @@
   "cardId": "climactic-showdown",
   "rulings": [
     {
-      "dateUpdate": "2019-04-27",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2026-12-11",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nIf the Corp does not trash a card for Climactic Showdown, does the Runner access 2 additional cards from the chosen server or from the server they are accessing?",
-      "answer": "If the Runner accesses HQ before R&D that turn, they access 2 additional cards from HQ. If the Runner accesses R&D before HQ that turn, they access 2 additional cards from R&D.\n\nWhat happens if the Corp does not have any installed ice when Climactic Showdown resolves?",
-      "followUpCut": true
+      "answer": "If the Runner accesses HQ before R&D that turn, they access 2 additional cards from HQ. If the Runner accesses R&D before HQ that turn, they access 2 additional cards from R&D.\n\nWhat happens if the Corp does not have any installed ice when Climactic Showdown resolves?\n\nThe Runner cannot choose a server. Climactic Showdown removes itself from the game and the rest of the ability does nothing.\n\nIf the Runner makes a successful run with Divide and Conquer after Climactic Showdown resolves?\n\nCard text is resolved in the order it appears. The Runner accesses Archives, then accesses 3 cards from HQ, then accesses 1 card from R&D."
     }
   ]
 }

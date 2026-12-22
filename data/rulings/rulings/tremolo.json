@@ -1,0 +1,15 @@
+{
+  "cardId": "tremolo",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What is the cost of Tremolo’s interface ability if the Runner has 4 or more pieces of cybernetic hardware installed?",
+      "answer": "Since costs cannot be negative, the interface ability costs 0[credit]."
+    }
+  ]
+}

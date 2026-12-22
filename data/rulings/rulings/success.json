@@ -2,19 +2,18 @@
   "cardId": "success",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nWhen the Corp plays Success, can they split the advancements among more than one card?",
-      "answer": "No.\n\nIf [Jemison Astronautics](/en/card/12016) plays Success, which goes first? Jemison or Success?",
-      "followUpCut": true
+      "answer": "No.\n\nIf [Jemison Astronautics](/en/card/12016) plays Success, which goes first? Jemison or Success?\n\nJemison Astronautics must go first because it is a chain reaction that meets its trigger condition while paying the costs of Success.\n\nIf the Corp forfeits a NAPD Contract to Success while they have a bad publicity, how many times do they advance a card?\n\nThe Corp advances a card 5 times.\n\nDoes the ability on Success trigger the abilities on public agendas?\n\nYes."
     },
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If the Corp is playing [Weyland Consortium: Built to Last](30059) and uses [Success](12078) to advance a card multiple times at once, how many credits do they gain?",

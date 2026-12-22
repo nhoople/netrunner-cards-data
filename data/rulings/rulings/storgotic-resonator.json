@@ -9,8 +9,7 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nDoes Storgotic Resonator get a counter when the Corp clears a Runner current matching the Runner’s identity faction?",
-      "answer": "No. Currents are trashed by the game rules, not by a player.\n\nDoes Storgotic Resonator get a counter when the Corp trashes a daemon hosting a card matching the Runner’s identity faction?",
-      "followUpCut": true
+      "answer": "No. Currents are trashed by the game rules, not by a player.\n\nDoes Storgotic Resonator get a counter when the Corp trashes a daemon hosting a card matching the Runner’s identity faction?\n\nNo. Cards trashed because the card they were hosted on was uninstalled are trashed by the game rules, not by a player."
     }
   ]
 }

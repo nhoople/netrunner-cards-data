@@ -1,0 +1,35 @@
+{
+  "cardId": "trick-shot",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is making the second run from Trick Shot and the attacked server is changed to R&D. If that run is successful, does the Runner add credits to Trick Shot and access an additional card?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens when the Runner plays Trick Shot but the attacked server is changed to another server, such as with AgInfusion: New Miracles for a New World’s ability?",
+      "answer": "If the attacked server is not R&D, the Runner cannot resolve the “If successful” ability on Trick Shot’s first run, but they can still run a remote server when the first run ends."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When Arissana Rocha Nahu: Street Artist installs a non-trojan program during a Trick Shot run, when is the program trashed?",
+      "answer": "The second run from Trick Shot and the program trashing from Arissana are both conditional abilities that meet their trigger condition when the first run ends. The Runner can choose to resolve these abilities in either order. If they resolve Arissana’s ability first, the program will be trashed before the second run. If they resolve Trick Shot’s ability first, Arissana’s ability will remain pending for the entire second run and the program will be trashed after the second run ends."
+    }
+  ]
+}

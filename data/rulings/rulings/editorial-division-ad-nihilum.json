@@ -1,0 +1,15 @@
+{
+  "cardId": "editorial-division-ad-nihilum",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Luana Campos is uninstalled, causing the Corp to take hosted bad publicity, does Editorial Division: Ad Nihilum ability meet its trigger condition?",
+      "answer": "Yes."
+    }
+  ]
+}

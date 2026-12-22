@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can spend zero credits after the subroutine on RSVP\nresolves to trash cards or trigger paid abilities. [Official FAQ] [eg to trash [Project Junebug](/en/card/01069), or use [Yog.0](/en/card/01014)]"
+      "text": "The Runner can spend zero credits after the subroutine on RSVP\nresolves to trash cards or trigger paid abilities. [Official FAQ] [eg to trash [Project Junebug](/en/card/01069), or use [Yog.0](/en/card/01014)]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-07-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner is affected by RSVP's subroutine, can they still trash Byte!?",
+      "answer": "The Runner can spend zero credits after the subroutine on RSVP resolves to trash cards or trigger paid abilities. While paying 0[credit] has to be an explicit choice, it is not considered spending credits\n\nIf the Runner is prohibited from spending credits by RSVP, can they play Psi games?\n\nYes, but they can only bid 0[credit].\n\nUpdated (2025.07)."
     }
   ]
 }

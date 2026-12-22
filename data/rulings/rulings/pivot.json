@@ -1,0 +1,25 @@
+{
+  "cardId": "pivot",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-08",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use an expendable ability like Slash and Burn Agriculture with the second half of Pivot’s effect?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does playing Pivot and then playing an operation as part of resolving Pivot count as 2 operations for the purpose of Wage Workers granting an extra click?",
+      "answer": "No. Playing an operation with Pivot’s threat ability is not the “[click]: Play an operation.” action."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "cardId": "sisyphus-protocol",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a scored copy of Sisyphus Protocol. The Runner encounters Knowledge Seeker and breaks its “[subroutine] End the run.” subroutine, but its first subroutine resolves, leaving it with 3 hosted virus counters. Can the Corp force the Runner to encounter the Knowledge Seeker again?",
+      "answer": "No. Knowledge Seeker's ability will derez it as soon as the encounter ends (step 6.9.3e of the run). By the time the Runner passes it (step 6.9.4a of the run), Knowledge Seeker will no longer be a rezzed piece of ice, so the trigger condition for Sisyphus Protocol’s ability is not met."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Sisyphus Protocol to make the Runner encounter a piece of ice hosting Kyuban, will the Runner gain 2[credit] after that encounter?",
+      "answer": "No. Forced encounters with ice never proceed to the “pass ice” step."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Corp uses Sisyphus Protocol, can the Runner use Physarum Entangler to bypass the ice?",
+      "answer": "Yes. Bypassing a piece of ice during a forced encounter ends the encounter."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If a piece of ice is trashed during an encounter, can the Corp use Sisyphus Protocol to make the Runner encounter the trashed ice?",
+      "answer": "No. If the ice is trashed, the Runner will not pass that piece of ice, and Sisyphus Protocol will not meet its trigger condition. Sisyphus Protocol can still meet its trigger condition later in the turn."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner bypasses a code gate or sentry and derezzes it with Capybara, can the Corp still use Sisyphus Protocol?",
+      "answer": "The abilities of Capybara and Sisyphus Protocol both become pending at the same time, but Capybara’s ability will resolve first because it is the Runner’s turn. Sisyphus Protocol’s ability does resolve, and the Corp can pay 1[credit] or trash 1 card from HQ, but the Runner will not re-encounter the ice because it is no longer rezzed. Sisyphus Protocol’s ability will not meet its trigger condition on any subsequent encounters that turn."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Inversificator to swap a piece of ice to a different position after they encounter it, can the Corp still use Sisyphus Protocol to make the Runner encounter that ice again?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has multiple scored copies of Sisyphus Protocol, can they use both copies to cause the Runner to encounter the same ice multiple times in a single run?",
+      "answer": "Yes."
+    }
+  ]
+}

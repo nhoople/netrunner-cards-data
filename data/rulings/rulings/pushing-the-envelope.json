@@ -2,15 +2,14 @@
   "cardId": "pushing-the-envelope",
   "rulings": [
     {
-      "dateUpdate": "2017-04-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf the Runner draws cards so they have 3 or more in grip during the run initiated by Pushing the Envelope, do installed icebreakers lose the +2 strength?",
-      "answer": "No. The ability of Pushing the Envelope takes effect when the event is played.\n\nIf the Runner installs another icebreaker during a run initiated by Pushing the Envelope (e.g. [Paperclip](/en/card/11024) from heap), does it have +2 strength?",
-      "followUpCut": true
+      "answer": "No. The ability of Pushing the Envelope takes effect when the event is played.\n\nIf the Runner installs another icebreaker during a run initiated by Pushing the Envelope (e.g. [Paperclip](/en/card/11024) from heap), does it have +2 strength?\n\nNo. Pushing the Envelope’s effect occurs when the event is played, so only icebreakers installed at that time will get the strength boost. [UFAQ, Michael Boggs]"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "cardId": "omar-keung-conspiracy-theorist",
   "rulings": [
     {
-      "dateUpdate": "2019-07-20",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
@@ -17,7 +17,18 @@
       "source": "unattributed",
       "sourceIds": [],
       "question": "What happens if the Runner uses [Omar Keung](/en/card/11043)’s ability to run R&D with [Manegarm Skunkworks](/en/card/30042) rezzed?",
-      "answer": "[Manegarm Skunkworks](/en/card/30042) will not affect this run unless it is rezzed in the root of Archives. [Omar Keung](/en/card/11043)’s ability moves the attacked server just before step 5a, which is after the step that can meet [Manegarm Skunkworks](/en/card/30042)’s trigger condition, step 4g."
+      "answer": "[Manegarm Skunkworks](/en/card/30042) will not affect this run unless it is rezzed in the root of Archives. [Omar Keung](/en/card/11043)’s ability moves the attacked server just before step 5a, which is after the step that can meet [Manegarm Skunkworks](/en/card/30042)’s trigger condition, step 4g.",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-05-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner uses Omar Keung’s ability to run R&D with Manegarm Skunkworks rezzed?",
+      "answer": "Manegarm Skunkworks will not affect this run unless it is rezzed in the root of Archives. Omar Keung’s ability moves the attacked server just before the run is declared successful, which is after the step that can meet Manegarm Skunkworks’s trigger condition during the movement phase."
     }
   ]
 }

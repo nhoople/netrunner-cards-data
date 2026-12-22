@@ -1,0 +1,25 @@
+{
+  "cardId": "project-ingatan",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a remote server with a rezzed SanSan City Grid and a copy of Project Ingatan with 3 hosted advancement counters. When they score the Project Ingatan, does it get an agenda counter?",
+      "answer": "Yes. Project Ingatan had an advancement requirement of 2 when it was scored, so it had 1 “excess” advancement counter."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp discards cards in their discard step, can they use Project Ingatan's ability to install a card they just discarded?",
+      "answer": "Yes."
+    }
+  ]
+}

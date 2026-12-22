@@ -1,0 +1,35 @@
+{
+  "cardId": "ryo-phoenix-ono-out-of-the-ashes",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When does Ryō “Phoenix” Ōno's ability resolve?",
+      "answer": "Ryō “Phoenix” Ōno's ability meets its trigger condition when the run becomes successful, and resolves before the Runner breaches the attacked server."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner makes an unsuccessful run where 1 or more subroutines resolve, can they still use Ryō “Phoenix” Ōno's ability later in that turn?",
+      "answer": "Yes. Ryō “Phoenix” Ōno's ability only meets its trigger condition if a subroutine resolves and the run later becomes successful. The ability’s “first time” limitation does not consider earlier runs where only one of those two things happened."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner makes a successful run where no subroutines resolve, can they still use Ryō “Phoenix” Ōno's ability later in that turn?",
+      "answer": "Yes. Ryō “Phoenix” Ōno's ability only meets its trigger condition if a subroutine resolves and the run later becomes successful. The ability’s “first time” limitation does not consider earlier runs where only one of those two things happened."
+    }
+  ]
+}

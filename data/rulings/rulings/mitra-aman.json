@@ -1,0 +1,35 @@
+{
+  "cardId": "mitra-aman",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Mitra Aman to swap an installed piece of ice with a piece of ice from Archives, does the ice that moves to Archives count as being trashed?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When swapping the approached piece of ice with Mitra Aman's ability, can the Corp trash other ice protecting the server?",
+      "answer": "No. Swap effects do not follow the steps of installing a card, even if one of the cards involved becomes installed due to the swap. There is no opportunity for players to trash other cards during a swap."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp trash Mitra Aman to gain 3[credit] if they cannot (or don’t want to) swap the approached piece of ice?",
+      "answer": "Yes. Swapping the approached piece of ice is optional."
+    }
+  ]
+}

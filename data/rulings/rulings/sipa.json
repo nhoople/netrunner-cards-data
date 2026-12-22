@@ -1,0 +1,45 @@
+{
+  "cardId": "sipa",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has 2 installed copies of Sipa and fully breaks a copy of Whitespace, which is the outermost piece of ice protecting R&D. When they pass the ice, they use the first Sipa's ability to swap Whitespace with a copy of Palisade protecting a remote server. Can the Runner use the second copy of Sipa to swap more ice? Does the second swap affect the Palisade or the Whitespace?",
+      "answer": "The Runner can swap the Whitespace again, from its new location. When their trigger condition is met, both instances of Sipa's ability become pending at the same time, and once they are pending, they no longer care whether the piece of ice the Runner passed is still the outermost piece of ice protecting a server. When the second ability resolves, it wants to affect the actual piece of ice the Runner passed (Whitespace), not the piece of ice that happens to now be in the Runner’s position (Palisade). The ability can find the relevant piece of ice as long as it is still installed."
+    },
+    {
+      "dateUpdate": "2026-04-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner fully breaks a piece of ice, and later in the turn that ice becomes the outermost piece of ice protecting a server. If the Runner encounters that ice again and has not already met Sipa's trigger condition this turn, do they need to fully break it again in order to swap it with another installed piece of ice, or can they pass it without fully breaking it and still trigger Sipa?",
+      "answer": "The Runner will need to fully break the ice again in order to use Sipa. The word “after” in Sipa's trigger condition specifically refers to an encounter immediately prior to passing the ice."
+    },
+    {
+      "dateUpdate": "2026-04-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has Sipa installed and fully breaks Tatu-Bola, which is the outermost piece of ice protecting a server. What happens when the Runner passes Tatu-Bola?",
+      "answer": "The Runner is the active player, so they resolve their abilities first. The Runner may use Sipa's ability to swap Tatu-Bola with any other installed piece of ice. Then the Corp may resolve Tatu-Bola's ability. If the Corp swaps Tatu-Bola with a piece of ice from HQ, the latter ice will be installed in the new location that the Runner moved Tatu-Bola to."
+    },
+    {
+      "dateUpdate": "2026-04-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner passes the outermost ice protecting R&D after fully breaking it, then later the same turn passes the outermost ice protecting HQ after fully breaking it. When can they use Sipa to swap ice?",
+      "answer": "The Runner can swap the piece of ice protecting R&D when they pass it. Sipa's trigger condition does not consider different servers separately: it looks for the Runner to fully break and pass any ice that is the outermost piece of ice protecting its server. Passing the ice protecting HQ is the second time the relevant effect has happened during that turn, so it will not meet the \"first time each turn\" part of Sipa's trigger condition."
+    }
+  ]
+}

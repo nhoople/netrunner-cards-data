@@ -1,0 +1,15 @@
+{
+  "cardId": "amanuensis",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp removes a tag, can the Runner use Amanuensis to draw cards?",
+      "answer": "No. The Runner is not the player that removed the tag, so the ability to draw 2 cards on Amanuensis does not meet its trigger condition."
+    }
+  ]
+}

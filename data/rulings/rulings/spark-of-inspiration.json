@@ -1,0 +1,15 @@
+{
+  "cardId": "spark-of-inspiration",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if the Runner chooses not to install the program set aside by Spark of Inspiration?",
+      "answer": "If the Runner chooses not to install the program, it is shuffled back into the stack with the other set-aside cards."
+    }
+  ]
+}

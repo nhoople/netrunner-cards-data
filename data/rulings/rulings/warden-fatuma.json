@@ -2,8 +2,8 @@
   "cardId": "warden-fatuma",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
@@ -13,8 +13,8 @@
       "answer": "The subroutines are gained in \"timestamp order\". Whichever card became active first gives its subroutine first, then the other card gives its subroutine second. Thus, the most recently active card's subroutine will be the first subroutine, followed by the subroutine from the older card."
     },
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",

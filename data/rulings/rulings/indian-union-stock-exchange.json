@@ -2,15 +2,14 @@
   "cardId": "indian-union-stock-exchange",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes “out-of-faction” refer to cards not belonging to the Corp’s identity faction or to cards not belonging to Weyland?",
-      "answer": "Out-of-faction refers to cards that do not belong to the faction of the Corp’s identity.\n\nIf the Corp is playing a Weyland identity, does the parenthetical text on Indian Union Stock Exchange allow it to still trigger off of itself?",
-      "followUpCut": true
+      "answer": "Out-of-faction refers to cards that do not belong to the faction of the Corp’s identity.\n\nIf the Corp is playing a Weyland identity, does the parenthetical text on Indian Union Stock Exchange allow it to still trigger off of itself?\n\nNo. Indian Union Stock Exchange is not out-of-faction for a Weyland identity, so it cannot trigger in a deck with a Weyland identity.\n\nAre neutral cards considered “out-of-faction”?\n\nYes. Neutral cards do not belong to a faction, so they are out-of-faction cards for every Corp.\n\nIf the Corp is playing as The Shadow, are all cards considered “out-of-faction”?\n\nYes. The Shadow does not belong to a faction, so all cards, including neutral cards, are out-of-faction."
     }
   ]
 }

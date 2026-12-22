@@ -2,15 +2,14 @@
   "cardId": "obelus",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf the Runner accesses a single card twice during a run on HQ with Obelus, how many cards do they draw?",
-      "answer": "Two cards. The Runner is considered to have accessed two cards even if they end up being the same card.\n\nIf the Runner accesses cards from another server during a run on HQ or R&D, such as through the ability on [Hades Shard](/en/card/06059), does the Runner draw cards for those accesses as well?",
-      "followUpCut": true
+      "answer": "Two cards. The Runner is considered to have accessed two cards even if they end up being the same card.\n\nIf the Runner accesses cards from another server during a run on HQ or R&D, such as through the ability on [Hades Shard](/en/card/06059), does the Runner draw cards for those accesses as well?\n\nYes. Those cards were accessed during the run, and the ability does not stipulate that the accesses must be from the attacked server or its root."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "cardId": "isolation",
   "rulings": [
     {
-      "dateUpdate": "2019-04-26",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2026-12-11",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "downfall_release_notes"

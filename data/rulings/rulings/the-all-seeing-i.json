@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp does not have to have a bad publicity in order to play The\nAll-Seeing I. [Official FAQ]"
+      "text": "The Corp does not have to have a bad publicity in order to play The\nAll-Seeing I. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-09-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nThe All-Seeing I ( Data and Destiny, 22)\nDoes the Corp need to have to have a bad publicity in order to play The All-Seeing I?",
+      "answer": "No.\n\nUpdated (2025.09)."
     }
   ]
 }

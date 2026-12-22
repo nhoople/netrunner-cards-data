@@ -1,0 +1,25 @@
+{
+  "cardId": "arissana-rocha-nahu-street-artist",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner is encountering an ice that is not installed, such as Chrysalis, can trojans be hosted on that ice?",
+      "answer": "No. Only objects in score areas and the play area can host objects."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner approaches a piece of ice, and the Corp decides not to rez it. Can the Runner then use Arissana Rocha Nahu: Street Artist to install a program before they pass the unrezzed ice?",
+      "answer": "No. The Runner has the first opportunity to act in any paid ability window on their turn, so they must have already passed priority by the time the Corp could rez the ice. If the Corp does not rez it or use any other abilities, that means both players have passed consecutively, so the paid ability window immediately closes. The Runner proceeds to pass the unrezzed ice before their next opportunity to use a paid ability."
+    }
+  ]
+}

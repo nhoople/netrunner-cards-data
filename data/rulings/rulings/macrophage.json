@@ -2,8 +2,8 @@
   "cardId": "macrophage",
   "rulings": [
     {
-      "dateUpdate": "2017-04-21",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-19",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

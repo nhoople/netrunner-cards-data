@@ -1,0 +1,15 @@
+{
+  "cardId": "stoke-the-embers",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Political Dealings to install Stoke the Embers when they draw it, where is it installed from?",
+      "answer": "“When you draw” abilities resolve while the cards being drawn are set aside, before they are added to a player’s hand. Since the set-aside zone is hidden from abilities that don’t directly make reference to it, Stoke the Embers sees itself as having been installed from R&D. The Corp can use its ability to gain credits and place an advancement counter after installing it this way."
+    }
+  ]
+}

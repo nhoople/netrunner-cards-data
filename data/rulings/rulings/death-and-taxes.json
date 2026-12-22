@@ -2,8 +2,8 @@
   "cardId": "death-and-taxes",
   "rulings": [
     {
-      "dateUpdate": "2018-03-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-29",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_21",

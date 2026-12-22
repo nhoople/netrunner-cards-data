@@ -10,6 +10,16 @@
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat happens to the cards the Corp looked at but did not install when resolving Architect Deployment Test’s ability?",
       "answer": "They remain in R&D in the same order they were found."
+    },
+    {
+      "dateUpdate": "2024-09-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the first time the Corp installs a card in a turn is with Architect, does 419: Amoral Scammer trigger?",
+      "answer": "Yes. An \"install and rez\" effect follows all the normal steps of installing a card, followed by all the normal steps of rezzing a card. 419: Amoral Scammer's ability meets its trigger condition during the install steps, and resolves before the card is considered rezzed."
     }
   ]
 }

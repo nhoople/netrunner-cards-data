@@ -1,0 +1,45 @@
+{
+  "cardId": "banner",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner’s ability on Endless EULA, do they have to choose to pay 1[credit] for each subroutine?",
+      "answer": "No. The Runner can decline to pay for any subroutines on Endless EULA. The Corp will be prevented from ending the run. However, the Runner can still choose to pay if they want to."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner to prevent Tree Line from ending the run, does the Corp gain 1[credit] when the subroutine fires?",
+      "answer": "Yes. Any part of the subroutine that does not end the run still happens."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Hafrún prevent Banner from using its ability?",
+      "answer": "No. Banner does not break subroutines."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner to prevent Meridian from ending the run, what happens?",
+      "answer": "Meridian’s subroutine offers the Runner an opportunity to pay the cost of adding Meridian to their score area to prevent it from ending the run. If the runner chooses not to pay that cost and uses Banner’s ability, the Corp will gain 4[credit], but will be prevented from ending the run."
+    }
+  ]
+}

@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp must both install and rez any advertisements chosen by\nAd Blitz. [Official FAQ]"
+      "text": "The Corp must both install and rez any advertisements chosen by\nAd Blitz. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-09-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes the Corp have to rez all advertisements?",
+      "answer": "Yes. The Corp must both install and rez any advertisements chosen by Ad Blitz.\n\nUpdated (2025.09)."
     }
   ]
 }

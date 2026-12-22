@@ -1,0 +1,15 @@
+{
+  "cardId": "vampyronassa",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp choose to draw 0 cards?",
+      "answer": "Yes."
+    }
+  ]
+}

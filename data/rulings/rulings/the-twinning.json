@@ -12,7 +12,7 @@
       "answer": "Yes, recurring credits are hosted credits and are spent from their host card."
     },
     {
-      "dateUpdate": "2022-09-10",
+      "dateUpdate": "2026-12-04",
       "rulesTeamVerified": true,
       "source": "rules_team",
       "sourceIds": [
@@ -69,6 +69,16 @@
       ],
       "question": "If the Runner spends credits hosted on [Paladin Poemu](/en/card/26073) to install [The Twinning](/en/card/33010), does the Runner place a power counter on [The Twinning](/en/card/33010)?",
       "answer": "No. [The Twinning](/en/card/33010) is not yet active when you are paying its install cost."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Flagship installed in the root of R&D. When the Runner runs R&D and breaches it, can they spend power counters from The Twinning, even though they will not actually be able to access the additional cards?",
+      "answer": "Yes. Flagship's ability does not interfere with the process of determining the number of cards the Runner ‘should’ be able to access at the beginning of breaching HQ or R&D. The ability works by restricting the Runner’s options each time they choose the next card to access while the breach is underway."
     }
   ]
 }

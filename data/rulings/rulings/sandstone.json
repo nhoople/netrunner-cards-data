@@ -9,7 +9,18 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nCan the Runner spend virus counters from Sandstone for Yusuf, Freedom, etc.?",
-      "answer": "No. Players can only pay costs with items they control, and the Corp controls the virus counters on Sandstone as per rule 1.13.2f."
+      "answer": "No. Players can only pay costs with items they control, and the Corp controls the virus counters on Sandstone as per rule 1.13.2f.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-02-27",
+      "rulesTeamVerified": true,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "#### NISEI Downfall Release Notes [NISEI Rules Team]\nCan the Runner spend virus counters from Sandstone for Yusuf or Freedom Khumalo: Crypto-Anarchist?",
+      "answer": "No. Players can only pay costs with items they control, and the Corp controls the virus counters on Sandstone as per rule 1.14.2f."
     }
   ]
 }

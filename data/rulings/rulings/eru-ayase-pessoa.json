@@ -1,0 +1,35 @@
+{
+  "cardId": "eru-ayase-pessoa",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Méliès U. The Runner uses Eru Ayase-Pessoa to run Archives, and uses the breach replacement ability to breach R&D instead. Which version of Méliès U can meet its trigger condition during an Eru run?",
+      "answer": "Disposal Grounds (the Archives version of Méliès U’s back side) can resolve its ability during a run made with Eru Ayase-Pessoa. The trigger condition cares about the attacked server at the time it resolves, not whether the Runner will eventually breach that server, breach another server, or do something else."
+    },
+    {
+      "dateUpdate": "2023-10-09",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Eru Ayase-Pessoa to run Archives and breach R&D, can they access an additional card with Mercury: Chrome Libertador’s ability?",
+      "answer": "Yes, as long as they meet the usual requirement of not breaking any subroutines. Mercury: Chrome Libertador’s ability does not care about the attacked server, only that the breach occurs during a run."
+    },
+    {
+      "dateUpdate": "2023-10-09",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the threat level is 3 or greater and the Runner uses Divide and Conquer to breach R&D, will Eru Ayase-Pessoa allow them to access an additional card?",
+      "answer": "Yes."
+    }
+  ]
+}

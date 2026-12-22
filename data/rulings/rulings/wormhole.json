@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The subroutine that resolves is not considered to be on Wormhole\n(e.g. when the Corp uses Wormhole with cards like [Data Raven](/en/card/01088) or\n[Viktor 2.0](/en/card/03019), the power counters are placed on those cards and not\nWormhole). [Official FAQ]"
+      "text": "The subroutine that resolves is not considered to be on Wormhole\n(e.g. when the Corp uses Wormhole with cards like [Data Raven](/en/card/01088) or\n[Viktor 2.0](/en/card/03019), the power counters are placed on those cards and not\nWormhole). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes the Corp place the power counter on Wormhole if the Corp resolves the subroutine on Data Raven?",
+      "answer": "No. The power counter goes on Data Raven, the subroutine that resolves is not considered to be on Wormhole, but is instead resolved by Data Raven itself.\n\nUpdated (2024.10)."
     }
   ]
 }

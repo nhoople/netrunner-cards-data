@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Hostile Infrastructure does not resolve when the Corp trashes his or\nher cards, even as a result of a Runner ability (e.g. [Noise](/en/card/01001) forcing the Corp to trash the top card of R&D). [Official FAQ]"
+      "text": "Hostile Infrastructure does not resolve when the Corp trashes his or\nher cards, even as a result of a Runner ability (e.g. [Noise](/en/card/01001) forcing the Corp to trash the top card of R&D). [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2019-10-08",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Hostile Infrastructure and any other Corp cards are trashed\nsimultaneously, Hostile Infrastructure will trigger for each\ncard trashed and do 1 net damage that many times. [Official FAQ/Updated for clarity Oct. 2019] [Relevant if playing [Apocalypse](/en/card/09030).]"
+      "text": "If Hostile Infrastructure and any other Corp cards are trashed\nsimultaneously, Hostile Infrastructure will trigger for each\ncard trashed and do 1 net damage that many times. [Official FAQ/Updated for clarity Oct. 2019] [Relevant if playing [Apocalypse](/en/card/09030).]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner sabotages, do they take any damage from Hostile Infrastructure?",
+      "answer": "No. Hostile Infrastructure does not resolve when the Corp trashes their own cards, even as a result of a Runner ability.\n\nIf the Runner plays Apocalypse how much net damage will be dealt to the Runner?\n\nNet damage equal the number of Corp cards trashed. If Hostile Infrastructure and any other Corp cards are trashed simultaneously, Hostile Infrastructure will trigger for each card trashed and do 1 net damage that many times.\n\nUpdated (2024.11)."
     }
   ]
 }

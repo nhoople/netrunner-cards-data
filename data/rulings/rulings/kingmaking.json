@@ -1,0 +1,15 @@
+{
+  "cardId": "kingmaking",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp choose to draw 0 cards after scoring Kingmaking?",
+      "answer": "Yes. “Up to 3” means the Corp can draw 0, 1, 2, or 3 cards."
+    }
+  ]
+}

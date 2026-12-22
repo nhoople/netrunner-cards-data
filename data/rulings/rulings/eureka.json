@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can install the card even if they cannot lower\nthe install cost by 10 credits (the “if able” only refers to the install\naction). [Official FAQ]"
+      "text": "The Runner can install the card even if they cannot lower\nthe install cost by 10 credits (the “if able” only refers to the install\naction). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner install card that costs less than 10[credit] like Unity?",
+      "answer": "Yes. The Runner can install the card even if they cannot lower the install cost by 10 credits (the \"if able\" only refers to the install action).\n\nUpdated (2025.06)."
     }
   ]
 }

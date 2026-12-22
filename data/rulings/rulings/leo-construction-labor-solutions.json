@@ -1,0 +1,25 @@
+{
+  "cardId": "leo-construction-labor-solutions",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Maintenance Access. If the Corp has Mercia B4LL4RD installed in the root of HQ, can they use LEO Construction's ability to end the run after it is changed to HQ?",
+      "answer": "No. There is no paid ability window after the attacked server is changed to HQ."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner makes a run on a remote server using Light the Fire!, can the Corp still use LEO Construction's ability to trash a bioroid card installed in the root of that server and end the run?",
+      "answer": "Yes. Light the Fire! does not remove subtypes from cards in the root of the attacked server, so a bioroid upgrade or asset in that root can still be trashed to pay for LEO Construction's ability."
+    }
+  ]
+}

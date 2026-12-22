@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Corp spends an agenda counter for Mark Yale’s paid ability, they also gain 1<span class=\"icon icon-credit\"></span> from his conditional ability. [Official FAQ]"
+      "text": "If the Corp spends an agenda counter for Mark Yale’s paid ability, they also gain 1<span class=\"icon icon-credit\"></span> from his conditional ability. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow many total credits does the Corp gain they trash or spends an agenda counter for Mark Yale's paid ability?",
+      "answer": "The Corp gets 3[credit] total for spending the agenda counter. They gain just 2[credit] from Mark Yale's trash ability.\n\nUpdated (2024.10)."
     }
   ]
 }

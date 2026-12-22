@@ -2,15 +2,14 @@
   "cardId": "on-the-lam",
   "rulings": [
     {
-      "dateUpdate": "2017-04-14",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-12-08",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nDoes using On the Lam's ability trigger [Wasteland](/en/card/09036)?",
-      "answer": "No. On the Lam is a condition counter and no longer considered a card while hosted on the resource.\n\nCan the Runner install On the Lam from a [Street Peddler](/en/card/08062)?",
-      "followUpCut": true
+      "answer": "No. On the Lam is a condition counter and no longer considered a card while hosted on the resource.\n\nCan the Runner install On the Lam from a [Street Peddler](/en/card/08062)?\n\nNo. On the Lam's ability causes it to be installed as a hosted condition counter. As an event, it cannot ever be installed."
     }
   ]
 }

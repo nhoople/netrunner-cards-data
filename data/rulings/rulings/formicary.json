@@ -2,16 +2,15 @@
   "cardId": "formicary",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-09-14",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Corp rez and move more than one Formicary per run?",
-      "answer": "Yes. Although forcing the Runner into a Formicary negates the trigger for any additional Formicaries, the next thing the Runner does after passing the first Formicary is approach the server a second time. At that point the Corp could use a second Formicary, and even a third afterward in similar fashion.\n\nHow does Formicary interact with [Mti Mwekundu](/en/card/21114)?",
-      "followUpCut": true
+      "answer": "Yes. Although forcing the Runner into a Formicary negates the trigger for any additional Formicaries, the next thing the Runner does after passing the first Formicary is approach the server a second time. At that point the Corp could use a second Formicary, and even a third afterward in similar fashion.\n\nHow does Formicary interact with [Mti Mwekundu](/en/card/21114)?\n\nSimilarly to the above, once either ability from Formicary or Mti Mwekundu resolves, the Runner is no longer approaching the server and the other ability cannot be triggered. But if the Runner passes the piece of ice encountered this way, they will approach the server again and these abilities can meet their trigger condition again."
     }
   ]
 }

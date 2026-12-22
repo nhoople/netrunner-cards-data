@@ -1,0 +1,55 @@
+{
+  "cardId": "airbladex-jsrf-ed",
+  "rulings": [
+    {
+      "dateUpdate": "2025-07-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner has AirbladeX (JSRF Ed.) installed. Can they choose to suffer 3 net damage for Semak-samun's subroutine, and then prevent that damage with AirbladeX (JSRF Ed.) ?",
+      "answer": "No. Suffering 3 net damage for Semak-samun's ability is a nested cost, and costs cannot be prevented."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner would take net damage during a run while AirbladeX (JSRF Ed.) is installed and the Corp has a rezzed copy of Prāna Condenser, which effect has priority to prevent the damage?",
+      "answer": "The active player can choose to prevent the net damage first. The active player is the Runner, unless a run is happening on the Corp’s turn."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use AirbladeX (JSRF Ed.) to prevent the conditional ability from Saisentan? Does this happen before or after the card type is chosen?",
+      "answer": "Yes, Saisentan’s conditional ability can be prevented by AirbladeX (JSRF Ed.). The Runner must do so before the Corp chooses a card type. Since a card type is not a target, the choice is made when the ability resolves, after the interrupt window in which AirbladeX (JSRF Ed.) can be used closes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use AirbladeX (JSRF Ed.) to prevent the conditional ability granted by ZATO City Grid? When exactly does this happen?",
+      "answer": "Yes, the ability granted by ZATO City Grid is a “when encountered” ability on ice, so it can be prevented this way. The Runner’s opportunity to prevent it is during the interrupt window for the ability’s first instruction. Targets are chosen as an interrupt window opens, and subroutines are targets, so the Corp must declare which subroutine they will choose first, then the Runner can use AirbladeX (JSRF Ed.). Finally, if the Runner does not prevent the ability, the Corp chooses whether to trash the ice to resolve the subroutine they chose."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use multiple hosted power counters on AirbladeX (JSRF Ed.) to prevent more than 1 net damage from the same effect?",
+      "answer": "Yes"
+    }
+  ]
+}

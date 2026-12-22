@@ -30,6 +30,16 @@
       ],
       "question": "If the Corp has [Azef Protocol](/en/card/33058) with 2 advancement counters in the root of a server with a rezzed [SanSan City Grid](/en/card/31069), can they trash the [SanSan City Grid](/en/card/31069) to score the [Azef Protocol](/en/card/33058)?",
       "answer": "No, trashing the [SanSan City Grid](/en/card/31069) would result in no longer meeting the requirement for scoring the [Azef Protocol](/en/card/33058)."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Ob Superheavy Logistics. They pay the additional cost to score Azef Protocol, trashing an installed card. The Corp triggers Ob Superheavy Logistics, searching for a piece of ice, installing and rezzing it. The Runner, playing Barry “Baz” Wong, installs Word on the Street. What happens?",
+      "answer": "* If the Corp installed Azef Protocol this turn, they have already paid the costs to score Azef Protocol, and the additional cost from Word on the Street is no longer applicable. Word on the Street will remain installed after Azef Protocol is scored.\n* If the Corp did not install Azef Protocol this turn, Word on the Street is active when the Corp actually scores Azef Protocol, so its second ability will resolve. The Runner will trash Word on the Street, gain 4[credit], and draw 1 card."
     }
   ]
 }

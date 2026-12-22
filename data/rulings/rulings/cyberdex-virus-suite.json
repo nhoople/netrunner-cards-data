@@ -2,8 +2,8 @@
   "cardId": "cyberdex-virus-suite",
   "rulings": [
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can the Corp use [Cyberdex Virus Suite](/en/card/07027) in the middle of the Runner using [Fermenter](/en/card/30007) to stop them from gaining credits?",

@@ -1,0 +1,15 @@
+{
+  "cardId": "the-price",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner plays The Price, and the top card of the stack is Steelskin Scarring, which cards from the top of the stack will be trashed, and which ones will be drawn?",
+      "answer": "Each sentence on The Price is an instruction, and other abilities that meet their trigger conditions have the opportunity to resolve between instructions. The Price will trash the top 4 cards of the stack all at once, and then the trashed Steelskin Scarring will allow the Runner to draw the next two cards of the stack."
+    }
+  ]
+}

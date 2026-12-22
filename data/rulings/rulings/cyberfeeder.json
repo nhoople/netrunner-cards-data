@@ -2,8 +2,8 @@
   "cardId": "cyberfeeder",
   "rulings": [
     {
-      "dateUpdate": "2022-04-24",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2026-09-18",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can you use the credits hosted on [Cyberfeeder](https://netrunnerdb.com/en/card/25008) to pay for [Femme Fatale](https://netrunnerdb.com/en/card/31022)’s bypass ability?",

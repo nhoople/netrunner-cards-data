@@ -1,0 +1,15 @@
+{
+  "cardId": "simulation-reset",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp play Simulation Reset and trash 0 cards?",
+      "answer": "Yes. If the Corp trashes 0 cards, they will shuffle R&D."
+    }
+  ]
+}

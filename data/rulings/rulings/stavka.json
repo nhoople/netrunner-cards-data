@@ -9,7 +9,18 @@
         "nsg_rules_team"
       ],
       "question": "If the Corp uses a card ability to rez [Stavka](/en/card/33062) at a time other than while the Runner is approaching it, will they be able to use its ability?",
-      "answer": "Yes, as long as there is a run in progress and [Stavka](/en/card/33062) is protecting the attacked server."
+      "answer": "Yes, as long as there is a run in progress and [Stavka](/en/card/33062) is protecting the attacked server.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2023-08-21",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses a card ability to rez Stavka at a time other than while the Runner is approaching it, will they be able to use its ability?",
+      "answer": "Yes. If this happens outside of a run, the increased strength will expire immediately."
     }
   ]
 }

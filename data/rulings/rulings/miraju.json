@@ -10,7 +10,28 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nWhen does Mirāju's effect resolve? Does the Runner start running on Archives immediately upon breaking Mirāju's subroutine?",
       "answer": "When the Runner reaches step 4 of the run and would pass Mirāju, if they broke the printed subroutine they instead run on Archives and the Corp derezzes Mirāju.\n\nWhen the subroutine on Mirāju resolves, does the Corp have to draw a card in order to shuffle a card from HQ into R&D?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen does Mirāju's effect resolve? Does the Runner start running on Archives immediately upon breaking Mirāju's subroutine?",
+      "answer": "When the Runner reaches the Movement Phase of the run and would pass Mirāju, if they broke the printed subroutine they instead run on Archives and the Corp derezzes Mirāju.\n\nUpdated (2024.04)."
+    },
+    {
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nWhen the subroutine on Mirāju resolves, does the Corp have to draw a card in order to shuffle a card from HQ into R&D?",
+      "answer": "No. \"Then\" does not imply any causation, it is merely an indicator of order of resolution."
     }
   ]
 }

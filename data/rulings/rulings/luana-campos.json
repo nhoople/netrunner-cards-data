@@ -1,0 +1,55 @@
+{
+  "cardId": "luana-campos",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Luana Campos hosting bad publicity counters. If the Corp rezzes another copy of Luana Campos, what happens?",
+      "answer": "The first copy of Luana Campos will be trashed, and the Corp will take the bad publicity that was hosted on it."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp derezzes a copy of Luana Campos that is hosting bad publicity counters. Do the hosted counters contribute credits to the Runner’s bad publicity fund ?",
+      "answer": "No. Bad publicity counters hosted on cards do not count as bad publicity the Corp has. The italicized text in Luana Campos's first ability is reminder text and does not depend on the ability being active to be part of the game rules."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if Luana Campos is trashed by Light the Fire!'s effect?",
+      "answer": "The ability that causes the Corp to take hosted bad publicity is not active during a run made with Light the Fire!, so the Corp will not take any bad publicity."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Luana Campos is hosting bad publicity counters, becomes derezzed, and then is trashed, what happens to the hosted bad publicity counters?",
+      "answer": "The ability that makes the corp take hosted bad publicity is not active while Luana Campos is derezzed, so the bad publicity counters will be returned to the bank. The Corp will not take any bad publicity."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Luana Campos is uninstalled, causing the Corp to take hosted bad publicity, does Editorial Division: Ad Nihilum ability meet its trigger condition?",
+      "answer": "Yes."
+    }
+  ]
+}

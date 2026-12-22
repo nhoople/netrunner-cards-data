@@ -1,0 +1,15 @@
+{
+  "cardId": "window-of-opportunity",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner spend credits from Cezve to install a card with Window of Opportunity if they are running a central server?",
+      "answer": "No. The install from Window of Opportunity happens before the run begins."
+    }
+  ]
+}

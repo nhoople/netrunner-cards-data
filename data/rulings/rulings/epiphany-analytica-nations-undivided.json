@@ -1,0 +1,25 @@
+{
+  "cardId": "epiphany-analytica-nations-undivided",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Epiphany Analytica: Nations Undivided’s ability to install a card from R&D. Is it open information which position in R&D that card came from?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If you use the effect of Epiphany Analytica: Nations Undivided to install a piece of ice on a server already protected by ice, do you have to pay the install cost?",
+      "answer": "Yes."
+    }
+  ]
+}

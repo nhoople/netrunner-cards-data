@@ -1,0 +1,25 @@
+{
+  "cardId": "maintenance-access",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Méliès U. The Runner uses Maintenance Access to run Archives, but change the attacked server to HQ before the run is declared successful. Which version of Méliès U can meet its trigger condition during a Maintenance Access run?",
+      "answer": "Tenure Floors (the HQ version of Méliès U’s back side) can resolve its ability during a run made with Maintenance Access. The trigger condition cares about the attacked server at the time it resolves, not whether the run began against that server or another server."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Maintenance Access. If the Corp has a copy of Manegarm Skunkworks, where would it have to be installed to hinder the Runner?",
+      "answer": "Manegarm Skunkworks can only trigger during a Maintenance Access run if it is installed in the root of HQ. Maintenance Access will change the attacked server to HQ before any “approach server” abilities resolve, so if Manegarm Skunkworks is installed in the root of Archives, it will never meet its trigger condition."
+    }
+  ]
+}

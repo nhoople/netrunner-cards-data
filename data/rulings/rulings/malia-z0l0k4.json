@@ -2,16 +2,15 @@
   "cardId": "malia-z0l0k4",
   "rulings": [
     {
-      "dateUpdate": "2018-04-06",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-15",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_22",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 22](http://ancur.wikia.com/wiki/The_Devil_and_the_Dragon_UFAQ) [Michael Boggs]\nWhat happens if Malia is derezzed and then rezzed again?",
-      "answer": "Once Malia is derezzed, its ability is no longer active. When it is rezzed again, only the resource chosen for the most recent trigger is blank.\n\nIf the Corp chooses a resource for Malia that is hosting cards or tokens, what happens to the hosted objects?",
-      "followUpCut": true
+      "answer": "Once Malia is derezzed, its ability is no longer active. When it is rezzed again, only the resource chosen for the most recent trigger is blank.\n\nIf the Corp chooses a resource for Malia that is hosting cards or tokens, what happens to the hosted objects?\n\nNothing. Hosted objects are only removed via card abilities or if the host card becomes uninstalled.\n\nThe Corp plays an MCA Informant, hosting it on one of the Runner's connections. What happens if the Corp then rezzes Malia and blanks the host connection?\n\nThe Runner can still trash the connection by using the ability granted by the MCA Informant condition counter. Malia blanks the connection's text box, but it does not stop other cards or abilities from giving the connection new text.\n\nCan the Corp rez Malia after the Runner installs a Liberated Account to stop them from taking credits off of it?\n\nYes. There is a paid ability window after each action taken by a player, so the Corp has a chance after Liberated Accounts is installed to rez Malia.\n\nCan the Corp rez Malia after the Runner installs a Fall Guy to stop them from using the Fall Guy to gain 2[credit]?\n\nIn the paid ability window after the Runner installs Fall Guy, the Runner is the first player to receive priority, so they will be able to immediately use Fall Guy if they choose. If they pass priority without using Fall Guy, then the Corp receives priority and can rez Malia.\n\nThe Corp is playing NBN: Controlling the Message and uses Malia to blank Power Tap. If the Runner then runs and trashes Malia, does the trace initiated by Controlling the Message trigger the Power Tap?\n\nYes. As soon as Malia's ability is no longer active, the chosen resource becomes unblanked, so its abilities are active even during the resolution of abilities that trigger from trashing Malia.\n\nHow does Malia interact with Councilman?\n\nThe abilities on these two cards have the same trigger condition, so the player whose turn it is when Malia is rezzed resolves their card first. This can result in the following interactions:\n\n* If it is the Runner's turn, and they use Councilman to derez Malia, then Malia is no longer active and its ability will not resolve.\n* If it is the Corp's turn, and they use Malia to blank the text box of Councilman, its ability is no longer active and will not resolve.\n* If it is the Corp's turn, and they use Malia to blank the text box of another Runner card, the Runner can then derez Malia with Councilman. Although the card chosen for Malia will end up unblanked, it still has its text blank for a brief moment of time between ability resolutions. For example, if the Runner has cloud programs installed, and Malia momentarily blanks a card providing link such as Maxwell James, then the Runner's installed programs could exceed their available MU. The Runner will have to trash programs immediately before Councilman is able to resolve, as the MU requirement does not wait for the timing steps of resolving Councilman's ability to complete."
     }
   ]
 }

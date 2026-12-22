@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "When resolving Sunset, the ice must be rearranged in such a way\nthat the Runner knows which pieces of ice moved where. The Corp\ncannot conceal the rearrangement of the ice. [Official FAQ]"
+      "text": "When resolving Sunset, the ice must be rearranged in such a way\nthat the Runner knows which pieces of ice moved where. The Corp\ncannot conceal the rearrangement of the ice. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-02-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes the Runner get to know how ice is rearranged?",
+      "answer": "Yes. When resolving Sunset, the ice must be rearranged in such a way that the Runner knows which pieces of ice moved where. The Corp cannot conceal the rearrangement of the ice.\n\nUpdated (2026.02)."
     }
   ]
 }

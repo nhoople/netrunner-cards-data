@@ -1,0 +1,65 @@
+{
+  "cardId": "lotus-haze",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner makes a run using Light the Fire! If the Corp uses Lotus Haze to move an upgrade out of the attacked server, does it immediately regain its abilities?",
+      "answer": "Yes. Light the Fire!'s effect removing abilities from cards in the root of the attacked server is applied continuously to the cards it affects. There is no lingering effect tied to specific cards, so a card that moves into or out of the attacked server loses or regains its abilities immediately."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a server with a Tranquility Home Grid in its root. They install a card in the root of that server and gain credits from Tranquility Home Grid. They use Lotus Haze to move Tranquility Home Grid to a different server and install a card in the root of that server for the first time this turn. Does Tranquility Home Grid meet its trigger condition again?",
+      "answer": "Yes. When Tranquility Home Grid moves to another server, the meaning of “this server” in its ability’s trigger condition changes, and the condition will now check for ordinal events relating to the new server. The ability is not itself restricted to only resolving once per turn."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Lotus Haze to move a Region to a server that already contains a Region?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Lotus Haze to move an upgrade with a “remote server only” restriction to a central server?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Corp uses Lotus Haze to move an upgrade, can they trash cards that are in the root of the destination server?",
+      "answer": "No. The Corp can only trash cards during installation, not with an effect that moves an already-installed card."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Lotus Haze to move an upgrade in a way that creates a new server?",
+      "answer": "No."
+    }
+  ]
+}

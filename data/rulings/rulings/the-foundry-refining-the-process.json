@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp must find a piece of ice searched for, if able. [Official FAQ]"
+      "text": "The Corp must find a piece of ice searched for, if able. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-01-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Corp rezzes Tithe do they have find another one if it's in R&D?",
+      "answer": "No. The Corp can choose to fail to find another Tithe. R&D is still shuffled.\n\nUpdated (2025.01)."
     }
   ]
 }

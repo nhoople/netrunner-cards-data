@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can trash a program as [the] additional cost, and then\nreinstall that same program. [Official FAQ]"
+      "text": "The Runner can trash a program as [the] additional cost, and then\nreinstall that same program. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -18,6 +19,16 @@
         "official_faq"
       ],
       "text": "As part of the install action, the Runner can trash installed\nprograms. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2025-12-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner trash an installed Devadatta Drone and reinstall it from the heap?",
+      "answer": "Yes. The Runner can trash a program as the additional cost, and then reinstall that same program. Devadatta Drone's when installed ability will also trigger.\n\nUpdated (2025.12)."
     }
   ]
 }

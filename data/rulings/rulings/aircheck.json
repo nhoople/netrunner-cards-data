@@ -1,0 +1,15 @@
+{
+  "cardId": "aircheck",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner makes a run on R&D using Aircheck. The Corp uses Proprionegation to move the Runner to Archives. If the run on Archives is successful, does Aircheck's last ability meet its trigger conditions, allowing the Runner to run a remote server?",
+      "answer": "Yes. The phrase \"When that run ends, if it was successful\" does not require that the run be declared successful against a server that could have been chosen initially."
+    }
+  ]
+}

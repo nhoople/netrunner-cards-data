@@ -1,0 +1,15 @@
+{
+  "cardId": "endless-eula",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner’s ability on Endless EULA, do they have to choose to pay 1[credit] for each subroutine?",
+      "answer": "No. The Runner can decline to pay for any subroutines on Endless EULA. The Corp will be prevented from ending the run. However, the Runner can still choose to pay if they want to."
+    }
+  ]
+}

@@ -10,7 +10,18 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner has 2<span class=\"icon icon-credit\"></span> when the trace on [Virgo](/en/card/06109) is successful, can the Runner avoid the tag with [New Angeles City Hall](/en/card/02109) before losing 1<span class=\"icon icon-credit\"></span> to Aryabhata Tech?",
       "answer": "Yes. The “if successful” effects of a trace are constant effects, so they always resolve before any abilities triggered by the successful trace.\n\nIf the Runner has 4<span class=\"icon icon-credit\"></span> when the trace on Virgo is successful and boosted to at least trace strength 5, can the Runner avoid both tags with New Angeles City Hall before losing 1<span class=\"icon icon-credit\"></span> to Aryabhata Tech?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner has 2[credit] when the trace on Virgo is successful, can the Runner avoid the tag with New Angeles City Hall before losing 1[credit] to Aryabhata Tech?",
+      "answer": "Both the Aryabhata Tech and Virgo become pending from the successful trace, and the Corp can choose to resolve Aryabhata Tech first to make the Runner lose 1c, before there are any tags to avoid.\n\nAudited by NSG Rules (2024.06)."
     }
   ]
 }

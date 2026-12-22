@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can decline to pay the 1<span class=\"icon icon-credit\"></span> to access a card. [Official FAQ]"
+      "text": "The Runner can decline to pay the 1<span class=\"icon icon-credit\"></span> to access a card. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIs the Runner required to pay the additional 1[credit] when they make a successful run on a remote server?",
+      "answer": "No. The Runner can decline to pay the 1[credit] to access a card.\n\nUpdated (2024.10)."
     }
   ]
 }

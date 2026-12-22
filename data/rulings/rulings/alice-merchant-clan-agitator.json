@@ -2,8 +2,8 @@
   "cardId": "alice-merchant-clan-agitator",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

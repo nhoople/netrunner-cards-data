@@ -1,0 +1,25 @@
+{
+  "cardId": "balanced-coverage",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Do you have to reveal the card to gain the 2[credit]?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What card types can the Corp choose for Balanced Coverage?",
+      "answer": "The card types that can be in R&D are agenda, asset, ice, operation, and upgrade. The Corp is also allowed to choose card types that cannot be in R&D, despite lower chances of seeing the named type."
+    }
+  ]
+}

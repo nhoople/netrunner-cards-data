@@ -1,0 +1,15 @@
+{
+  "cardId": "angel-arena",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How do cost reductions, such as Career Fair, interact with the value of X?",
+      "answer": "The Runner decides what the value X will be, and then pays X credits, minus the applicable discount. The number of power counters placed on Angel Arena is equal to the initial value chosen for X, not the discounted total paid."
+    }
+  ]
+}

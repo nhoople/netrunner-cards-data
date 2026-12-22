@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can trash an agenda accessed with Demolition Run, instead of stealing it. [Official FAQ]"
+      "text": "The Runner can trash an agenda accessed with Demolition Run, instead of stealing it. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-09-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner trash an agenda during a Demolition Run?",
+      "answer": "Yes. The Runner has the option to trash the agenda, instead of stealing it.\n\nUpdated (2026.09)."
     }
   ]
 }

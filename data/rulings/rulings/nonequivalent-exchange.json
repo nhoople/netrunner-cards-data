@@ -1,0 +1,15 @@
+{
+  "cardId": "nonequivalent-exchange",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Nonequivalent Exchange’s option to “have each player gain 2[credit]” allow the Corp to choose which players gain 2[credit]? Can they give themself credits but not give any to the Runner?",
+      "answer": "No. The Corp only has the choice to resolve the effect or not. If they do resolve it, all players will gain 2[credit]."
+    }
+  ]
+}

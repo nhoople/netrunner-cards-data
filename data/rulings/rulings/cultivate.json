@@ -1,0 +1,15 @@
+{
+  "cardId": "cultivate",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp trashes a card and adds a card to HQ with Cultivate. Do they need to tell the Runner what position in R&D those cards came from?",
+      "answer": "No."
+    }
+  ]
+}

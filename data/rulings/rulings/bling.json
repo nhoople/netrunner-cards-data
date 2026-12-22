@@ -1,0 +1,65 @@
+{
+  "cardId": "bling",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Magdalene Keino-Chemutai to install a card without spending credits during their discard step, and then they host a card from their stack on Bling, when is the hosted card trashed? Does the Runner have any opportunity to play or install the hosted card?",
+      "answer": "The hosted card will be trashed at the end of that same discard phase. The Runner will not have any actions available to play or install that card before it is trashed."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner pays 1[credit] to use Pauleʼs Café and the install cost of the hosted card they install is reduced to 0, does that meet Bling's trigger condition?",
+      "answer": "Yes. The credit was spent to trigger Pauleʼs Café ability, not as part of the installation."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Steelskin Scarring is trashed from Bling, can the Runner draw 2 cards?",
+      "answer": "No. Bling's ability only allows the Runner to treat cards as if they were in the grip for purposes of playing or installing. A copy of Steelskin Scarring hosted on Bling is not in the grip or stack, and its ability cannot meet its trigger condition by being trashed."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Bling's instruction to “trash all hosted cards” apply to cards hosted in other locations?",
+      "answer": "No. When an ability refers to “hosted” cards or counters, it specifically means objects hosted on the card that is the source of the ability."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner installs a card without spending credits during the Corp’s turn and hosts a card from their stack on Bling, is the hosted card trashed during the Corp’s discard phase?",
+      "answer": "No, the card will not be trashed until the Runner’s next turn ends."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner installs a card using only credits from Open Market, does Bling meet its trigger condition?",
+      "answer": "No. Credits spent from cards are still spent as part of installing."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "corsair",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Corsair's strength-reducing ability be used while the Runner is not encountering ice?",
+      "answer": "No. Abilities that refer to ice you are encountering can only be used while encountering a piece of ice."
+    }
+  ]
+}

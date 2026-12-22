@@ -2,8 +2,8 @@
   "cardId": "maw",
   "rulings": [
     {
-      "dateUpdate": "2018-02-13",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_19",
@@ -13,16 +13,15 @@
       "answer": "Yes. The Runner accessed a card but did not steal or trash it."
     },
     {
-      "dateUpdate": "2018-02-13",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_13",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 13](http://ancur.wikia.com/wiki/Daedalus_Complex_UFAQ) [Michael Boggs]\nIf the first card the Runner accesses not in Archives that they do not steal or trash is an agenda that they host on [Film Critic](/en/card/08086), does Maw trigger?",
-      "answer": "Yes. The Runner accessed a card and did not steal or trash it. Maw's trigger condition can only ever be met after an access ends, so it isn't a condition met by entering the \"accessing a card\" timing structure. Ending the access prematurely with Film Critic won't invalidate its trigger condition.\n\nIf the Runner does not steal or trash the first card they access in HQ, and that card is then randomly selected for Maw's trigger, is the card trashed to Archives faceup or facedown?",
-      "followUpCut": true
+      "answer": "Yes. The Runner accessed a card and did not steal or trash it. Maw's trigger condition can only ever be met after an access ends, so it isn't a condition met by entering the \"accessing a card\" timing structure. Ending the access prematurely with Film Critic won't invalidate its trigger condition.\n\nIf the Runner does not steal or trash the first card they access in HQ, and that card is then randomly selected for Maw's trigger, is the card trashed to Archives faceup or facedown?\n\nThe Corp trashes that card to Archives faceup as it is currently visible to the Runner.\n\nDoes Maw trigger when the Runner accesses but does not trash an upgrade installed in the root of Archives?\n\nYes. Cards in the root of Archives are not considered in Archives.\n\nHow does Maw work if the Runner accesses more than one card from HQ during a single access step (e.g. through Legwork)?\n\nThe first of the accesses from HQ that the Runner does not steal or trash triggers Maw. Before continuing accessing cards, the Corp trashes a card from HQ at the same time, which can include a card already accessed during this access step. As a best practice, resolve HQ accesses by placing all the cards in HQ facedown on the table. Thus, the Runner can flip cards faceup to access them, as well as roll a die or use some other method to select a random card to perform another type of effect (such as trashing with Maw)."
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "cardId": "hannah-wheels-pilintra",
+  "rulings": [
+    {
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can you use Hannah \"Wheels\" Pilintra’s second ability if you don’t have a tag to remove?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses the first ability of Hannah \"Wheels\" Pilintra to run a remote server containing Spin Doctor, what happens if the server ceases to exist due to the Corp removing Spin Doctor from the game?",
+      "answer": "If the server ceases to exist during a run, that run is neither successful nor unsuccessful. The Runner will not take a tag."
+    }
+  ]
+}

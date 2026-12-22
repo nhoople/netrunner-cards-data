@@ -12,7 +12,7 @@
       "answer": "Yes. The Corp must have at least 1 card in HQ that could be installed in order to play [Mitosis](https://netrunnerdb.com/en/card/33046), but once they are resolving the operation, they can choose not to install any cards."
     },
     {
-      "dateUpdate": "2022-10-22",
+      "dateUpdate": "2026-09-14",
       "rulesTeamVerified": true,
       "source": "rules_team",
       "sourceIds": [
@@ -29,6 +29,16 @@
       ],
       "question": "What does “creating a new remote server each time” mean?",
       "answer": "Each card installed with [Mitosis](https://netrunnerdb.com/en/card/33046) must create a new server. The two cards cannot be installed to the same server as each other or to any other server that already exists."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp, playing as A Teia: IP Recovery, use Mitosis to create two new remote servers, then use A Teia: IP Recovery’s ability to install an additional card in the root of or protecting one of these servers?",
+      "answer": "No. Each instance of installing a card is always resolved as a separate instruction, so A Teia: IP Recovery’s conditional ability can only resolve immediately after the first card is installed with Mitosis. If the Corp chooses to install a card with A Teia: IP Recovery's ability, they will necessarily already have 2 remote servers. It will not be possible to create a new server after this point, so a second card cannot be installed with Mitosis."
     }
   ]
 }

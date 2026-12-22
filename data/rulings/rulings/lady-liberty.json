@@ -2,8 +2,8 @@
   "cardId": "lady-liberty",
   "rulings": [
     {
-      "dateUpdate": "2022-05-27",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-09-14",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",

@@ -2,15 +2,14 @@
   "cardId": "berserker",
   "rulings": [
     {
-      "dateUpdate": "2017-05-25",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nHow long does the strength boost on Berserker last?",
-      "answer": "Like with typical strength boosts from icebreakers, Berserker resets at the end of each encounter.\n\nIf the Runner encounters a [Galahad](/en/card/06011), how much strength does Berserker gain?",
-      "followUpCut": true
+      "answer": "Like with typical strength boosts from icebreakers, Berserker resets at the end of each encounter.\n\nIf the Runner encounters a [Galahad](/en/card/06011), how much strength does Berserker gain?\n\nIf it is currently the Runner’s turn, Berserker’s ability must trigger before Galahad’s ability, so Berserker gains 1 strength (for Galahad's printed “[subroutine]End the run.”) before Galahad gains any additional subroutines. If it is currently the Corp’s turn, Galahad must go first, so it can gain subroutines before Berserker checks the number of subroutines and gains strength."
     }
   ]
 }

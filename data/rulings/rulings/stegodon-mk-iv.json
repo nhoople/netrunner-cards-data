@@ -1,0 +1,35 @@
+{
+  "cardId": "stegodon-mk-iv",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Do multiple copies of Stegodon MK IV stack?",
+      "answer": "Yes. For example, if two copies of Stegodon MK IV are in the Corp’s score area and a piece of ice has been derezzed during the current run, each installed icebreaker will get −4 strength."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has derezzed a piece of ice through another card, does that satisfy Stegodon MK IV’s ability and reduce the strength of installed icebreakers?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner installs an icebreaker during a run after the Corp has derezzed a piece of ice with a scored Stegodon MK IV, does that icebreaker get −2 strength?",
+      "answer": "Yes. Stegodon MK IV’s strength reduction is a static effect that applies continuously during the run."
+    }
+  ]
+}

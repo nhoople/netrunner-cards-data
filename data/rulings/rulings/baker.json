@@ -1,0 +1,45 @@
+{
+  "cardId": "baker",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Baker to run Archives. When the run begins, they use “Knickknack” O’Brian ability to trash Baker. When the Runner approaches Archives, can they still pay 1[credit] to change the attacked server?",
+      "answer": "Yes. The ability that changes the attacked server is part of the overall action ability being resolved. The ability becomes independent of Baker's card as soon as the [click] trigger cost has been paid."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Baker run Archives. If there is a Flagship already installed and rezzed in the root of HQ, what happens if the Runner decides to change the attacked server to HQ?",
+      "answer": "The Runner can change the attacked server to HQ, because Flagship does not have any effect on the approach step. However, Flagship will prevent the run from being declared successful, as well as limiting additional accesses of cards in HQ."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Baker to run Archives. If the Corp has a copy of Manegarm Skunkworks, where would it have to be installed to hinder the Runner?",
+      "answer": "If the Runner changes the attacked server with Baker, Manegarm Skunkworks can only trigger if it is installed in the root of the new server. The attacked server changes before any “approach server” abilities resolve, so if Manegarm Skunkworks is installed in the root of Archives, it will never meet its trigger condition."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Baker to run Archives and pays a credit to change the attacked server to HQ or R&D. Does the Corp have an opportunity to rez cards or use paid abilities after the attacked server has changed?",
+      "answer": "No. Once the Runner approaches the server, there are no more paid ability windows before the end of the run."
+    }
+  ]
+}

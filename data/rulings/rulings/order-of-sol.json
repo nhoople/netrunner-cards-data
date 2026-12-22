@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner gains 1 credit even during the resolution of another\nability (e.g., paying the cost to play a [Sure Gamble](/en/card/01050) with 5 credits in\ntheir credit pool). [Official FAQ]"
+      "text": "The Runner gains 1 credit even during the resolution of another\nability (e.g., paying the cost to play a [Sure Gamble](/en/card/01050) with 5 credits in\ntheir credit pool). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-12-11",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner has 5[credit] and plays Sure Gamble, does Order of Sol give 1[credit] too?",
+      "answer": "Yes. The Runner gains 1[credit] even during the resolution of another ability.\n\nUpdated (2024.12)."
     }
   ]
 }

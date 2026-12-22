@@ -1,0 +1,35 @@
+{
+  "cardId": "plutus",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays an operation with Plutus. When that operation finishes resolving, is it added to Archives before Plutus removes it from the game, for purposes of the ability on Regenesis?",
+      "answer": "No. The operation goes directly from the play area to the removed-from-game zone."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Corp spend a click when playing an operation from Archives using Plutus?",
+      "answer": "No. The Corp only pays the credit cost and any additional costs to play the operation."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp chooses to pay the additional cost to rez Plutus by revealing and trashing 3 cards from HQ, are those cards added to Archives faceup or facedown?",
+      "answer": "The trashed cards are added to Archives faceup."
+    }
+  ]
+}

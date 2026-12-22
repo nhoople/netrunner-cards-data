@@ -1,0 +1,15 @@
+{
+  "cardId": "malandragem",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Ice Carver allow the Runner to use Malandragem to bypass a piece of ice with a printed strength of 4?",
+      "answer": "Yes. Ice Carver’s static ability applies as soon as the game enters the Encounter Ice Phase, so Malandragem sees the encountered ice as having 3 strength."
+    }
+  ]
+}

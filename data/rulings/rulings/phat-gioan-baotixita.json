@@ -1,0 +1,25 @@
+{
+  "cardId": "phat-gioan-baotixita",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "An agenda is stolen while Phật Gioan Baotixita is rezzed. Can the Corp choose not to do net damage?",
+      "answer": "No. The only optional part of Phật Gioan Baotixita's ability is removing power counters for additional net damage."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Phật Gioan Baotixita has no hosted power counters, can the Corp do 1 net damage the first time an agenda is scored or stolen in a turn?",
+      "answer": "Yes. Spending power counters is not a requirement to use Phật Gioan Baotixita's ability. If no counters are spent, the Corp does 1 net damage."
+    }
+  ]
+}

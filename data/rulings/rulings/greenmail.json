@@ -1,0 +1,25 @@
+{
+  "cardId": "greenmail",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has no credits, can they rez Biawak by forfeiting Greenmail and using the 4[credit] from Greenmail's ability to pay for the rest of Biawak's rez cost?",
+      "answer": "No. The Corp must pay the rez cost of Biawak all at once. Greenmail's ability will only give the Corp 4[credit] after they finish paying the entire cost."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp forfeit Greenmail to gain 4[credit] at any time?",
+      "answer": "No. The Corp can only forfeit an agenda when an ability allows them to do so, such as when rezzing Biawak or Plutus."
+    }
+  ]
+}

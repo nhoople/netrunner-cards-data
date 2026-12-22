@@ -2,15 +2,24 @@
   "cardId": "simulchip",
   "rulings": [
     {
-      "dateUpdate": "2020-03-09",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-06-01",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nIf the Runner uses Aesop's Pawnshop to trash Harbinger, turning it facedown, do they have to pay the additional cost to use Simulchip that turn?",
-      "answer": "No. Harbinger still counts as having been trashed, even though its ability replaces moving it to the heap with turning it facedown.\n\nIf the Runner uses Aesop's Pawnshop to trash a Harbinger that is already facedown, do they have to pay the additional cost to use Simulchip that turn?",
-      "followUpCut": true
+      "answer": "No. Harbinger still counts as having been trashed, even though its ability replaces moving it to the heap with turning it facedown.\n\nIf the Runner uses Aesop's Pawnshop to trash a Harbinger that is already facedown, do they have to pay the additional cost to use Simulchip that turn?\n\nYes. Runner cards installed facedown do not have card types, and trashing one does not turn it faceup until after it enters the heap.\n\nCan the Runner trash a program to pay Simulchip's additional cost, then install the same card when its ability resolves?\n\nYes. A different program is only needed to pass the check for Simulchip's potential to change the game state. The actual target for its instruction is chosen after the cost is paid. Note that for both potential targets and the actual target, the Runner must be able to pay the (reduced) install cost for the chosen program.\n\nSuppose Engolo (which costs 5[c]) is the only program in the heap. Engolo would cost 2[c] with Simulchip alone, but it could cost 0[c] if the Runner can also use Patchwork. If the Runner has fewer than 2[c] available, can they still trigger Simulchip?\n\nYes."
+    },
+    {
+      "dateUpdate": "2025-06-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Simulchip if there are no programs in the heap? What if they need to pay the additional cost?",
+      "answer": "The Runner can activate Simulchip even if there are no programs in the heap. The \"No Change In Game State\" rule has been abolished."
     }
   ]
 }

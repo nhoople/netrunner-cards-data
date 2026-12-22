@@ -1,0 +1,55 @@
+{
+  "cardId": "muse",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has an Environmental Testing with 3 power counters on it. Can the Runner install Muse and use the 9[credit] from the Environmental Testing to install the program they search for with Muse?",
+      "answer": "Yes. Both Muse and Environmental Testing meet their trigger condition when Muse is installed. The Runner can choose to resolve the “when installed” ability on Environmental Testing first. This places the last power counter on Environmental Testing and causes a chain reaction to give the Runner 9[credit], which resolves before the game returns to the reaction window where Muse’s ability is pending."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner search for a trojan with Muse’s ability while there are no installed ice?",
+      "answer": "The Runner is not allowed to find a trojan with Muse’s search while there is no installed ice, since the ability requires it to be installed on a piece of ice. The Runner won’t be able to complete the install instruction following the search. This is true even for trojans that can normally be installed without being hosted on ice, such as Ika."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner installs a program using Muse’s ability, can they trash Muse while installing that program?",
+      "answer": "The Runner can only trash Muse if they are not required to host the other program on Muse."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner trash an installed program as part of installing Muse and then use Muse to install that program from their heap?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is the memory cost of a program hosted on Muse ignored?",
+      "answer": "No."
+    }
+  ]
+}

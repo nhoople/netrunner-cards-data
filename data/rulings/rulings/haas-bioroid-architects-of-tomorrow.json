@@ -7,7 +7,28 @@
       "source": "unattributed",
       "sourceIds": [],
       "question": "Does [Haas-Bioroid: Architects of Tomorrow](https://netrunnerdb.com/en/card/11072) meet its trigger condition if the Runner trashes an encountered bioroid?",
-      "answer": "No. [Haas-Bioroid: Architects of Tomorrow](https://netrunnerdb.com/en/card/11072) requires the Runner to pass a rezzed piece of ice in order to meet its trigger condition, and the trashed ice is neither rezzed nor unrezzed. Consequently, the ability is still available to meet its trigger condition later in the same turn."
+      "answer": "No. [Haas-Bioroid: Architects of Tomorrow](https://netrunnerdb.com/en/card/11072) requires the Runner to pass a rezzed piece of ice in order to meet its trigger condition, and the trashed ice is neither rezzed nor unrezzed. Consequently, the ability is still available to meet its trigger condition later in the same turn.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Haas-Bioroid: Architects of Tomorrow meet its trigger condition if the Runner trashes an encountered bioroid?",
+      "answer": "No. Haas-Bioroid: Architects of Tomorrow requires the Runner to pass a rezzed piece of ice in order to meet its trigger condition, and the trashed ice is no longer rezzed and also cannot be passed. Consequently, the ability is still available to meet its trigger condition later in the same turn."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner derezzes a bioroid ice with Capybara, can Haas-Bioroid: Architects of Tomorrow trigger when the runner passes that ice?",
+      "answer": "Yes. Both Capybara and Haas-Bioroid: Architects of Tomorrow become pending in the same reaction window. The “rezzed bioroid ice” condition has already been checked by the time Capybara’s ability resolves and derezzes the ice. The ice does not need to still be rezzed when Haas-Bioroid: Architects of Tomorrow’s ability resolves."
     }
   ]
 }

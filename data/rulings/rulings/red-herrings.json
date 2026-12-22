@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner accesses an agenda from R&D and does not pay the\nadditional cost to steal it, they do not reveal it to the Corp. [Official FAQ]"
+      "text": "If the Runner accesses an agenda from R&D and does not pay the\nadditional cost to steal it, they do not reveal it to the Corp. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-05-28",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an agenda from R&D with Red Herrings installed in the root and cannot or does not want to pay the additional cost to steal it, do they reveal it to the Corp?",
+      "answer": "No.\n\nUpdated (2026.05)."
     }
   ]
 }

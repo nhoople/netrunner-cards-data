@@ -2,16 +2,25 @@
   "cardId": "slipstream",
   "rulings": [
     {
-      "dateUpdate": "2018-05-07",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 23](http://ancur.wikia.com/wiki/Whispers_in_Nalubaale_UFAQ) [Michael Boggs]\nDoes Slipstream work if the ice is uninstalled during the encounter?",
-      "answer": "No. Though ice is immediately passed if it is derezzed or uninstalled while being encountered, it then is no longer a rezzed piece of ice, so it does not meet Slipstream's trigger condition.\n\nHow is ice position determined for Sipstream?",
-      "followUpCut": true
+      "answer": "No. Though ice is immediately passed if it is derezzed or uninstalled while being encountered, it then is no longer a rezzed piece of ice, so it does not meet Slipstream's trigger condition.\n\nHow is ice position determined for Sipstream?\n\nIce position is always counted from the innermost toward the outermost.\n\nSo if the Runner passes the outermost piece of ice protecting a remote with 3 pieces of ice, they can't use Slipstream to approach the only piece of ice protecting HQ?\n\nCorrect. In this case, the Runner could only use Slipstream to move to a central server with at least 3 pieces of ice protecting it.\n\nIf the Runner uses Slipstream after bypassing the innermost piece of ice with Spear Phishing, can they bypass the innermost ice on the new server with Spear Phishing too?\n\nYes."
+    },
+    {
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner uses Slipstream after passing Kakugo, do they still take net damage?",
+      "answer": "Yes.\n\nUpdated (2024.03).\n\nDoes Front Company prevent the first run during a turn from being redirected to a remote server via effects like Slipstream or AgInfusion: New Miracles for a New World?\n\nNo. This restriction only prohibits the Runner from declaring a remote server as the initial attacked server."
     }
   ]
 }

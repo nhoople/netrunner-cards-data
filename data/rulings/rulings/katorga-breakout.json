@@ -1,0 +1,25 @@
+{
+  "cardId": "katorga-breakout",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "During a run made with Katorga Breakout, can the Runner choose to add the just-played Katorga Breakout to their grip?",
+      "answer": "No, Katorga Breakout is still in the play area while resolving its effect."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner play Katorga Breakout with an empty heap?",
+      "answer": "Yes."
+    }
+  ]
+}

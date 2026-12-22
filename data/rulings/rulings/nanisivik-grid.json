@@ -1,0 +1,65 @@
+{
+  "cardId": "nanisivik-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp resolves Drafter’s first subroutine using Nanisivik Grid, can they add that same copy of Drafter from Archives to HQ?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp install a piece of ice by using Nanisivik Grid to resolve the first subroutine of Brân 1.0 or the second subroutine of Bloom? What does “directly inward from this ice” mean in this context?",
+      "answer": "No. Ice does not have a position in Archives, so “directly inward” has no meaning. Since there is no valid location for the install, the subroutine will do nothing if it is resolved this way."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp install a piece of ice by using Nanisivik Grid to resolve the first subroutine of Bloom? What does “another server” mean in this context?",
+      "answer": "Yes. When Bloom is in Archives, the text “another server” refers to any other server than Archives."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When resolving a subroutine with Nanisivik Grid, are the values for X on cards like Surveyor and NEXT Sapphire calculated as if they were installed?",
+      "answer": "No. Those values are equal to 0, because the ability that determines the value of X is not active."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Nanisivik Grid to resolve Mind Game’s subroutine and wins the psi game, what happens?",
+      "answer": "Because Mind Game is not being encountered, the Runner does not pass Mind Game, so there is no opportunity for the replacement effect created by its subroutine to apply. The additional cost to jack out is applied (although the Runner will not normally have another opportunity to jack out by this point in the run anyway), but the run will not be moved to another server."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp place a counter on Free Lunch in Archives?",
+      "answer": "No, cards in Archives cannot host anything."
+    }
+  ]
+}

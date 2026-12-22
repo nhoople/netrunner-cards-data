@@ -2,15 +2,14 @@
   "cardId": "liquidation",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp play Liquidation while there are no rezzed cards?",
-      "answer": "No, you cannot trigger an ability that has no potential to change the game state.\n\nCan the Corp play Liquidation while there are rezzed cards, but then choose not to trash any cards?",
-      "followUpCut": true
+      "answer": "No, you cannot trigger an ability that has no potential to change the game state.\n\nCan the Corp play Liquidation while there are rezzed cards, but then choose not to trash any cards?\n\nYes. Abilities are only checked for their potential to change the game state to determine whether or not those abilities can be triggered. Once an ability begins resolving, it does not have to change the game state."
     }
   ]
 }

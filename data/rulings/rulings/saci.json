@@ -1,0 +1,25 @@
+{
+  "cardId": "saci",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Saci is installed on a rezzed Magnet, does the Runner get 3 credits when the Magnet is derezzed?",
+      "answer": "Yes. Saci's ability is active in the checkpoint after Magnet is derezzed, so it is able to see that its trigger condition was met, become pending, and resolve."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Saci is installed on an unrezzed Magnet, does the Runner gain 3 credits when the Corp rezzes Magnet?",
+      "answer": "No. Saci's ability is no longer active once Magnet is rezzed, so it cannot become pending or resolve."
+    }
+  ]
+}

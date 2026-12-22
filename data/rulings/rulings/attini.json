@@ -1,0 +1,25 @@
+{
+  "cardId": "attini",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Attini’s threat ability prohibit the Runner from spending credits to use interrupt abilities that prevent the damage from its subroutines?",
+      "answer": "Yes. The subroutine is resolving during the interrupt window for the damage instruction."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Attini’s threat ability prohibit the Runner from spending credits to break the subroutines on Attini?",
+      "answer": "No. Subroutines do not begin to resolve until after the runner declines to break them."
+    }
+  ]
+}

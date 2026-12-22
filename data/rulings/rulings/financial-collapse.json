@@ -9,8 +9,7 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp play Financial Collapse while there are no installed resources?",
-      "answer": "No.\n\nThe Runner is playing [Armand \"Geist\" Walker](/en/card/08063), and [Fall Guy](/en/card/04106) and [Tech Trader](/en/card/10023) are the only installed resources. If the Corp plays Financial Collapse, can Geist attempt to trash Tech Trader for Financial Collapse, then prevent the trash with Fall Guy? What happens?",
-      "followUpCut": true
+      "answer": "No.\n\nThe Runner is playing [Armand \"Geist\" Walker](/en/card/08063), and [Fall Guy](/en/card/04106) and [Tech Trader](/en/card/10023) are the only installed resources. If the Corp plays Financial Collapse, can Geist attempt to trash Tech Trader for Financial Collapse, then prevent the trash with Fall Guy? What happens?\n\nThe Runner can use Fall guy to prevent the trashing of Tech Trader (drawing a card and gaining a credit through Geist’s and Tech Trader’s abilities), but this means the cost to prevent Financial Collapse’s ability has not been paid, so Financial Collapse’s ability will still resolve, and Geist will lose 2 credits for the 1 remaining resource."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "key-performance-indicators",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Corp have to choose both options before resolving them? Do they have to resolve them in the order they appear on the card?",
+      "answer": "No and no. The Corp chooses the next mode to resolve after the previous one is finished resolving. They do not have to choose modes that are written after those they have already chosen."
+    }
+  ]
+}

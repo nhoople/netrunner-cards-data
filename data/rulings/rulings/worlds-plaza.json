@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Worlds Plaza may be accessed and trashed, thereby trashing all of its\nhosted cards, before the cards hosted on it are accessed. [Official FAQ]"
+      "text": "Worlds Plaza may be accessed and trashed, thereby trashing all of its\nhosted cards, before the cards hosted on it are accessed. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-08-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner chooses to access World Plaza first and trash it?",
+      "answer": "Trashing Worlds Plaza trashes all of its hosted cards, before the cards hosted on it are accessed.\n\nUpdated (2024.08)."
     }
   ]
 }

@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can jack out the first time they encounter a piece\nof ice with Recon, even if it was not the outermost piece of ice\nprotecting the server. [Official FAQ]"
+      "text": "The Runner can jack out the first time they encounter a piece\nof ice with Recon, even if it was not the outermost piece of ice\nprotecting the server. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner jack out if the Corp doesn't rez the first piece of ice, but rezzes the second?",
+      "answer": "Yes. The Runner can jack out the first time they encounter a piece of ice with Recon, even if it was not the outermost piece of ice protecting the server.\n\nUpdated (2025.06)."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "cardId": "spoilers",
   "rulings": [
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-08-22",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If the Runner has [Spoilers](/en/card/08082) installed and the Corp scores [Longevity Serum](/en/card/30044), can the Corp choose to add the card trashed by Spoilers to R&D?",

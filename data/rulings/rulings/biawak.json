@@ -1,0 +1,55 @@
+{
+  "cardId": "biawak",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Tucana to install and rez Biawak. If the Corp cannot afford to pay Biawak's rez cost with credits, are they required to forfeit an agenda?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has no installed programs, can the Corp choose the “trash 1 installed program” option on Biawak's first subroutine?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has no credits, can they rez Biawak by forfeiting Greenmail and using the 4[credit] from Greenmail's ability to pay for the rest of Biawak's rez cost?",
+      "answer": "No. The Corp must pay the rez cost of Biawak all at once. Greenmail's ability will only give the Corp 4[credit] after they finish paying the entire cost."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the corp need to have 14 credits in their credit pool to rez Biawak if they can forfeit an agenda to pay for 10[credit] of Biawak’s rez cost?",
+      "answer": "No, the Corp can rez Biawak as long as they have at least 4[credit] and a scored agenda to forfeit."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Ob Superheavy Logistics. Can the Corp trash a 5-cost card and use Ob Superheavy Logistics to search for Biawak if they forfeit an agenda to pay for part of Biawak's rez cost?",
+      "answer": "No. Regardless of how the card was paid for, Biawak's printed rez cost is 14."
+    }
+  ]
+}

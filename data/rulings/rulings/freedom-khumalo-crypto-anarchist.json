@@ -2,16 +2,15 @@
   "cardId": "freedom-khumalo-crypto-anarchist",
   "rulings": [
     {
-      "dateUpdate": "2018-05-07",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 23](http://ancur.wikia.com/wiki/Whispers_in_Nalubaale_UFAQ) [Michael Boggs]\nCan Freedom Khumalo trash accessed agendas?",
-      "answer": "No. Agendas do not have rez or play costs.\n\nIf the Runner wishes to trash a card with a rez or play cost of 0 with Freedom Khumalo, can they still do so if they have no virus counters or no installed cards at all?",
-      "followUpCut": true
+      "answer": "No. Agendas do not have rez or play costs.\n\nIf the Runner wishes to trash a card with a rez or play cost of 0 with Freedom Khumalo, can they still do so if they have no virus counters or no installed cards at all?\n\nYes."
     }
   ]
 }

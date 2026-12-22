@@ -2,14 +2,24 @@
   "cardId": "nanoetching-matrix",
   "rulings": [
     {
-      "dateUpdate": "2019-04-27",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nDoes Nanoetching Matrix’s last ability trigger when it’s unrezzed or not installed?",
       "answer": "No."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has 3 rezzed copies of Nanoetching Matrix and clicks all 3 copies, will Wage Workers grant an extra click?",
+      "answer": "No. Actions on different cards are different actions, even if the cards have the same name."
     }
   ]
 }

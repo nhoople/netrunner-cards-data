@@ -10,7 +10,18 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nIf there is a Kasi String in a score area, what happens when the Runner installs another Kasi String?",
-      "answer": "Nothing."
+      "answer": "Nothing.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-03-08",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf there is a Kasi String in a score area, what happens when the Runner installs another Kasi String?",
+      "answer": "Nothing. A Kasi String in the scoring area is not active, so the Runner can have another card with the same unique name installed.\n\nUpdated (2024.03)."
     }
   ]
 }

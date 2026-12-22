@@ -9,6 +9,16 @@
         "official_faq"
       ],
       "text": "If the Corp’s trace strength is 5 or greater, Gemini does 1 net damage even if the trace was unsuccessful. [Official FAQ, listed under Taurus' ruling]"
+    },
+    {
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow much net damage does Gemini deal to the Runner if the Runner match the trace boosted to 5?",
+      "answer": "One net damage. If the Corp’s trace strength is 5 or greater, Gemini deals 1 net damage even if the trace was unsuccessful.\n\nUpdated (2024.11)."
     }
   ]
 }

@@ -2,15 +2,14 @@
   "cardId": "chief-slee",
   "rulings": [
     {
-      "dateUpdate": "2017-04-14",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf an encountered piece of ice is trashed, does Chief Slee gain power counters?",
-      "answer": "Yes. If an encountered piece of ice is uninstalled, then the encounter immediately ends.\n\nIf the Runner trashes [Hive](/en/card/04117) during the encounter while the Corp has 2 agenda points in their score area, how many power counters are placed on Chief Slee? What if the Runner encounters and trashes an ice that gains subroutines, like [Komainu](/en/card/05017)?",
-      "followUpCut": true
+      "answer": "Yes. If an encountered piece of ice is uninstalled, then the encounter immediately ends.\n\nIf the Runner trashes [Hive](/en/card/04117) during the encounter while the Corp has 2 agenda points in their score area, how many power counters are placed on Chief Slee? What if the Runner encounters and trashes an ice that gains subroutines, like [Komainu](/en/card/05017)?\n\nChief Slee references the number of unbroken subroutines that were on the encountered ice at the time the encounter ended. Thus, if the Runner trashes Hive in this situation, Chief Slee will gain 3 power counters. Likewise, Chief Slee will gain as many power counters as the Komainu had subroutines when it was trashed."
     }
   ]
 }

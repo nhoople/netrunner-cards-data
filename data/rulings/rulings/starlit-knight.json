@@ -1,0 +1,15 @@
+{
+  "cardId": "starlit-knight",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has no tags at the beginning of an encounter with Starlit Knight at threat level 4, but they take tags from the subroutines, does Starlit Knight gain “end the run” subroutines during that encounter?",
+      "answer": "No."
+    }
+  ]
+}

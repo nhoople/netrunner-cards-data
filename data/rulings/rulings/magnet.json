@@ -2,20 +2,40 @@
   "cardId": "magnet",
   "rulings": [
     {
-      "dateUpdate": "2022-04-24",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If a [Parasite](https://netrunnerdb.com/en/card/01012) with 3 hosted virus counters is moved to a [Magnet](https://netrunnerdb.com/en/card/31044) when it is rezzed, is [Magnet](https://netrunnerdb.com/en/card/31044) trashed?",
       "answer": "No, the static ability on [Magnet](https://netrunnerdb.com/en/card/31044) is already active before the conditional ability on [Parasite](https://netrunnerdb.com/en/card/01012) can meet its trigger condition."
     },
     {
-      "dateUpdate": "2022-04-24",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "Can the Runner host a Caïssa program on a [Magnet](https://netrunnerdb.com/en/card/31044) that is already hosting another Caïssa program?",
       "answer": "No. Subtypes are not abilities and are not lost because of [Magnet](https://netrunnerdb.com/en/card/31044). All the Caïssa programs require themselves to move to ice not already hosting Caïssa, so the Runner cannot move them to [Magnet](https://netrunnerdb.com/en/card/31044) if one is already hosted."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Saci is installed on a rezzed Magnet, does the Runner get 3 credits when the Magnet is derezzed?",
+      "answer": "Yes. Saci's ability is active in the checkpoint after Magnet is derezzed, so it is able to see that its trigger condition was met, become pending, and resolve."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Saci is installed on an unrezzed Magnet, does the Runner gain 3 credits when the Corp rezzes Magnet?",
+      "answer": "No. Saci's ability is no longer active once Magnet is rezzed, so it cannot become pending or resolve."
     }
   ]
 }

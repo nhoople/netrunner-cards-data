@@ -1,0 +1,15 @@
+{
+  "cardId": "issuaq-adaptics-sustaining-diversity",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp trigger Issuaq Adaptics: Sustaining Diversity’s ability if they move or place advancement counters onto an agenda with Trick of Light or Seamless Launch?",
+      "answer": "Yes. Moving or placing advancement counters is not considered to be advancing a card."
+    }
+  ]
+}

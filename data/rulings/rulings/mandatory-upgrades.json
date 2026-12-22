@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Mandatory Upgrades is forfeited, the Corp loses the additional\nclick immediately. The Corp cannot choose to spend the additional\nclick before the forfeit, except as part of his last action (at which\npoint it has already been spent, and there is nothing left for the Corp\nto lose). Each player spends clicks from a pool of available clicks,\nand does not spend each click individually. [Official FAQ]"
+      "text": "If Mandatory Upgrades is forfeited, the Corp loses the additional\nclick immediately. The Corp cannot choose to spend the additional\nclick before the forfeit, except as part of his last action (at which\npoint it has already been spent, and there is nothing left for the Corp\nto lose). Each player spends clicks from a pool of available clicks,\nand does not spend each click individually. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-04-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens to the additional [click] if Mandatory Upgrades is forfeited during the Corp's turn?",
+      "answer": "The Corp gains their allotted clicks during the draw phase, if they forfeit Mandatory Upgrades, it does not impact the clicks already gained that turn.\n\nUpdated (2026.04)."
     }
   ]
 }

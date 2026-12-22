@@ -1,0 +1,15 @@
+{
+  "cardId": "topan-ormas-leader",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has a copy of Masterwork (v37) installed and uses Topan's ability to install a piece of hardware. Does the Runner suffer 1 meat damage before or after drawing a card with Masterwork (v37)?",
+      "answer": "Both abilities meet their trigger condition at the same time, when the installation is completed, so the Runner chooses which order they resolve in."
+    }
+  ]
+}

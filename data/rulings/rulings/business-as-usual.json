@@ -1,0 +1,25 @@
+{
+  "cardId": "business-as-usual",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp place advancement counters on Reconstruction Contract with Business As Usual?",
+      "answer": "No. Business As Usual can only place counters on cards you can advance. Reconstruction Contract is not advanceable."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What does a “mode” refer to on Business As Usual?",
+      "answer": "Each option after a bullet point is a “mode”."
+    }
+  ]
+}

@@ -19,7 +19,8 @@
         "nsg_rules_team"
       ],
       "question": "If there are no cards in Archives, can the corp activate [Spin Doctor](/en/card/30053)’s ability to remove it from the game in order to shuffle the deck?",
-      "answer": "Yes. Shuffling the deck is a change in game state, so you could activate this ability without any targets to shuffle back.  Note that you must have at least 2 cards in R&D to do this, because if you only have 1 card, you aren’t actually shuffling the deck."
+      "answer": "Yes. Shuffling the deck is a change in game state, so you could activate this ability without any targets to shuffle back.  Note that you must have at least 2 cards in R&D to do this, because if you only have 1 card, you aren’t actually shuffling the deck.",
+      "supersededBy": 6
     },
     {
       "dateUpdate": "2021-10-11",
@@ -30,6 +31,36 @@
       ],
       "question": "When rezzing or using [Spin Doctor](/en/card/30053), can the Corp quote Malcolm Tucker from the BBC series *The Thick of It*?",
       "answer": "Maybe! Please be mindful of what is appropriate language for your play environment. NISEI encourages players to be respectful and welcoming to each other, and some players may find strong expletives to be off-putting. Refer to the NISEI [Code of Conduct](https://nisei.net/about/code-of-conduct/) and [Organized Play Policies](https://nisei.net/wp-content/uploads/2021/03/Organized_Play_Policies.pdf) for more information."
+    },
+    {
+      "dateUpdate": "2024-07-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "During an Overclock run, the Corporation uses Spin Doctor to remove itself from the game while there are no other cards in or protecting that server. Can the runner spend credits from Overclock to use Self-modifying Code before the server is destroyed?",
+      "answer": "Yes. When a server has no cards in its root or protecting it, it is not destroyed until any open paid ability windows close. The Runner thus has a chance to use abilities such as Self-modifying Code during this paid ability window."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses the first ability of Hannah \"Wheels\" Pilintra to run a remote server containing Spin Doctor, what happens if the server ceases to exist due to the Corp removing Spin Doctor from the game?",
+      "answer": "If the server ceases to exist during a run, that run is neither successful nor unsuccessful. The Runner will not take a tag."
+    },
+    {
+      "dateUpdate": "2025-06-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If there are no cards in Archives, can the corp activate Spin Doctor’s ability to remove it from the game in order to shuffle the deck?",
+      "answer": "Yes."
     }
   ]
 }

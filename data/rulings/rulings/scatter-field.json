@@ -1,0 +1,35 @@
+{
+  "cardId": "scatter-field",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner encounters Scatter Field and does not break any subroutines. The Corp resolves the first subroutine and installs a piece of ice, trashing Scatter Field in the process. Does the second subroutine still end the run?",
+      "answer": "No. Once Scatter Field is trashed, the encounter ends and no more subroutines resolve. Any newly-installed ice will be outward from the Runner’s position and the run will continue."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has M.I.C. and Scatter Field protecting the same server. While the Runner is approaching Scatter Field, the Corp trashes M.I.C. with its ability. Will Scatter Field get +4 strength for the following encounter?",
+      "answer": "Yes. Scatter Field's ability applies as soon as its requirement is met."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Scatter Field still get +4 strength if there is an unrezzed piece of ice protecting the same server?",
+      "answer": "No. Scatter Field's strength-boosting ability only applies if there is no other ice protecting its server, regardless of whether the other ice is rezzed or not."
+    }
+  ]
+}

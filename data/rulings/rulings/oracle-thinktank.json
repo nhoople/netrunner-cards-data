@@ -1,0 +1,15 @@
+{
+  "cardId": "oracle-thinktank",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use the ability of Oracle Thinktank while it’s in their score area to remove a tag?",
+      "answer": "No."
+    }
+  ]
+}

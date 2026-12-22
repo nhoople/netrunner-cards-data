@@ -1,0 +1,15 @@
+{
+  "cardId": "rotary",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has Rotary and Manuel Lattes de Moura installed, and they are not tagged. When the Runner breaches HQ or R&D, does taking a tag with Rotary allow them to use Manuel Lattes de Moura's ability and access an additional card?",
+      "answer": "No. Manuel Lattes de Moura's ability can only resolve if the Runner is already tagged before breaching HQ or R&D. At the time “when you breach” conditions are checked, if the Runner is already tagged, the abilities on both Rotary and Manuel meet their trigger conditions and become pending at the same time, but the full trigger condition on Manuel's ability is “Whenever you breach HQ or R&D while you are tagged”. If the Runner is not tagged, Manuel's trigger condition is not met and the ability does not become pending at all."
+    }
+  ]
+}

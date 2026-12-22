@@ -10,6 +10,16 @@
       ],
       "question": "Does [Echo](https://netrunnerdb.com/en/card/33035) get a power counter from itself?",
       "answer": "Yes. When [Echo](https://netrunnerdb.com/en/card/33035) is rezzed, it becomes active before the checkpoint in which its own ability’s trigger condition is met."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp derezzes Echo to rez Bloop, does Echo still get a power counter? Does Echo keep its power counters when it is derezzed by Bloop?",
+      "answer": "Echo does not gain a power counter, because Echo’s ability becomes inactive before rezzing Bloop is complete. The power counters already on Echo remain hosted when Echo is derezzed."
     }
   ]
 }

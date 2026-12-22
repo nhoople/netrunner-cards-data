@@ -2,8 +2,8 @@
   "cardId": "exer",
   "rulings": [
     {
-      "dateUpdate": "2021-10-10",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-29",
+      "rulesTeamVerified": true,
       "source": "unattributed",
       "sourceIds": [],
       "question": "If the Runner steals an agenda with their first R&D access and uses [Pantograph](/en/card/30023) to install [eXer](/en/card/21041), can they access another card?",

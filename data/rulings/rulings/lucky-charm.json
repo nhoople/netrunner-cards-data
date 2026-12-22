@@ -9,8 +9,7 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nCan the Runner use Lucky Charm to prevent the “when encountered” ability on Data Raven from ending the run without having to take a tag?",
-      "answer": "Yes. Just like with avoiding the tag from Data Raven, the ability only requires the Runner to make a choice. Once the choice is made, whether or not the effect is prevented does not undo or invalidate the choice.\n\nCan the Runner use Lucky Charm to prevent the first subroutine on Fairchild from ending the run if they decline to pay the credits?",
-      "followUpCut": true
+      "answer": "Yes. Just like with avoiding the tag from Data Raven, the ability only requires the Runner to make a choice. Once the choice is made, whether or not the effect is prevented does not undo or invalidate the choice.\n\nCan the Runner use Lucky Charm to prevent the first subroutine on Fairchild from ending the run if they decline to pay the credits?\n\nYes. Since “unless” designates paying 4[credit] as a nested cost (rule 1.15.10b), the Runner can choose not to pay the credits. “End the run” then becomes imminent, and the Runner can use Lucky Charm on it.\n\nCan the Runner use Lucky Charm to prevent the Security Nexus trace from ending the run?\n\nNo. Even though the Corp is the one resolving the trace, the ability originated from a Runner card and thus cannot be prevented by Lucky Charm."
     }
   ]
 }

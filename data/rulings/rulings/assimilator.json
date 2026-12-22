@@ -10,7 +10,28 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan [Apex: Invasive Predator](/en/card/09029) use Assimilator to obtain non-virtual resources?",
       "answer": "Yes.\n\nWhat happens if the Runner uses Assimilator to flip up a console while a console is already installed?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2023-10-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner uses Assimilator to flip up a console while a console is already installed?",
+      "answer": "Updated console rule: if a player ever controls more than one installed console, all but the most recently active console are trashed.\n\nUpdated (2023.10)."
+    },
+    {
+      "dateUpdate": "2023-10-12",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nCan Apex: Invasive Predator use Assimilator to obtain non-virtual resources?",
+      "answer": "Yes.\n\nIf Assimilator flips up a program that causes the Runner's rig to exceed their memory limit, does the flipped program have to be trashed?\n\nNo. If the Runner ever has insufficient MU, they choose which program(s) to trash.\n\nIf Assimilator flips up a card with a \"when installed\" ability (e.g. Daily Casts or Femme Fatale), does that ability trigger?\n\nNo, the card is already installed.\n\nIf Assimilator flips up a Cyber-Cypher that was installed with Apex or Hunting Grounds, does the server restriction still apply even though a server has not been chosen?\n\nNo. The server restriction is part of the \"when installed\" ability; thus, Cyber-Cypher can be used on any server.\n\nIf Assimilator flips up a Cyber-Cypher that was installed and then turned facedown with Apocalypse, does the server restriction still apply for the previously chosen server?\n\nNo. When Cyber-Cypher was turned facedown it became inactive, so its previous state no longer affects the game, even if later turned back up.\n\nIf Assimilator flips up a current event, is that event still trashed?\n\nYes. The ability on a current event stops the event from being trashed after resolution, it does not stop other card effects from trashing the event."
     }
   ]
 }

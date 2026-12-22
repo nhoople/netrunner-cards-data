@@ -9,8 +9,7 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhich comes first, Lat’s ability or discarding to hand size?",
-      "answer": "The Runner discards to hand size first, then checks whether to draw a card from Lat’s ability. They don’t check hand size again that turn.\n\nIf Lat has Safety First installed, which comes first?",
-      "followUpCut": true
+      "answer": "The Runner discards to hand size first, then checks whether to draw a card from Lat’s ability. They don’t check hand size again that turn.\n\nIf Lat has Safety First installed, which comes first?\n\nBoth Lat and Safety First meet their trigger conditions when the Runner’s turn ends, so the Runner can choose to resolve them in either order. Note that both abilities check the number of cards in the Runner’s grip when they resolve, so the ordering of the two abilities can affect whether each other draws the Runner a card."
     }
   ]
 }

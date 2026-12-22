@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp cannot gain 10 credits when the Runner plays a current\nthat trashes Targeted Marketing (if the current was named when\nTargeted Marketing was played). Targeted Marketing is trashed\nbefore its ability resolves. [Official FAQ]"
+      "text": "The Corp cannot gain 10 credits when the Runner plays a current\nthat trashes Targeted Marketing (if the current was named when\nTargeted Marketing was played). Targeted Marketing is trashed\nbefore its ability resolves. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-01-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Corp chooses Employee Strike when they play this current, do they gain 10[credit] when the Runner plays Employee Strike?",
+      "answer": "No. The Corp cannot gain 10[credit] when the Runner plays a current that trashes Targeted Marketing. Targeted Marketing is trashed before its ability resolves.\n\nUpdated (2025.01)."
     }
   ]
 }

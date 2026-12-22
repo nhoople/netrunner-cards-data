@@ -2,8 +2,8 @@
   "cardId": "audacity",
   "rulings": [
     {
-      "dateUpdate": "2017-05-25",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

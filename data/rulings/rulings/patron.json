@@ -2,8 +2,8 @@
   "cardId": "patron",
   "rulings": [
     {
-      "dateUpdate": "2023-02-25",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"

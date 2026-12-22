@@ -2,15 +2,14 @@
   "cardId": "mass-driver",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner breaks all the subroutines on a piece of ice with Mass-Driver, can they still break the subroutines on the next piece of ice that would not normally resolve?",
-      "answer": "Yes.\n\nIf the Runner breaks all the subroutines on a piece of ice with Mass-Driver, then breaks one of the first three subroutines on the next ice encountered, does the fourth subroutine on that ice resolve or not?",
-      "followUpCut": true
+      "answer": "Yes.\n\nIf the Runner breaks all the subroutines on a piece of ice with Mass-Driver, then breaks one of the first three subroutines on the next ice encountered, does the fourth subroutine on that ice resolve or not?\n\nOnly the first three subroutines on the next piece of ice are ever ignored. If the Runner breaks any of those subroutines, then the effect of Mass-Driver does not pass on to the next subroutine."
     }
   ]
 }

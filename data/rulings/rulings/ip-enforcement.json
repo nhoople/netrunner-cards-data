@@ -1,0 +1,45 @@
+{
+  "cardId": "ip-enforcement",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses IP Enforcement to install an agenda that is hosting an agenda counter, does the agenda counter stay on the agenda?",
+      "answer": "No. When a card changes zones, all hosted objects are trashed."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use IP Enforcement to install an agenda with a printed agenda point value of 0 while the Runner is not tagged?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use IP Enforcement to install non-agenda cards that have been converted into an agenda, such as Jeitinho?",
+      "answer": "No. IP Enforcement can only install cards with a printed agenda point value. Cards that are added to the Runner’s score area ‘as’ agendas are specified to be worth a certain number of points, but they do not have a printed agenda point value."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the agenda installed via IP Enforcement still count towards the threat level?",
+      "answer": "No. Playing IP Enforcement removes the agenda from the Runner’s score area."
+    }
+  ]
+}
