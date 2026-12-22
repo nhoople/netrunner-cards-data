@@ -1,0 +1,45 @@
+{
+  "cardId": "world-tree",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use World Tree to trash a Runner card installed facedown and search their deck for a card with the corresponding type?",
+      "answer": "The Runner can trash a facedown card, but because Runner cards installed facedown have no type, they will not be able to find any eligible cards to install and will simply shuffle their stack."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses World Tree to trash a card that provides MU, will their MU be checked before they can search for and install another card that provides MU?",
+      "answer": "Yes. If the Runner is over their memory limit without the trashed card, they must trash programs before searching for a new card."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes a card to use World Tree with Reaver installed, do they draw with Reaver’s ability before or after searching their deck?",
+      "answer": "The Runner draws a card before searching their deck. Trashing a card with World Tree is a cost, and paying a cost is always followed by a checkpoint. Reaver’s ability becomes pending in that checkpoint and resolves before the rest of World Tree’s ability."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use World Tree to install Tapwrm during the first run on a central server that turn?",
+      "answer": "Yes. The run is declared successful before World Tree’s ability resolves, so the restriction on installing Tapwrm is satisfied."
+    }
+  ]
+}

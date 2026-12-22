@@ -2,15 +2,14 @@
   "cardId": "nbn-controlling-the-message",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-17",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner trashes more than one Corp card at the same time, such as with [Apocalypse](/en/card/09030), how many traces does Controlling the Message initiate?",
-      "answer": "One.\n\nIf the Runner plays [Apocalypse](/en/card/09030) and [Aryabhata Tech](/en/card/10070) Tech trigger?",
-      "followUpCut": true
+      "answer": "One.\n\nIf the Runner plays [Apocalypse](/en/card/09030) and [Aryabhata Tech](/en/card/10070) Tech trigger?\n\nNo. Controlling the Message triggers off of the Runner trashing the installed Corp cards, and only abilities on active cards can trigger."
     }
   ]
 }

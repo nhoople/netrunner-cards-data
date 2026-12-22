@@ -2,15 +2,14 @@
   "cardId": "tithonium",
   "rulings": [
     {
-      "dateUpdate": "2017-07-21",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf Tithonium is already hosting a [Pawn](/en/card/04002) when it is rezzed, what happens to the Pawn?",
-      "answer": "The Pawn is immediately and unpreventably trashed because Tithonium cannot host it.\n\nCan the Corp use [Oversight AI](/en/card/02079) to rez Tithonium? If so, does the Corp still install Oversight AI onto Tithonium?",
-      "followUpCut": true
+      "answer": "The Pawn is immediately and unpreventably trashed because Tithonium cannot host it.\n\nCan the Corp use [Oversight AI](/en/card/02079) to rez Tithonium? If so, does the Corp still install Oversight AI onto Tithonium?\n\nYes and yes. When Oversight AI is installed as a condition counter, is no longer considered a card until it leaves play, so Tithonium can host it.\n\nIf the Runner exposes Tithonium with Blackguard installed, can the Corp rez it by forfeiting an agenda instead of paying the rez cost?\n\nNo. Blackguard specifies that the Corp must rez the exposed card by paying its rez cost."
     }
   ]
 }

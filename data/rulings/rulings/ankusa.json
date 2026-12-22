@@ -2,15 +2,14 @@
   "cardId": "ankusa",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-06",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf Ankusa breaks all the subroutines on [Paper Wall](/en/card/04059), what happens?",
-      "answer": "If it is the Runner's turn, then Paper Wall is returned to HQ and is not trashed. If it is the Corp's turn, then Paper Wall is trashed and is not returned to HQ.\n\nIf Ankusa breaks all subroutines on a piece of ice during a [Knifed](/en/card/07038) run, what happens?",
-      "followUpCut": true
+      "answer": "If it is the Runner's turn, then Paper Wall is returned to HQ and is not trashed. If it is the Corp's turn, then Paper Wall is trashed and is not returned to HQ.\n\nIf Ankusa breaks all subroutines on a piece of ice during a [Knifed](/en/card/07038) run, what happens?\n\nAnkusa's ability must resolve first because it is constant, so the ice is returned to HQ. However, Knifed will not be able to trash any further barrier whose subroutines are all broken because its trigger condition has already been met during that run."
     }
   ]
 }

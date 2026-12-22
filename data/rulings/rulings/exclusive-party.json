@@ -2,15 +2,14 @@
   "cardId": "exclusive-party",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes the Runner gain 1<span class=\"icon icon-credit\"></span> for the played copy of Exclusive Party?",
-      "answer": "No. Events are not trashed until they finish resolving.\n\nDoes \"Limit 6 per deck.\" apply during a draft?",
-      "followUpCut": true
+      "answer": "No. Events are not trashed until they finish resolving.\n\nDoes \"Limit 6 per deck.\" apply during a draft?\n\nYes. As it is part of the card text, this limit applies even during a draft."
     }
   ]
 }

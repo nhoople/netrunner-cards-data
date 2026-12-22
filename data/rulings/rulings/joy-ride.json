@@ -1,0 +1,15 @@
+{
+  "cardId": "joy-ride",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner makes a successful run with Joy Ride, do they still breach R&D?",
+      "answer": "Yes."
+    }
+  ]
+}

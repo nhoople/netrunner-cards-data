@@ -2,15 +2,24 @@
   "cardId": "raman-rai",
   "rulings": [
     {
-      "dateUpdate": "2021-09-13",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-10",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes the card swapped into Archives with Raman Rai enter faceup, facedown, or in the same state as the card swapped out of Archives?",
-      "answer": "Facedown.\n\nThe Corp has Raman Rai and [Political Dealings](/en/card/10051) rezzed for the mandatory draw. If the Corp uses Raman Rai first to swap a drawn agenda with one in Archives, can the Corp then use Political Dealings to install the agenda swapped into Archives? What about the other way around?",
-      "followUpCut": true
+      "answer": "Facedown.\n\nThe Corp has Raman Rai and [Political Dealings](/en/card/10051) rezzed for the mandatory draw. If the Corp uses Raman Rai first to swap a drawn agenda with one in Archives, can the Corp then use Political Dealings to install the agenda swapped into Archives? What about the other way around?\n\nNo. Raman Rai and Political Dealings are simultaneous effects that both trigger off of drawing the agenda. The Corp chooses the order that the two abilities trigger, but either ability will cause the agenda to no longer be in the state of being drawn. Thus, when the second ability goes to trigger, its trigger condition is no longer valid and the ability fails to resolve.\n\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?\n\nNothing happens. Just like with Cerebral Static against The Professor, the deck building aspect of a card only matters during deck building and not during the game."
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
+      "answer": "No. It is assumed that the Corp's deck is legal.\n\nUpdated (2024.06)."
     }
   ]
 }

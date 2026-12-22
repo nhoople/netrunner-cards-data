@@ -2,8 +2,8 @@
   "cardId": "street-magic",
   "rulings": [
     {
-      "dateUpdate": "2017-05-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-17",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"

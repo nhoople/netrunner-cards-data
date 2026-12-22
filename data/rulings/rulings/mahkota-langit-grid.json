@@ -1,0 +1,25 @@
+{
+  "cardId": "mahkota-langit-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp refill the recurring credits on Mahkota Langit Grid and then spend them to rez Anthill Excavation Contract in time to resolve its “turn begins” ability?",
+      "answer": "No. There is no paid ability window in between recurring credits refilling and “turn begins” abilities meeting their trigger conditions."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner accesses and trashes an unrezzed Mahkota Langit Grid, does its persistent ability apply?",
+      "answer": "No. The persistent flag only indicates that an active ability can remain active beyond its source card. The ability must be active to begin with in order for it to persist."
+    }
+  ]
+}

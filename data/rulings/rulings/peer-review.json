@@ -1,0 +1,25 @@
+{
+  "cardId": "peer-review",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Peer Review and gains credits, allowing them to draw a card with The Zwicky Group. Is the card drawn in time for the Corp to install it with the last part of Peer Review's ability?",
+      "answer": "Yes. Each sentence of Peer Review's text is an instruction, and conditional abilities like the one on The Zwicky Group have a chance to resolve after each instruction. The Zwicky Group's ability meets its trigger condition from the instruction to gain 7{c}, so the Corp will resolve that ability and draw a card before they proceed to Peer Review instruction to install a card."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Peer Review, reveals all but 1 card in HQ, and then installs a card. Does the Runner get to know which card was installed?",
+      "answer": "No. Each paragraph of Peer Review's text constitutes a separate ability, and cards revealed by an ability only remain revealed until that ability finishes resolving. Since the reveal effect comes from Peer Review's first ability, the cards in HQ return to their normal unrevealed state before the Corp resolves the install effect in its second ability."
+    }
+  ]
+}

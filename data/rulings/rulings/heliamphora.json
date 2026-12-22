@@ -1,0 +1,25 @@
+{
+  "cardId": "heliamphora",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Heliamphora interact with cards added to Archives facedown in the middle of breaching Archives, after the step where cards are turned faceup? Can the Runner look at a facedown card in Archives before deciding whether to use Heliamphora’s interrupt ability?",
+      "answer": "No. The Runner is only allowed to look at a facedown card while they are actually accessing it. Since Heliamphora’s interrupt ability replaces the access, the Runner must choose to use it or not before seeing the card."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp purge virus counters while the Runner has Heliamphora installed if there are fewer than 2 cards in HQ?",
+      "answer": "Yes. Trashing 2 cards at random is not a cost. If the Corp has 0 or 1 cards in HQ, they trash as many cards as possible after purging virus counters."
+    }
+  ]
+}

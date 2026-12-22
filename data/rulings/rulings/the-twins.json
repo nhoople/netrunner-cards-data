@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner cannot jack out before encountering the ice again. [Official FAQ]"
+      "text": "The Runner cannot jack out before encountering the ice again. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use The Twins to force another encounter with Archer after the Runner passes it? Can the Runner jack out?",
+      "answer": "Yes. The Runner is forced to encounter Archer again and they cannot jack out before encountering it again.\n\nUpdated (2024.10)."
     }
   ]
 }

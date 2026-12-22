@@ -1,0 +1,25 @@
+{
+  "cardId": "angelique-garza-correa",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When is the last window that the Corp can rez Angelique Garza Correa in the root of the attacked server?",
+      "answer": "The Corp can rez Angelique Garza Correa at step 6.9.4e of the Movement Phase, after the Runner passes the innermost ice. This window is just before the runner approaches the server, and after the Runner’s final chance to jack out. The runner will be forced to access Angelique Garza Correa."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Corp need an installed, rezzed copy of Angelique Garza Correa in order to trash a copy of Angelique Garza Correa from HQ?",
+      "answer": "No. The expendable ability is active on any copies of Angelique Garza Correa that are in HQ."
+    }
+  ]
+}

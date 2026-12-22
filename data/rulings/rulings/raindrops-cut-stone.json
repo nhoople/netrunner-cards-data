@@ -1,0 +1,65 @@
+{
+  "cardId": "raindrops-cut-stone",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner plays Raindrops Cut Stone and the Corp resolves a subroutine with ZATO City Grid, does the Runner place a power counter on Raindrops Cut Stone?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Raindrops Cut Stone, encounters Ravana 1.0, and does not fully break it. If another copy of Ravana 1.0 is rezzed, can the Corp repeatedly have two Ravana 1.0 subroutines resolve each other in order to force the Runner to draw their entire stack?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How many power counters does the Runner place on Raindrops Cut Stone during an encounter with Ravana 1.0?",
+      "answer": "If neither of Ravana 1.0’s printed subroutines are broken, up to 4 instances of a subroutine resolving could occur. Raindrops Cut Stone’s ability counts both the subroutines on Ravana 1.0 and the subroutines on another rezzed bioroid resolved by the effect of Ravana 1.0’s subroutines."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If no subroutines resolve during a run initiated by Raindrops Cut Stone, does the Runner still gain 3c?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner gain 3c for every power counter on Raindrops Cut Stone?",
+      "answer": "No, the “for each hosted power counter” text applies only to the “draw 1 card” part of Raindrops Cut Stone’s ability. The Runner gains exactly 3c regardless of how many power counters are hosted on Raindrops Cut Stone."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner plays Raindrops Cut Stone, encounters Eli 1.0, and does not break any subroutines, does the Runner place 1 or 2 power counters on Raindrops Cut Stone?",
+      "answer": "The Runner places only 1 power counter on Raindrops Cut Stone, as the first “{sub} End the run.” subroutine causes the run to end before the second subroutine resolves."
+    }
+  ]
+}

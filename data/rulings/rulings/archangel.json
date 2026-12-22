@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "When encountering an Archangel during access, the Runner follows\ntiming step 3 of a run, ignoring the portions about approaching ice/\nthe server. [Official FAQ]"
+      "text": "When encountering an Archangel during access, the Runner follows\ntiming step 3 of a run, ignoring the portions about approaching ice/\nthe server. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Archangel is encountered while accessed and it is moved from\nits position as determined when accessed (e.g., from R&D being\nshuffled during the encounter or from Archangel being trashed from\nHQ by [Utopia Shard](/en/card/06100) during the encounter), then the encounter\nimmediately ends and any currently open paid ability windows\nclose. [Official FAQ]"
+      "text": "If Archangel is encountered while accessed and it is moved from\nits position as determined when accessed (e.g., from R&D being\nshuffled during the encounter or from Archangel being trashed from\nHQ by [Utopia Shard](/en/card/06100) during the encounter), then the encounter\nimmediately ends and any currently open paid ability windows\nclose. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-09",
@@ -26,7 +28,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Archangel is not considered to be rezzed during its encounter, and\ncards that interact with rezzed cards, e.g., [Datasucker](/en/card/01008), cannot affect\nit. [Official FAQ]"
+      "text": "Archangel is not considered to be rezzed during its encounter, and\ncards that interact with rezzed cards, e.g., [Datasucker](/en/card/01008), cannot affect\nit. [Official FAQ]",
+      "supersededBy": 4
+    },
+    {
+      "dateUpdate": "2025-09-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if a Runner encounters Archangel during an access?",
+      "answer": "This is called a Forced Encounter and all Forced Encounter rules apply. The Runner enters an Encounter Ice Phase and is able to break the ice before returning to the Breach steps.\n\nWhat happens if the Runner is encountering Archangel while accessed from R&D and a sabotage effect trashes it from the top of R&D?\n\nArchangel is moved from its position as determined when accessed. The encounter immediately ends and any currently open paid ability windows close.\n\nCan the Runner use Datasucker on Archangel during a Forced Encounter?\n\nNo. Archangel is not considered to be rezzed during its encounter, and cards that interact with rezzed cards cannot affect it.\n\nUpdated (2025.09)."
     }
   ]
 }

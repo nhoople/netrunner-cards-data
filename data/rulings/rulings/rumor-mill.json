@@ -2,15 +2,14 @@
   "cardId": "rumor-mill",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nDoes the Corp have to forfeit an agenda to rez [Ibrahim Salem](/en/card/10109) while Rumor Mill is active?",
-      "answer": "No, Ibrahim Salem’s text box is considered blank while Rumor Mill is active, even if Ibrahim Salem is inactive.\n\nDoes the Runner add [Director Haas](/en/card/03010) to their score area if they trash it when accessing it from R&D while Rumor Mill is active?",
-      "followUpCut": true
+      "answer": "No, Ibrahim Salem’s text box is considered blank while Rumor Mill is active, even if Ibrahim Salem is inactive.\n\nDoes the Runner add [Director Haas](/en/card/03010) to their score area if they trash it when accessing it from R&D while Rumor Mill is active?\n\nNo. Director Haas’s text box is considered blank while Rumor Mill is active, even if Director Haas is not installed.\n\nWhat happens to cards hosted on Worlds Plaza while Rumor Mill is active?\n\nThey remain hosted. A blank card does not have any hosting abilities or restrictions, so anything already hosted on it remains hosted."
     }
   ]
 }

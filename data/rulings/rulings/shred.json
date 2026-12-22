@@ -1,0 +1,25 @@
+{
+  "cardId": "shred",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner to prohibit a barrier from ending the run, can Shred still prevent another effect from ending the run later?",
+      "answer": "Yes, Shred's nested interrupt ability can still apply later in the run. An effect that cannot happen does not become part of the expected effects of an imminent instruction, so an “[subroutine] End the run.” subroutine affected by Banner's ability does not count as something that “would end the run”."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp resolves an “end the run unless” ability, such as the ones on Funhouse, Semak-samun, and Manegarm Skunkworks, but the “unless” cost is paid, can Shred still prevent another effect from ending the run later?",
+      "answer": "Yes. The requirement after “unless” in each of these abilities is a nested cost, and is paid or not paid before handling the “end the run” text. If the cost is paid, the game never reaches the point where the Corp “would end that run”, so the trigger condition on Shred’s nested interrupt ability is not met and can still be met later in the run."
+    }
+  ]
+}

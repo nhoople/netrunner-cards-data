@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the first piece of ice [Rielle \"Kit\" Peddler](/en/card/03028) encounters is a [NEXT Bronze](/en/card/04011), giving it the code gate subtype, is it considered to have 3 subtypes for the purpose of breaking with Sadyojata?",
       "answer": "No. Changes in subtypes are tracked cumulatively, but the state of having a subtype is binary.\n\nCan the Runner use Sadyojata to swap in another copy of Sadyojata from the grip?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-07-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use Sadyojata to swap in another copy of Sadyojata from the grip?",
+      "answer": "Yes.\n\nUpdated (2024.07)."
+    },
+    {
+      "dateUpdate": "2024-07-18",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nIf the first piece of ice Rielle \"Kit\" Peddler encounters is a NEXT Bronze, giving it the code gate subtype, is it considered to have 3 subtypes for the purpose of breaking with Sadyojata?",
+      "answer": "No. Changes in subtypes are tracked cumulatively, but the state of having a subtype is binary.\n\nIf Sadyojata is hosting The Personal Touch when it is swapped with another Deva, is The Personal Touch trashed or hosted onto the new deva?\n\nTrashed. The hosting card was removed from play, so all hosted items are immediately and unpreventably trashed.\n\nIf the Runner has no unused MU, can they still use Sadyojata's swap ability without trashing programs to free up MU?\n\nYes, because the rule about MU and trashing is about installing. Swapping is a simultaneous exchange of two cards. The moment the one deva is coming into play the other is leaving, with no overlap, so there is no need to free up MU."
     }
   ]
 }

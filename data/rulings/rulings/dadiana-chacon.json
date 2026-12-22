@@ -2,14 +2,24 @@
   "cardId": "dadiana-chacon",
   "rulings": [
     {
-      "dateUpdate": "2017-05-25",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner has both Dadiana Chacon and [Order of Sol](/en/card/06058) installed, can the Runner keep Dadiana Chacon from trashing herself by triggering Order of Sol first?",
       "answer": "No. Although the Runner can trigger Order of Sol first, Dadiana Chacon will still be trashed."
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner has 5[credit], Sure Gamble and two other cards, and plays Sure Gamble, will it be trashed?",
+      "answer": "No. The Runner will be flatlined. Sure Gamble will first be placed in the play area, and as soon as they pay the cost, Dadiana Chacon will resolve and do 3 meat damage and flatline the Runner.\n\nUpdated (2025.10)."
     }
   ]
 }

@@ -9,7 +9,18 @@
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner has no cards in their stack but a [Tech Trader](/en/card/10023) installed, can the Runner use Sports Hopper?",
-      "answer": "No. Sports Hopper's effect cannot change the game state, so its ability cannot be triggered."
+      "answer": "No. Sports Hopper's effect cannot change the game state, so its ability cannot be triggered.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has no cards in their stack but a Tech Trader installed, can the Runner use Sports Hopper?",
+      "answer": "Yes."
     }
   ]
 }

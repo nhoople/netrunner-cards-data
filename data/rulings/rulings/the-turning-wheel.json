@@ -2,8 +2,8 @@
   "cardId": "the-turning-wheel",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
@@ -13,16 +13,25 @@
       "answer": "Each time the Runner uses The Turning Wheel's ability, they must declare the server from which they wish to access additional cards."
     },
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_5",
         "damon_stone"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 5](https://ancur.wikia.com/wiki/The_Liberated_Mind_UFAQ) [Damon Stone]\nAfter using The Turning Wheel, when does the Runner access an additional card?",
-      "answer": "Each time the Runner accesses cards from HQ or R&D for the remainder of the run.\n\nAfter using The Turning Wheel, can the Runner choose to access a card from R&D when they access a card from HQ and vice versa?",
-      "followUpCut": true
+      "answer": "Each time the Runner accesses cards from HQ or R&D for the remainder of the run.\n\nAfter using The Turning Wheel, can the Runner choose to access a card from R&D when they access a card from HQ and vice versa?\n\nNo. The Turning Wheel’s extra accesses are from whichever server the Runner accesses.\n\nCan the Runner wait to see the first card they will access from R&D before deciding to use The Turning Wheel to access another card?\n\nNo. The Turning Wheel’s ability is activated during paid ability windows and thus cannot be used once accessing has begun."
+    },
+    {
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nThe Runner activates The Turning Wheel’s ability during an on-access encounter with Archangel. If they continue to access more cards during the run, do they get additional accesses from The Turning Wheel?",
+      "answer": "No. Additional accesses meet their trigger condition on a breach. If The Turning Wheel is used during an access, they won't get a new breach step, so they won't get the additional accesses.\n\nUpdated (2024.06)."
     }
   ]
 }

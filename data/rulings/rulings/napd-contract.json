@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner accesses NAPD Contract from R&D and does not pay\nthe additional cost to steal it, the NAPD Contract is not revealed. [Official FAQ]"
+      "text": "If the Runner accesses NAPD Contract from R&D and does not pay\nthe additional cost to steal it, the NAPD Contract is not revealed. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-28",
@@ -16,6 +17,16 @@
       "source": "mwl",
       "sourceIds": [],
       "text": "NAPD Most Wanted List - Level 1: Each copy of this card costs 1 universal influence, which is separate & in addition to the normal printed influence, and counts against all Identities influence limits, even those in the same faction. [MWL v1.2]"
+    },
+    {
+      "dateUpdate": "2025-07-31",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner accesses NAPD Contract from R&D?",
+      "answer": "They may steal it by paying 4[credit]. If the Runner decides not to pay the additional cost to steal it, then NAPD Contract is not revealed.\n\nUpdated (2025.07)."
     }
   ]
 }

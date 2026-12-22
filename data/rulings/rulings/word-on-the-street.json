@@ -1,0 +1,35 @@
+{
+  "cardId": "word-on-the-street",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Ob Superheavy Logistics. They pay the additional cost to score Azef Protocol, trashing an installed card. The Corp triggers Ob Superheavy Logistics, searching for a piece of ice, installing and rezzing it. The Runner, playing Barry “Baz” Wong, installs Word on the Street. What happens?",
+      "answer": "* If the Corp installed Azef Protocol this turn, they have already paid the costs to score Azef Protocol, and the additional cost from Word on the Street is no longer applicable. Word on the Street will remain installed after Azef Protocol is scored.\n* If the Corp did not install Azef Protocol this turn, Word on the Street is active when the Corp actually scores Azef Protocol, so its second ability will resolve. The Runner will trash Word on the Street, gain 4[credit], and draw 1 card."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Word on the Street is unique. If the Corp has a copy in their score area when the Runner installs another copy of it, is any copy trashed due to uniqueness?",
+      "answer": "No. When Word on the Street is added to the Corp’s score area, it is converted into an agenda without any properties except the ones specified by the conversion process. In particular, the converted agenda is no longer unique and no longer has a card name. Since no other card is active with the same name as the Runner’s installed copy of Word on the Street, the uniqueness rule does not need to trash anything."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Word on the Street is unique. What happens if the Corp ends up with multiple copies of Word on the Street in their score area?",
+      "answer": "When Word on the Street is added to the Corp’s score area, it is converted into an agenda without any properties except the ones specified by the conversion process. In particular, the converted agenda is no longer unique and no longer has a card name. Nothing in particular happens if the Corp has multiple copies in their score area."
+    }
+  ]
+}

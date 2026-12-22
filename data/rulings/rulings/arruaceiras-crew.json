@@ -1,0 +1,15 @@
+{
+  "cardId": "arruaceiras-crew",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can you use Arruaceiras Crew’s ability to take a tag while you are not encountering ice?",
+      "answer": "No."
+    }
+  ]
+}

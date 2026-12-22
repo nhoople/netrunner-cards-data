@@ -1,0 +1,15 @@
+{
+  "cardId": "jeitinho",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When installing Jeitinho with its threat ability, does the Runner have to pay its install cost?",
+      "answer": "Yes."
+    }
+  ]
+}

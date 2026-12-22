@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Cards trashed by Noise’s ability are placed facedown in Archives. [Official FAQ]"
+      "text": "Cards trashed by Noise’s ability are placed facedown in Archives. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-09-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen the Runner installs a virus, does the Corp trash the card from R&D faceup or facedown?",
+      "answer": "Cards trashed by Noise’s ability are placed facedown in Archives.\n\nUpdated (2026.09)."
     }
   ]
 }

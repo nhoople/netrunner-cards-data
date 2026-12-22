@@ -1,0 +1,15 @@
+{
+  "cardId": "info-bounty",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner trigger Info Bounty and Security Testing during the same run?",
+      "answer": "No. Security Testing replaces breaching the server with gaining 2c, and Info Bounty only gives the Runner 2c if they breached the server."
+    }
+  ]
+}

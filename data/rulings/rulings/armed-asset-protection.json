@@ -1,0 +1,15 @@
+{
+  "cardId": "armed-asset-protection",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What card types does Armed Asset Protection count?",
+      "answer": "The possible card types that faceup cards in Archives can have are agenda, asset, ice, operation, and upgrade."
+    }
+  ]
+}

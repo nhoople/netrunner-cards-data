@@ -1,0 +1,25 @@
+{
+  "cardId": "lightning-laboratory",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Lightning Laboratory to rez ice protecting a server. What happens if there are no longer 2 rezzed pieces of ice protecting that server when their turn ends?",
+      "answer": "The Corp resolves as much of the ability as they can. If there is 1 rezzed piece of ice, they will derez it. If there are no rezzed ice, they do nothing."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Lightning Laboratory to rez 2 copies of Echo, how many power counters are placed on each piece of ice?",
+      "answer": "2 power counters will be placed on each copy of Echo rezzed this way. Both pieces of ice are rezzed simultaneously, and both can trigger their ability when 2 pieces of ice are rezzed."
+    }
+  ]
+}

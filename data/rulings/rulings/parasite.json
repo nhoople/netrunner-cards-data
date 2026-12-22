@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If a piece of ice hosting Parasite is derezzed, the Parasite continues to collect virus tokens, but the hosting ice has no strength while derezzed and therefore cannot be trashed by Parasite unless it is rezzed again. [Official FAQ]"
+      "text": "If a piece of ice hosting Parasite is derezzed, the Parasite continues to collect virus tokens, but the hosting ice has no strength while derezzed and therefore cannot be trashed by Parasite unless it is rezzed again. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Parasite cannot be hosted on [Djinn](/en/card/01009) [or any other Daemon program]. A card or counter can only be hosted in one place at a time, and Parasite has the restriction that it must be installed on a piece of ice. [Official FAQ]"
+      "text": "Parasite cannot be hosted on [Djinn](/en/card/01009) [or any other Daemon program]. A card or counter can only be hosted in one place at a time, and Parasite has the restriction that it must be installed on a piece of ice. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-28",
@@ -25,6 +27,16 @@
       "source": "mwl",
       "sourceIds": [],
       "text": "NAPD Most Wanted List - Level 1: Each copy of this card costs 1 universal influence, which is separate & in addition to the normal printed influence, and counts against all Identities influence limits, even those in the same faction. [MWL v1.2]"
+    },
+    {
+      "dateUpdate": "2026-09-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan Djinn host Parasite?",
+      "answer": "No. Parasite cannot be hosted on any non-ice card. A card or counter can only be hosted in one place at a time, and Parasite has the restriction that it must be installed on a piece of ice.\n\nWhat happens if the Runner uses Tranquilizer to derez the ice hosting Parasite?\n\nParasite continues to collect virus counters, but the hosting ice has no strength while derezzed and therefore cannot be trashed by Parasite unless it is rezzed again.\n\nUpdated (2026.09)."
     }
   ]
 }

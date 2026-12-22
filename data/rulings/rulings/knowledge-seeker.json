@@ -1,0 +1,15 @@
+{
+  "cardId": "knowledge-seeker",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a scored copy of Sisyphus Protocol. The Runner encounters Knowledge Seeker and breaks its “[subroutine] End the run.” subroutine, but its first subroutine resolves, leaving it with 3 hosted virus counters. Can the Corp force the Runner to encounter the Knowledge Seeker again?",
+      "answer": "No. Knowledge Seeker's ability will derez it as soon as the encounter ends (step 6.9.3e of the run). By the time the Runner passes it (step 6.9.4a of the run), Knowledge Seeker will no longer be a rezzed piece of ice, so the trigger condition for Sisyphus Protocol’s ability is not met."
+    }
+  ]
+}

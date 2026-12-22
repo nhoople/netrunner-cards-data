@@ -1,0 +1,45 @@
+{
+  "cardId": "scrounge",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner play Scrounge to install nothing and put a program on the bottom of their stack if their {mu} is full?",
+      "answer": "No. The [mu] cost of programs is not a true cost. If the Runner plays Scrounge while their [mu] is full, they are still able to install programs, so they must follow Scrounge's first instruction and install a program from their heap, trashing other installed programs to make room."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner play Scrounge to install nothing and put a program on the bottom of their stack if they cannot pay the install cost of any of the programs in their heap?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner plays Scrounge with only 1 program in their heap, can they choose whether to install it or add it to the bottom of their stack?",
+      "answer": "No. The install instruction is first, and since it does not include a “you may”, it is mandatory. If the Runner is able to install a program from their heap, they must do so."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes an installed program as part of installing a program with Scrounge, can they add the trashed program to the bottom of their stack with the next part of Scrounge's ability?",
+      "answer": "Yes."
+    }
+  ]
+}

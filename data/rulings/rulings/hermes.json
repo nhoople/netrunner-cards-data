@@ -1,0 +1,35 @@
+{
+  "cardId": "hermes",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner decline to use the Hermes ability?",
+      "answer": "No, Hermes’ ability is mandatory."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has Hermes installed and breaches HQ with additional accesses, what happens if they steal an agenda during this breach?",
+      "answer": "The Runner resolves Hermes’ ability and adds a card to HQ before accessing any more cards. The Corp should randomize that card with the other cards in HQ that have not yet been accessed during this breach. The Runner does not get information about whether their remaining accesses include the card that was just added to HQ."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp scores Hybrid Release while the Runner has Hermes installed, what order do those abilities resolve in? Can the Corp rez the card they install before Hermes has a chance to add it to HQ?",
+      "answer": "Both Hybrid Release and Hermes become pending in the same reaction window, but the active player resolves their abilities first. Since agendas can only be scored on the Corp’s turn, this means the Corp is the active player and must resolve Hybrid Release’s ability first. Then the Runner resolves Hermes’s ability, adding an unrezzed card to HQ, which could be the card that the Corp just installed. The Corp does not have a chance to rez any cards in between the two abilities."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cardId": "burner",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner chooses to add 2 cards to the top of R&D with Burner, how is the order of those 2 cards in R&D determined??",
+      "answer": "The Runner chooses the order of the cards added to R&D."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What choices can the Runner make about where to put cards into R&D with Burner?",
+      "answer": "The Runner may add 2 cards to the top of R&D, 2 cards to the bottom of R&D, or 1 card to the top and 1 card to the bottom of R&D. The third revealed card remains in HQ."
+    }
+  ]
+}

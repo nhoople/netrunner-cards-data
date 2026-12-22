@@ -1,0 +1,35 @@
+{
+  "cardId": "sebastiao-souza-pessoa-activist-organizer",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Acme Consulting. If Sebastião Souza Pessoa has no tags, but takes a tag during an encounter with the outermost piece of ice, does his ability meet its trigger condition?",
+      "answer": "No. The Runner is considered to have 1 more tag due to Acme Consulting’s ability, making the “if you had no tags” condition false."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has no tags and an installed copy of Paparazzi, can Sebastião Souza Pessoa trigger from taking a tag?",
+      "answer": "Yes. Sebastião's ability only considers if the Runner gained tags while they previously had no tags. It does not consider the tagged status caused by Paparazzi."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Corp trashes a connection resource with the basic action, do they get to choose which card is trashed from HQ to pay for Sebastião Souza Pessoa's ability?",
+      "answer": "Yes."
+    }
+  ]
+}

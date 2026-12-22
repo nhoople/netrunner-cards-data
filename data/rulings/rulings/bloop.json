@@ -1,0 +1,15 @@
+{
+  "cardId": "bloop",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp derezzes Echo to rez Bloop, does Echo still get a power counter? Does Echo keep its power counters when it is derezzed by Bloop?",
+      "answer": "Echo does not gain a power counter, because Echo’s ability becomes inactive before rezzing Bloop is complete. The power counters already on Echo remain hosted when Echo is derezzed."
+    }
+  ]
+}

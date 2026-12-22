@@ -2,15 +2,14 @@
   "cardId": "severnius-stim-implant",
   "rulings": [
     {
-      "dateUpdate": "2017-04-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nWhen does the Runner trash cards to use Severnius Stim Implant?",
-      "answer": "The cards are trashed as the run is initiated.\n\nAfter using Severnius Stim Implant, does the Runner access additional cards from that server in later runs or card abilities?",
-      "followUpCut": true
+      "answer": "The cards are trashed as the run is initiated.\n\nAfter using Severnius Stim Implant, does the Runner access additional cards from that server in later runs or card abilities?\n\nNo. The number of cards trashed can only be referenced by the ability itself during the run initiated by that ability."
     }
   ]
 }

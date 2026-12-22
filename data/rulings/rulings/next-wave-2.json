@@ -9,7 +9,18 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp use [Bifrost Array](/en/card/06081) or [24/7 News Cycle](/en/card/09019) to trigger the ability on NEXT Wave 2?",
-      "answer": "No, NEXT Wave 2 does not have an explicit “when scored” ability on it because its ability has an additional condition."
+      "answer": "No, NEXT Wave 2 does not have an explicit “when scored” ability on it because its ability has an additional condition.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-12-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Bifrost Array or 24/7 News Cycle to trigger the ability on NEXT Wave 2?",
+      "answer": "Yes."
     }
   ]
 }

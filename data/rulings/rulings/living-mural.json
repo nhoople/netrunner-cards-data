@@ -1,0 +1,45 @@
+{
+  "cardId": "living-mural",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner installs Living Mural while the threat 4 ability is active, does the +3 strength expire early if the threat level is reduced below 4 in the middle of the turn?",
+      "answer": "No. The threat ability becomes independent of its source after it resolves."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "To break subroutines, does Living Mural need to match the strength of the ice it is hosted on, or the strength of the ice the Runner is encountering?",
+      "answer": "Interface abilities always require the icebreaker to match the strength of the ice the Runner is encountering. The host ice only determines which server Living Mural can be used on."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Living Mural to break a subroutine on a sentry they are not encountering?",
+      "answer": "No."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner install Living Mural on a non-sentry ice and use it to break a sentry defending the same server?",
+      "answer": "Yes."
+    }
+  ]
+}

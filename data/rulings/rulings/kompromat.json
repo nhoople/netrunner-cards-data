@@ -1,0 +1,45 @@
+{
+  "cardId": "kompromat",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Kompromat and runs a remote server with 1 piece of ice protecting it and 1 card in its root. If the Runner trashes both of those cards during the run, can they give the Corp bad publicity?",
+      "answer": "Yes, assuming at least 1 of those cards was trashed after the run was declared successful. The attacked server will cease to exist once there are no more cards in its root or protecting it, but the requirement of Kompromat's ability is still met. There will not be any applicable ice for the Corp to derez, so they will take bad publicity."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Kompromat and runs a remote server with 1 piece of ice protecting it and no cards in its root. If the Runner trashes that piece of ice during the run, can they give the Corp bad publicity?",
+      "answer": "No, unless the ice was somehow trashed after the run was already declared successful. The server ceases to exist when the piece of ice is trashed, so the run will end at that point and will not be declared successful or unsuccessful."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Kompromat and runs a server, but the Corp uses Proprionegation to move the run to Archives. If the run is successful, can the Runner still resolve the ability to give the Corp bad publicity? What ice can the Corp choose to derez if they don’t want to take bad publicity?",
+      "answer": "Yes, the Runner can still resolve the ability. Kompromat does not care if the attacked server changed during the run. When the Corp pays the nested cost of derezzing “1 piece of ice protecting the attacked server”, that refers to whatever server was attacked at the end of the run. So in this situation, the Corp would be able to derez a piece of ice protecting Archives."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Kompromat and runs a central server with 1 piece of ice protecting it. If that piece of ice is trashed during the run, can the Runner give the Corp bad publicity?",
+      "answer": "Yes. Kompromat only cares if the attacked server is protected by ice at the beginning of the run. It does not check whether there is still ice present when its “run ends” ability resolves."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cardId": "hafrun",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Hafrún prevent Banner from using its ability?",
+      "answer": "No. Banner does not break subroutines."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Hafrún’s ability and chooses an icebreaker hosting Adjusted Matrix, can the Runner still use the effect of Adjusted Matrix to break subroutines during that run?",
+      "answer": "No. Adjusted Matrix grants a new ability to the host icebreaker, and the Runner cannot use the chosen icebreaker."
+    }
+  ]
+}

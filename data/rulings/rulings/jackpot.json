@@ -2,16 +2,15 @@
   "cardId": "jackpot",
   "rulings": [
     {
-      "dateUpdate": "2021-10-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 23](http://ancur.wikia.com/wiki/Whispers_in_Nalubaale_UFAQ) [Michael Boggs]\nDoes Jackpot! trigger with cards that are added to the Runner's score area without being stolen, such as [Notoriety](/en/card/20041) or [Director Haas](/en/card/03010)?",
-      "answer": "Yes.\n\nIf both Jackpot! and [Another Day, Another Paycheck](/en/card/11007) are active, which card meets its trigger condition first?",
-      "followUpCut": true
+      "answer": "Yes.\n\nIf both Jackpot! and [Another Day, Another Paycheck](/en/card/11007) are active, which card meets its trigger condition first?\n\nJackpot! and Another Day, Another Paycheck meet their trigger conditions at the same time, so the Runner chooses the order in which to trigger the abilities."
     }
   ]
 }

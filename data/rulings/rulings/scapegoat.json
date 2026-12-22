@@ -1,0 +1,15 @@
+{
+  "cardId": "scapegoat",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has less than 2 bad publicity when they play Scapegoat, can the Runner choose to remove bad publicity?",
+      "answer": "Yes."
+    }
+  ]
+}

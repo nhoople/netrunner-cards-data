@@ -2,14 +2,24 @@
   "cardId": "masterwork-v37",
   "rulings": [
     {
-      "dateUpdate": "2019-04-27",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nCan the Runner use Masterwork (v37) with Az McCaffrey to install a 0 cost piece of hardware when they have no credits?",
       "answer": "Yes. The two cost modifiers are combined into a net of 0."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has a copy of Masterwork (v37) installed and uses Topan's ability to install a piece of hardware. Does the Runner suffer 1 meat damage before or after drawing a card with Masterwork (v37)?",
+      "answer": "Both abilities meet their trigger condition at the same time, when the installation is completed, so the Runner chooses which order they resolve in."
     }
   ]
 }

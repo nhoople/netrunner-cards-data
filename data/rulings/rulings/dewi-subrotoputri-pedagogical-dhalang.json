@@ -1,0 +1,15 @@
+{
+  "cardId": "dewi-subrotoputri-pedagogical-dhalang",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Dewi Subrotoputri with the front side active, and makes a successful run with Illumination. If they fill up their {mu} with Illumination's effect, can they gain 1[credit] and flip their identity?",
+      "answer": "Yes. The abilities on both sides of Dewi Subrotoputri evaluate the state of the Runner’s [mu] when they resolve. Since Dewi Subrotoputri's ability becomes pending at the same time as Illumination's “If successful” ability, the Runner can choose which one to resolve first."
+    }
+  ]
+}

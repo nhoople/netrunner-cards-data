@@ -9,7 +9,18 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nCan the Runner avoid the tag from Trickster Taka’s last ability?",
-      "answer": "Yes. Just like with avoiding the tag from Data Raven, the ability only requires the Runner to make a choice. Once the choice is made, whether or not the effect is prevented does not undo or invalidate the choice."
+      "answer": "Yes. Just like with avoiding the tag from Data Raven, the ability only requires the Runner to make a choice. Once the choice is made, whether or not the effect is prevented does not undo or invalidate the choice.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-12-11",
+      "rulesTeamVerified": true,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "#### NISEI Downfall Release Notes Update [NISEI Rules Team]\nCan the Runner avoid the tag from Trickster Taka’s last ability?",
+      "answer": "Yes. The ability only requires the Runner to make a choice. Once the choice is made, whether or not the effect is prevented does not undo or invalidate the choice."
     }
   ]
 }

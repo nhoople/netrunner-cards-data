@@ -2,8 +2,8 @@
   "cardId": "logic-bomb",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
@@ -13,8 +13,8 @@
       "answer": "Yes."
     },
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",

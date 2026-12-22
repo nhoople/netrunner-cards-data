@@ -1,0 +1,15 @@
+{
+  "cardId": "embedded-reporting",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a remote server with a rezzed SanSan City Grid and a copy of Embedded Reporting with 3 hosted advancement counters. When they score the Embedded Reporting, does it get 2 agenda counters?",
+      "answer": "Yes. Embedded Reporting had an advancement requirement of 2 when it was scored, so it had 1 “excess” advancement counter."
+    }
+  ]
+}

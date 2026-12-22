@@ -2,15 +2,15 @@
   "cardId": "loki",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nIf the Runner has zero cards in grip, can they still choose to shuffle their grip into the stack in order to keep Loki from ending the run?",
-      "answer": "Yes, as long as there are at least 2 cards in the stack that can be shuffled."
+      "answer": "Yes, as long as there are at least 2 cards in the stack that can be shuffled.\n\nIf Loki gains the subroutines from NEXT Gold, what are the values of X?\n\nLoki does not have any way to set the value of X, so the subroutines do 0 net damage and trash 0 programs.\n\nIf the Corp chooses a NEXT Opal or NEXT Silver for Loki's ability, how many subroutines does Loki gain?\n\nWhen Loki's ability resolves, it gains the subtypes and subroutines of the chosen ice simultaneously, so Loki is not counted as a rezzed NEXT ice until the ability completes. Loki gains as many subroutines as the NEXT Opal/Silver had before the ability began to resolve.\n\nIf the Corp chooses a Hive for Loki's ability, and then the Corp forfeits a False Lead during the encounter, does Loki gain another subroutine?\n\nNo. Loki only gains subroutines at the time that its \"when encountered\" ability resolves."
     },
     {
       "dateUpdate": "2018-08-01",
@@ -22,6 +22,16 @@
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf Loki gains a subroutine with a self-reference from another piece of ice, such as a trap like [Kitsune](/en/card/06043), what happens?",
       "answer": "Everything in the subroutine resolves as normal, except for any effect with a self-reference in it. The reference does not refer to Loki, so it cannot resolve.\n\nIf Loki gains a subroutine from a [Mausolus](/en/card/11097) with 3 advancement tokens on it, does the regular text resolve or does the parenthetical text resolve?",
       "followUpCut": true
+    },
+    {
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf Loki gains a subroutine from a Mausolus with 3 advancement tokens on it, does the regular text resolve or does the advanced text resolve?",
+      "answer": "Loki gains the subroutine text and if Loki has 3 advancement counters, that part of the subroutine text would resolve.\n\nUpdated (2024.04)."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "cardId": "eminent-domain",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Eminent Domain's expendable ability to install and rez Logjam, will Eminent Domain move to Archives in time for Logjam to count it as a faceup card type in Archives?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp scores Eminent Domain, can they search R&D for an agenda and install it?",
+      "answer": "Yes. Agendas cannot be rezzed, so the Corp must reveal the installed agenda to show that it could not be rezzed."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Eminent Domain's expendable ability to install a piece of ice if they can't afford the rez cost?",
+      "answer": "Yes. The ice will remain unrezzed, but the Corp must reveal it to show that they could not rez it."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the 5[credit] discount from Eminent Domain's expendable ability be spread across the rez and install cost of a piece of ice?",
+      "answer": "Yes."
+    }
+  ]
+}

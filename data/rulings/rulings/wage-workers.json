@@ -1,0 +1,75 @@
+{
+  "cardId": "wage-workers",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Petty Cash from Archives using its ability. Does this count as playing an operation for the purpose of Wage Workers? Does this count as a different action for the purpose of MirrorMorph: Endless Iteration?",
+      "answer": "The action on Petty Cash is different from the basic action to play an operation. As such, neither action counts towards taking the other action 3 times for Wage Workers, and both actions can be used in the same turn while still meeting the stipulations of MirrorMorph's ability."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Wage Workers grant an extra click if the Corp spends 3 clicks to purge virus counters?",
+      "answer": "No. The Corp only took the “[click][click][click]: Purge virus counters.” action once."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp has 3 rezzed copies of Nanoetching Matrix and clicks all 3 copies, will Wage Workers grant an extra click?",
+      "answer": "No. Actions on different cards are different actions, even if the cards have the same name."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Wage Workers need to be rezzed during the performance of all 3 matching actions to grant a click, or just the 3rd one?",
+      "answer": "Wage Workers only needs to be active before the 3rd action finishes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the corp does an action three times in a row and then another action three times in a row, do they earn a second click from Wage Workers?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If you do the same action 6 times in a turn, will you earn a second click from Wage Workers?",
+      "answer": "No. Wage Workers only triggers the 3rd time you take an action, not every 3rd time you take an action."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When exactly does Wage Workers meet its trigger condition?",
+      "answer": "Wage Workers meets its trigger condition at the completion of step 5.6.2b of the Corp’s turn."
+    }
+  ]
+}

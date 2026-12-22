@@ -1,0 +1,25 @@
+{
+  "cardId": "cloud-eater",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When resolving Cloud Eater’s effect upon the end of encounter, does the Corp choose what card they intend to trash before the Runner chooses if they will take 2 tags or 3 net damage?",
+      "answer": "No, the Runner must first decide if they want to pay the nested cost. If they choose not to, then the Corp chooses a card to trash."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner is forced to encounter Cloud Eater with Ganked! or Sisyphus Protocol, does the end of encounter conditional ability meet its trigger condition?",
+      "answer": "Yes, as long as Cloud Eater was rezzed this turn."
+    }
+  ]
+}

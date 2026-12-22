@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the first operation Edward Kim accesses is in Archives, then he\ncannot trash another operation with his ability that turn. [Official FAQ]"
+      "text": "If the first operation Edward Kim accesses is in Archives, then he\ncannot trash another operation with his ability that turn. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-09-20",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner runs Archives and there is a #Hedge Fund, then runs HQ and accesses another #Hedge Fund is it trashed?",
+      "answer": "If the first operation Edward Kim accesses is in Archives, then he cannot trash another operation with his ability that turn.\n\nUpdated (2024.09)."
     }
   ]
 }

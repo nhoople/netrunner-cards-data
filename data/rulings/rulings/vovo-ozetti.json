@@ -1,0 +1,15 @@
+{
+  "cardId": "vovo-ozetti",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Vovô Ozetti be rezzed for free at threat 4?",
+      "answer": "No. Vovô Ozetti’s abilities are inactive at the time its rez cost is paid."
+    }
+  ]
+}

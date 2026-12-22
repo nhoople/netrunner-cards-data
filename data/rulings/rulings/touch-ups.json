@@ -1,0 +1,15 @@
+{
+  "cardId": "touch-ups",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Touch-ups, names ‘event’ and reveals the grip. If the Runner has more than 2 events in the grip, who chooses which cards are shuffled into the stack?",
+      "answer": "The Corp chooses the cards to be shuffled back into the stack."
+    }
+  ]
+}

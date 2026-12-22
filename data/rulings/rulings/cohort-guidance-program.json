@@ -1,0 +1,15 @@
+{
+  "cardId": "cohort-guidance-program",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Cohort Guidance Program to discard Subliminal Messaging, and then use Subliminal Messaging’s ability to add it to HQ on the same turn?",
+      "answer": "No. Subliminal Messaging was not in Archives when the turn began, and cannot be marked pending."
+    }
+  ]
+}

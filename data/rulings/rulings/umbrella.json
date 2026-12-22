@@ -1,0 +1,15 @@
+{
+  "cardId": "umbrella",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Umbrella to fully break a subroutine, what order do players draw in?",
+      "answer": "First, the active player chooses if they will draw a card. Then, the inactive player chooses if they will draw a card. Then, the player(s) that chose to draw will do so simultaneously."
+    }
+  ]
+}

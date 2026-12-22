@@ -1,0 +1,25 @@
+{
+  "cardId": "charm-offensive",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Charm Offensive to trash a rezzed piece of ice?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner pay the trash cost of the card they trash with Charm Offensive?",
+      "answer": "No."
+    }
+  ]
+}

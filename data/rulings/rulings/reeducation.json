@@ -2,8 +2,8 @@
   "cardId": "reeducation",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-03-19",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

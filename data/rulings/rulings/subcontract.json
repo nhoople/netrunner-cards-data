@@ -2,15 +2,14 @@
   "cardId": "subcontract",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-06",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the Corp spend credits gained from the first operation played with Subcontract to pay for the second operation?",
-      "answer": "Yes. The entire process of paying for the first operation’s cost and resolving its effects is carried out before playing the second operation.\n\nWhile resolving Subcontract, can the Corp play a [Hedge Fund](/en/card/01110) as the second operation if it was drawn from playing [Anonymous Tip](/en/card/01083) as the first operation?",
-      "followUpCut": true
+      "answer": "Yes. The entire process of paying for the first operation’s cost and resolving its effects is carried out before playing the second operation.\n\nWhile resolving Subcontract, can the Corp play a [Hedge Fund](/en/card/01110) as the second operation if it was drawn from playing [Anonymous Tip](/en/card/01083) as the first operation?\n\nYes. The Corp chooses a second operation to play (if any) after the first operation is finished resolving.\n\nWhen is Subcontract added to Archives?\n\nSubcontract is not trashed until after all operations played by its effect are finish resolving."
     }
   ]
 }

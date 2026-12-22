@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner cannot use any “when your turn begins” abilities on\ncards that are installed by The Supplier until their next turn. [Official FAQ]"
+      "text": "The Runner cannot use any “when your turn begins” abilities on\ncards that are installed by The Supplier until their next turn. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-12-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf Daily Casts is hosted on The Supplier, will the Runner get 2[credit] the turn it is installed?",
+      "answer": "No. The Runner cannot use any \"when your turn begins\" abilities on cards that are installed by The Supplier until their next turn.\n\nUpdated (2024.12)."
     }
   ]
 }

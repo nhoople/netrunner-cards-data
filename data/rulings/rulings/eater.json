@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner access Archives after using Eater, all cards are turned\nfaceup but no individual cards are accessed. [Official FAQ]"
+      "text": "If the Runner access Archives after using Eater, all cards are turned\nfaceup but no individual cards are accessed. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-09-20",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner runs Archives with Eater installed?",
+      "answer": "If the Runner access Archives after using Eater, all cards are turned faceup but no individual cards are accessed.\n\nUpdated (2024.09)."
     }
   ]
 }

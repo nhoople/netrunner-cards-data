@@ -1,0 +1,15 @@
+{
+  "cardId": "esca",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner accesses Esca in Archives, does its “when accessed” ability resolve?",
+      "answer": "Yes."
+    }
+  ]
+}

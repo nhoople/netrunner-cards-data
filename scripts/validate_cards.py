@@ -530,6 +530,21 @@ def check_printings(card_ids: dict[str, Path], waves: dict) -> int:
 RULING_SOURCE_KINDS = ("rules_team", "release_notes", "faq", "mwl", "unattributed")
 
 
+def _superseded_ends(rulings: list, index: int) -> bool:
+    """Whether following `supersededBy` from a ruling reaches a current one."""
+    seen: set[int] = set()
+    while index not in seen:
+        seen.add(index)
+        ruling = rulings[index]
+        if not isinstance(ruling, dict) or "supersededBy" not in ruling:
+            return True
+        number = ruling["supersededBy"]
+        if type(number) is not int or not 1 <= number <= len(rulings):
+            return False
+        index = number - 1
+    return False
+
+
 def check_rulings(card_ids: dict[str, Path]) -> int:
     directory = RULINGS_DIR
     if not directory.is_dir():
@@ -590,12 +605,19 @@ def check_rulings(card_ids: dict[str, Path]) -> int:
             ):
                 print(f"{where}: followUpCut is only true, on a question and answer")
                 errors += 1
+            if "supersededBy" in ruling and not _superseded_ends(rulings, index):
+                print(
+                    f"{where}: supersededBy must be the number of another ruling here"
+                    " that is current, or leads to one"
+                )
+                errors += 1
             allowed = {
                 "dateUpdate",
                 "rulesTeamVerified",
                 "source",
                 "sourceIds",
                 "followUpCut",
+                "supersededBy",
                 "text",
                 "question",
                 "answer",

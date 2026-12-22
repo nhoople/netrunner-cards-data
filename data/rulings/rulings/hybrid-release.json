@@ -1,0 +1,35 @@
+{
+  "cardId": "hybrid-release",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp scores Hybrid Release while the Runner has Hermes installed, what order do those abilities resolve in? Can the Corp rez the card they install before Hermes has a chance to add it to HQ?",
+      "answer": "Both Hybrid Release and Hermes become pending in the same reaction window, but the active player resolves their abilities first. Since agendas can only be scored on the Corp’s turn, this means the Corp is the active player and must resolve Hybrid Release’s ability first. Then the Runner resolves Hermes’s ability, adding an unrezzed card to HQ, which could be the card that the Corp just installed. The Corp does not have a chance to rez any cards in between the two abilities."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses the effect of Hybrid Release to install a piece of ice on a server already protected by ice, do they pay install costs?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use the effect of Hybrid Release to install a piece of ice and trash an existing piece of ice that was protecting that server in the process?",
+      "answer": "Yes."
+    }
+  ]
+}

@@ -60,6 +60,36 @@
       ],
       "question": "Can the Runner gain credits from [Security Testing](/en/card/31024) and trash the cards due to [Light the Fire!](/en/card/33009)?",
       "answer": "Yes, you still breach the server when using [Light the Fire!](/en/card/33009). You can combine the breach replacement effect and the [Light the Fire!](/en/card/33009) trash effect."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if Luana Campos is trashed by Light the Fire!'s effect?",
+      "answer": "The ability that causes the Corp to take hosted bad publicity is not active during a run made with Light the Fire!, so the Corp will not take any bad publicity."
+    },
+    {
+      "dateUpdate": "2026-06-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner makes a run using Light the Fire! If the Corp uses Lotus Haze to move an upgrade out of the attacked server, does it immediately regain its abilities?",
+      "answer": "Yes. Light the Fire!’s effect removing abilities from cards in the root of the attacked server is applied continuously to the cards it affects. There is no lingering effect tied to specific cards, so a card that moves into or out of the attacked server loses or regains its abilities immediately."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Perfect Recall to prohibit the Runner from trashing copies of a particular card. What happens if the Runner is directed to trash a copy of that card, but the card is not visible to them, such as an unrezzed card the Runner trashes with Light the Fire! or a card in HQ the Runner trashes with Clan Vengeance?",
+      "answer": "The card is trashed normally and receives no special treatment. Perfect Recall cannot stop the Runner from trashing cards if they are unable to see that the card matches the restriction."
     }
   ]
 }

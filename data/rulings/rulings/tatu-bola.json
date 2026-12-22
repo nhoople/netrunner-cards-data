@@ -1,0 +1,55 @@
+{
+  "cardId": "tatu-bola",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has Sipa installed and fully breaks Tatu-Bola, which is the outermost piece of ice protecting a server. What happens when the Runner passes Tatu-Bola?",
+      "answer": "The Runner is the active player, so they resolve their abilities first. The Runner may use Sipa's ability to swap Tatu-Bola with any other installed piece of ice. Then the Corp may resolve Tatu-Bola's ability. If the Corp swaps Tatu-Bola with a piece of ice from HQ, the latter ice will be installed in the new location that the Runner moved Tatu-Bola to."
+    },
+    {
+      "dateUpdate": "2023-10-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When using Tatu-Bola's swap ability, can the Corp trash other ice protecting the server?",
+      "answer": "No. Swap effects do not follow the steps of installing a card, even if one of the cards involved becomes installed due to the swap. There is no opportunity for players to trash other cards during a swap."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Hippo to trash Tatu-Bola, can the Corp swap Tatu-Bola with an ice from HQ?",
+      "answer": "No. Tatu-Bola is in Archives and is not active by the time the Runner passes its former position."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp rez upgrades or assets after the Runner breaks Tatu-Bola, but before they pass it?",
+      "answer": "No. The Corp cannot rez cards during the paid ability window in the Encounter Ice phase."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does A Teia: IP Recovery meet its trigger condition when Tatu-Bola swaps with an ice from HQ?",
+      "answer": "Yes."
+    }
+  ]
+}

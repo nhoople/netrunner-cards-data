@@ -2,8 +2,8 @@
   "cardId": "standard-procedure",
   "rulings": [
     {
-      "dateUpdate": "2018-05-07",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-22",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_23",

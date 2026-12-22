@@ -1,0 +1,15 @@
+{
+  "cardId": "melies-city-luxury-line",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner accesses Méliès City Luxury Line Line in R&D and cannot or does not want to pay the additional cost to steal it, do they have to reveal to the Corp that they accessed an agenda?",
+      "answer": "No."
+    }
+  ]
+}

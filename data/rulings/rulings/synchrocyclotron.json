@@ -1,0 +1,15 @@
+{
+  "cardId": "synchrocyclotron",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Synchrocyclotron. If they only have 1 click remaining, can they play a double operation?",
+      "answer": "Yes."
+    }
+  ]
+}

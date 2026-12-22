@@ -1,0 +1,45 @@
+{
+  "cardId": "lycian-multi-munition",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens when the Runner installs Hush on a rezzed Lycian Multi-Munition?",
+      "answer": "The Lycian Multi-Munition keeps the subtypes the Corp chose when it was last rezzed as long as Hush remains hosted on it. The Lycian Multi-Munition will no longer derez itself at the end of a turn."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Do Lycian Multi-Munition’s subroutines still exist if the Corp did not choose the relevant subtype?",
+      "answer": "Yes. The subroutines may have no effect, but they still count towards whether or not the Runner fully breaks the ice, get resolved as “[subroutine] Do 1 net damage.” by Tsakhia \"Bankhar\" Gantulga’s effect, and so on."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens when resolving a subroutine on Lycian Multi-Munition with ZATO City Grid’s ability?",
+      "answer": "By the time the text of the subroutine is executed, the effect granting additional subtypes to Lycian Multi-Munition will have expired, as it is no longer rezzed after being trashed by ZATO City Grid. Therefore, none of its subroutines will have any effect."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens when resolving a subroutine on Lycian Multi-Munition with Nanisivik Grids ability?",
+      "answer": "The text of the subroutine is executed, but Lycian Multi-Munition will only have its printed subtypes in Archives, so none of its subroutines will have any effect."
+    }
+  ]
+}

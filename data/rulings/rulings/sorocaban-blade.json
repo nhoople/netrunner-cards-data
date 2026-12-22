@@ -1,0 +1,25 @@
+{
+  "cardId": "sorocaban-blade",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Sorocaban Blade’s restriction interact with the additional subroutine granted by Thunderbolt Armaments: Peace Through Power?",
+      "answer": "The ability on Sorocaban Blade only restricts the Corp’s ability to trash cards. Since the trashing on the subroutine granted by Thunderbolt Armaments is performed by the Runner, it is unaffected by that restriction. The Runner can pay the cost to stop the subroutine from ending the run even if 1 of their installed cards was already trashed during that encounter."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp decline to trash a card with a subroutine on Sorocaban Blade?",
+      "answer": "No."
+    }
+  ]
+}

@@ -2,15 +2,14 @@
   "cardId": "beth-kilrain-chang",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nWhat does it mean for the Corp to “have” a certain number of credits?",
-      "answer": "This means that the player has that number of credits in their credit pool. Recurring credits and other credits hosted on cards do not count unless they say otherwise.\n\nWith Beth Kilrain-Chang installed, if the Corp has 9<span class=\"icon icon-credit\"></span> and a scored [Corporate Sales Team](/en/card/10037) when the Runner's turn begins, does the Runner gain 1<span class=\"icon icon-credit\"></span>, draw 1 card, or both?",
-      "followUpCut": true
+      "answer": "This means that the player has that number of credits in their credit pool. Recurring credits and other credits hosted on cards do not count unless they say otherwise.\n\nWith Beth Kilrain-Chang installed, if the Corp has 9<span class=\"icon icon-credit\"></span> and a scored [Corporate Sales Team](/en/card/10037) when the Runner's turn begins, does the Runner gain 1<span class=\"icon icon-credit\"></span>, draw 1 card, or both?\n\nThe credit requirements for Beth's abilities are part of their trigger conditions, so only one of them can possibly meet its trigger condition when the Runner's turn begins. In this case, when the Runner's turn begins, Beth's first ability and Corporate Sales Team meet their trigger conditions at the same time. As it is the Runner's turn, first Beth's ability resolves and the Runner gains 1[credit]. Then, Corporate Sales Team's ability resolves. Since the turn has already begun, Beth's second ability cannot retroactively trigger at this point."
     }
   ]
 }

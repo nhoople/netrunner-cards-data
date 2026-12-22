@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner cannot use Same Old Thing to play priority events. [Official FAQ]"
+      "text": "The Runner cannot use Same Old Thing to play priority events. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-12-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use Same Old Thing to play Peace in Our Time?",
+      "answer": "No. The Runner cannot use Same Old Thing to play priority events.\n\nUpdated (2025.12)."
     }
   ]
 }

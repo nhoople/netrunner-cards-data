@@ -2,15 +2,14 @@
   "cardId": "stargate",
   "rulings": [
     {
-      "dateUpdate": "2019-04-27",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2026-12-11",
+      "rulesTeamVerified": true,
       "source": "release_notes",
       "sourceIds": [
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat happens to the other two cards revealed by Stargate?",
-      "answer": "The cards not trashed are returned to R&D in the same order they were originally in.\n\nIf the Runner uses Stargate and the run is unsuccessful, can they try again the same turn?",
-      "followUpCut": true
+      "answer": "The cards not trashed are returned to R&D in the same order they were originally in.\n\nIf the Runner uses Stargate and the run is unsuccessful, can they try again the same turn?\n\nNo. Stargate’s restriction to “Use this ability only once per turn” applies to the entire ability, not just the “if successful” effect."
     }
   ]
 }

@@ -10,6 +10,16 @@
       ],
       "question": "If the Corp uses a card ability to rez [Ping](/en/card/30055) at a time other than while the Runner is approaching it, will its ability give the Runner a tag?",
       "answer": "Yes, as long as there is a run in progress and [Ping](/en/card/30055) is protecting the attacked server."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use No Free Lunch to remove a tag gained from the rezzing of Ping before the Corp can remove that tag with B-1001 to end the run?",
+      "answer": "No. The Corp has priority when they rez Ping, and its ability resolves in the immediately-following reaction window. After the ability resolves, the Corp receives priority again in the same paid ability window, and they can end the run with B-1001 before the Runner’s next opportunity to use a paid ability."
     }
   ]
 }

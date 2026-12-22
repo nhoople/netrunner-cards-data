@@ -1,0 +1,55 @@
+{
+  "cardId": "strike-fund",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes Strike Fund with the interrupt ability on Patchwork, can they use the 2[credit] from Strike Fund to pay the cost of the card they are playing or installing?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if Strike Fund is on top of the Runner's stack and they play Labor Rights?",
+      "answer": "Each sentence on Labor Rights is an instruction, and other abilities that meet their trigger conditions have the opportunity to resolve between instructions. Labor Rights will trash the top 3 cards of the stack, including Strike Fund, then Strike Fund's ability will trigger and the Runner may gain 2[credit]. Then the Runner shuffles 3 cards from the heap into the stack, which could include the just-trashed copy of Strike Fund. Finally, they will draw 1 card and remove Labor Rights from the game."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Buffer Drive interact with Strike Fund?",
+      "answer": "Both cards' conditional abilities meet their trigger conditions at the same time, and the Runner can choose to resolve either one first. If they choose to resolve Buffer Drive's ability first and put Strike Fund on the bottom of the stack, they will not be able to resolve Strike Fund’s ability because that ability is no longer active once its source leaves the heap. If they choose to resolve Strike Fund’s ability first, they will still be able to use Buffer Drive’s ability after gaining 2c."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner gain credits from Strike Fund when it is discarded to meet their maximum hand size?",
+      "answer": "No, discarded cards are not considered trashed."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner plays Strike Fund, is it trashed from their grip?",
+      "answer": "No, it is trashed from the play area. When the Runner plays Strike Fund, they will only resolve its first ability, gaining 4[credit]."
+    }
+  ]
+}

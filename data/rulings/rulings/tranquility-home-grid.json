@@ -2,15 +2,34 @@
   "cardId": "tranquility-home-grid",
   "rulings": [
     {
-      "dateUpdate": "2020-04-10",
+      "dateUpdate": "2024-09-19",
       "rulesTeamVerified": false,
       "source": "release_notes",
       "sourceIds": [
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nDoes Tranquility Home Grid's \"Remote server only.\" restriction apply even while it is unrezzed?",
-      "answer": "Yes. It cannot even be installed into the root of a central server.\n\nCan Tranquility Home Grid be swapped to a central server?",
-      "followUpCut": true
+      "answer": "Yes. It cannot even be installed into the root of a central server.\n\nCan Tranquility Home Grid be swapped to a central server?\n\nNo. The roots of central servers are not valid locations for a card with \"Remote server only.\" Cards can only be swapped if each card can legally exist in the other's location.\n\nWhat happens if somehow Tranquility Home Grid ends up in the root of a central server anyway?\n\nIt is trashed during step 10.3.1e of the next checkpoint.\n\nDoes Tranquility Home Grid meet its trigger condition from the Corp installing ice protecting its server?\n\nNo. Tranquility Home Grid only looks at cards installed in the server itself.\n\nIf Tranquility Home Grid is the first card the Corp installs in a turn, can they trigger its ability?\n\nNo. Its trigger condition will be met while Tranquility Home Grid is inactive, before the Corp has a chance to rez it. Conditional abilities can only resolve if they are active when their trigger condition occurs.\n\nIs there any way for the Corp to trigger Tranquility Home Grid on the same turn as it is installed?\n\nIn order to do this, the Corp would have to install Tranquility Home Grid, swap it with another card already installed in a second server where no cards have yet been installed this turn, and then finally install still another card in that second server. A Corp player who manages to pull this off deserves a medal.\n\nWhat happens if Tranquility Home Grid is trashed as part of installing another card in its server?\n\nNothing. Tranquility Home Grid will not be active when the installation completes, and therefore it will not be able to resolve its ability."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a server with a Tranquility Home Grid in its root. They install a card in the root of that server and gain credits from Tranquility Home Grid. They use Lotus Haze to move Tranquility Home Grid to a different server and install a card in the root of that server for the first time this turn. Does Tranquility Home Grid meet its trigger condition again?",
+      "answer": "Yes. When Tranquility Home Grid moves to another server, the meaning of “this server” in its ability’s trigger condition changes, and the condition will now check for ordinal events relating to the new server. The ability is not itself restricted to only resolving once per turn."
+    },
+    {
+      "dateUpdate": "2024-09-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses an ability to \"install and rez\" Tranquility Home Grid in a single instruction (such as Restore), can they trigger its ability?",
+      "answer": "No. An \"install and rez\" effect follows all the normal steps of installing a card, followed by all the normal steps of rezzing a card. The reaction window for abilities related to the install occurs before the rez is complete, so Tranquility Home Grid is not yet active and its ability will not become pending or resolve."
     }
   ]
 }

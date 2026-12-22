@@ -2,8 +2,8 @@
   "cardId": "acme-consulting-the-truth-you-need",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-09-08",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",

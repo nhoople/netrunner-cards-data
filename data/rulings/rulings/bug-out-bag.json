@@ -10,7 +10,28 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner installs Bug Out Bag with [Career Fair](/en/card/08023), how many power counters are placed on it?",
       "answer": "Lowering the install cost of Bug Out Bag has no effect on the value of X. The number of counters placed on Bug Out Bag is always equal to the number of credits actually paid to install it.\n\nHow many tags must the Runner have for the Corp to use [Best Defense](/en/card/11079) to trash a Bug Out Bag with 5 power counters on it?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2023-10-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How do cost reductions, such as Career Fair, interact with the value of X?",
+      "answer": "The Runner decides what the value X will be, and then pays X credits, minus the applicable discount. The number of power counters placed on Bug Out Bag is equal to the initial value chosen for X, not the discounted total paid."
+    },
+    {
+      "dateUpdate": "2023-11-17",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nHow many tags must the Runner have for the Corp to use Best Defense to trash a Bug Out Bag with 5 power counters on it?",
+      "answer": "The number of tags the Runner has does not matter for playing Best Defense to trash Bug Out Bag. The Value of X is only set during the time at which it is paid. Once installed, the cost of Bug Out Bag is assumed to be 0.\n\nIf the Runner uses Fall Guy to prevent Bug Out Bag from trashing itself, do they still draw cards?\n\nYes. Trashing Bug Out Bag is part of the effect of the ability not a cost or condition."
     }
   ]
 }

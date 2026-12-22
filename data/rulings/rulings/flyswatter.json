@@ -1,0 +1,15 @@
+{
+  "cardId": "flyswatter",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp rezzes Flyswatter while the Runner is approaching it. Can they choose not to purge virus counters?",
+      "answer": "No. Flyswatter's ability is mandatory."
+    }
+  ]
+}

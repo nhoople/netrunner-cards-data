@@ -1,0 +1,25 @@
+{
+  "cardId": "nova-initiumia-catalyst-impetus",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can a Nova Initiumia: Catalyst & Impetus deck include 6 copies of a card with “Limit 6 per deck.”, such as Matryoshka?",
+      "answer": "No. Nova Initumia’s ability restricting their deck to 1 copy of any card takes precedence over abilities that allow you to include extra copies of a card."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Corp trashes a neutral card from Nova Initiumia: Catalyst & Impetus’ grip, does Storgotic Resonator get a power counter?",
+      "answer": "No, neutral cards do not belong to any faction."
+    }
+  ]
+}

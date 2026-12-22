@@ -2,8 +2,8 @@
   "cardId": "kakugo",
   "rulings": [
     {
-      "dateUpdate": "2017-04-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

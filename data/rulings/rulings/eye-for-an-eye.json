@@ -1,0 +1,25 @@
+{
+  "cardId": "eye-for-an-eye",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner trash a card that does not have a trash cost using Eye for an Eye’s ability?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "While breaching HQ, can the Runner use the mid-access ability on Eye for an Eye multiple times to trash more than one card?",
+      "answer": "Yes."
+    }
+  ]
+}

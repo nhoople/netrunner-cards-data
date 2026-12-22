@@ -9,7 +9,18 @@
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes Navi Mumbai City Grid prohibit the Runner from using conditional abilities with costs, such as the subroutine breaking of [e3 Feedback Implants](/en/card/02024) or the derez of [Councilman](/en/card/10047)? What about the <span class=\"icon icon-click\"></span> to break ability provided on many bioroid pieces of ice?",
-      "answer": "No, the Runner can still use all of those abilities. Even though those abilities involve paying a cost, paid abilities are always specifically written in the form “**cost**: effect”. Only those abilities are prohibited."
+      "answer": "No, the Runner can still use all of those abilities. Even though those abilities involve paying a cost, paid abilities are always specifically written in the form “**cost**: effect”. Only those abilities are prohibited.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes Navi Mumbai City Grid prohibit the Runner from using conditional abilities with costs, such as the subroutine breaking of e3 Feedback Implants or the derez of Councilman? What about the [click] to break ability provided on many bioroid pieces of ice?",
+      "answer": "No. The Runner can still use conditional abilities like E3 feedback implants because it is not a paid ability. The runner can also use abilities on Bioroid ice, because it belongs to the Corp.\n\nUpdated (2024.06)."
     }
   ]
 }

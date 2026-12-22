@@ -1,0 +1,45 @@
+{
+  "cardId": "petty-cash",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Petty Cash from Archives using its ability. Does this count as playing an operation for the purpose of Wage Workers? Does this count as a different action for the purpose of MirrorMorph: Endless Iteration?",
+      "answer": "The action on Petty Cash is different from the basic action to play an operation. As such, neither action counts towards taking the other action 3 times for Wage Workers, and both actions can be used in the same turn while still meeting the stipulations of MirrorMorph's ability."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp plays Petty Cash from Archives using its ability. For purposes of the ability on Regenesis, is Petty Cash added to Archives before it removes itself from the game?",
+      "answer": "No. Petty Cash goes directly from the play area to the removed-from-game zone."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp play Petty Cash from HQ with the ability on Humanoid Resources?",
+      "answer": "Yes, as long as the action on Humanoid Resources is the first action the Corp has taken on their turn."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What counts as having “finished an action” for Petty Cash?",
+      "answer": "An action is any paid ability whose cost begins with [click], including the basic actions. The Corp has “finished an action” when it has completely resolved."
+    }
+  ]
+}

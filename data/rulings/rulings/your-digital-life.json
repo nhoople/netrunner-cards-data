@@ -1,0 +1,15 @@
+{
+  "cardId": "your-digital-life",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Your Digital Life count as a card in HQ while resolving?",
+      "answer": "No. If the corp decides to play Your Digital Life while there are 5 cards in HQ (one of them being Your Digital Life), the Corp will gain 4 credits."
+    }
+  ]
+}

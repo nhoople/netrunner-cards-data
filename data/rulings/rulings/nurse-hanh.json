@@ -1,0 +1,15 @@
+{
+  "cardId": "nurse-hanh",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Moon Pool to reveal 2 facedown agendas and shuffle them into R&D. Does Nurse Hạnh meet its trigger condition when those 2 agendas are revealed?",
+      "answer": "No. Revealing cards does not change the facedown status of those cards."
+    }
+  ]
+}

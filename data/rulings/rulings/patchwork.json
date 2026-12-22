@@ -11,6 +11,36 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Runner use Patchwork to play [Sure Gamble](/en/card/20056) with only 3<span class=\"icon icon-credit\"></span> in their credit pool?",
       "answer": "Yes.\n\nAudited by NISEI Rules (2022.05)."
+    },
+    {
+      "dateUpdate": "2024-09-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has an installed copy of Patchwork, and their grip contains Moshing, Steelskin Scarring, and one other card. Can the runner play Moshing, using Patchwork to trash Steelskin Scarring from their grip in order to draw 2 cards and have 3 cards in their grip to pay for Moshing's additional cost?",
+      "answer": "Yes. Patchwork's replacement effect applies before the Runner pays the cost of playing an event, allowing the Runner to use Steelskin Scarring's ability to draw 2 cards before they need 3 cards in the grip."
+    },
+    {
+      "dateUpdate": "2024-09-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner plays an event, using Patchwork to trash a copy of Steelskin Scarring from their grip to discount the event's play cost by 2. After the Runner draws 2 cards from Steelskin Scarring's ability, can they choose to play an event that they drew via Steelskin Scarring?",
+      "answer": "No. The Runner must announce the card that they are playing with the \"Play an event\" basic action before they can use Patchwork's replacement effect, and before they could draw any cards from trashing Steelskin Scarring."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner trashes Strike Fund with the interrupt ability on Patchwork, can they use the 2[credit] from Strike Fund to pay the cost of the card they are playing or installing?",
+      "answer": "Yes."
     }
   ]
 }

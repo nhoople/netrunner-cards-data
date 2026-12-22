@@ -10,6 +10,16 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nWhen can the Runner use the ability gained by Adjusted Matrix?",
       "answer": "The Runner can use this ability if the host icebreaker meets the strength of the encountered ice. Treat the card as if it said “Host icebreaker gains **AI** and \"You may spend <span class=\"icon icon-click\"></span> to break any subroutine on a piece of ice currently being encountered.\""
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nWhat happens if the Runner installs an Adjusted Matrix on an icebreaker hosted on another card with a non-AI icebreaker restriction (such as Dinosaurus)?",
+      "answer": "The icebreaker hosting Adjusted Matrix gains AI, which makes it no longer satisfy the hosting requirement on Dinosaurus. The icebreaker is immediately trashed, then so is the Adjusted Matrix.\n\nWhat happens if the Runner installs an Adjusted Matrix on an icebreaker hosting Dedicated Processor?\n\nSimilar to Parasite, Dedicated Processor’s restriction is only considered at the time of its installation. If the host icebreaker later gains AI, nothing happens.\n\nUpdated (2025.10)."
     }
   ]
 }

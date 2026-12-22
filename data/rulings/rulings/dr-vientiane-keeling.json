@@ -1,0 +1,35 @@
+{
+  "cardId": "dr-vientiane-keeling",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Do the power counters stay on Dr. Vientiane Keeling if you derez her with Élivágar Bifurcation or other derez effects?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is Dr. Vientiane Keeling’s hand size reduction cumulative with the hand size reduction of core damage?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When is the last paid ability window in which you can rez Dr. Vientiane Keeling and affect the Runner’s discard phase?",
+      "answer": "Step 5.7.1e, after the Runner finishes their last action."
+    }
+  ]
+}

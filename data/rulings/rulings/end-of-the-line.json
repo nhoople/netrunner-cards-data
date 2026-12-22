@@ -1,0 +1,15 @@
+{
+  "cardId": "end-of-the-line",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp remove the additional tag the Runner is considered to have from MCA Informant to play End of the Line?",
+      "answer": "No. The additional tag from MCA Informant cannot be removed."
+    }
+  ]
+}

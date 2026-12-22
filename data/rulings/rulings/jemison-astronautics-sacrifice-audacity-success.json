@@ -2,15 +2,14 @@
   "cardId": "jemison-astronautics-sacrifice-audacity-success",
   "rulings": [
     {
-      "dateUpdate": "2017-04-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp place the advancement tokens from the ability on Jemison Astronautics onto multiple cards?",
-      "answer": "No, all the advancement tokens must be placed on the same card.\n\nIf the Corp, playing as Jemison Astronautics, forfeits [Hostile Takeover](/en/card/01094) hosting [Political Graffiti](/en/card/10039), how many advancement tokens do they place on a card?",
-      "followUpCut": true
+      "answer": "No, all the advancement tokens must be placed on the same card.\n\nIf the Corp, playing as Jemison Astronautics, forfeits [Hostile Takeover](/en/card/01094) hosting [Political Graffiti](/en/card/10039), how many advancement tokens do they place on a card?\n\nThe Corp places 1 advancement token on a card, 1 for the ability and no additional tokens because the Hostile Takeover was worth 0 agenda points when it was forfeited.\n\nIf the Corp forfeits a card that becomes an agenda, such as \"Clones are not People\", how many advancement tokens can Jemison place on a card?\n\nThe Corp places 2 advancement tokens on the card, 1 for the ability and an additional 1 for the agenda point “Clones are Not People” was worth."
     }
   ]
 }

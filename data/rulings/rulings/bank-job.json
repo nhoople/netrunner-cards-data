@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can take credits from Bank Job if they made a\nsuccessful run on an empty server. [Official FAQ]"
+      "text": "The Runner can take credits from Bank Job if they made a\nsuccessful run on an empty server. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-08-28",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runer take credits from Bank Job if there isn't anything installed in the root of the remote server?",
+      "answer": "Yes. The Runner can take credits as long as the run is successful.\n\nUpdated (2026.08)."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "working-prototype",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp use Working Prototype’s second ability if there are no installed resources, in order to gain 6[credit] for a single [click]?",
+      "answer": "Yes. 👍"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "piranhas",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the net damage subroutine on Piranhas trashes a copy of Steelskin Scarring from the Runner’s grip, can they draw 2 cards before the final subroutine on Piranhas checks the number of cards in the grip?",
+      "answer": "Yes, any conditional abilities meeting their trigger condition due to the net damage must be resolved first before resolving the following subroutines."
+    }
+  ]
+}

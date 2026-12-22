@@ -2,15 +2,14 @@
   "cardId": "hatchet-job",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-01-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan Hatchet Job add a Corp card to the Runner's grip?",
-      "answer": "No, cards can only be added to hands and decks belonging to their owner.\n\nCan Hatchet Job add a facedown virtual card to the Runner's grip?",
-      "followUpCut": true
+      "answer": "No, cards can only be added to hands and decks belonging to their owner.\n\nCan Hatchet Job add a facedown virtual card to the Runner's grip?\n\nYes. Runner cards do not have subtypes while facedown."
     }
   ]
 }

@@ -10,7 +10,38 @@
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nCan the Runner use “Baklan” Bochkin to take a tag, even if they are not encountering a piece of ice?",
       "answer": "Yes.\n\nCan the Corp re-rez a piece of ice immediately after “Baklan” Bochkin derezzes it?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2025-07-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use “Baklan” Bochkin's ability to take a tag without spending enough power counters to derez the encountered ice?",
+      "answer": "Yes. The two instructions in “Baklan” Bochkin's paid ability resolve independently of each other, and only the derez instruction checks how many counters were spent."
+    },
+    {
+      "dateUpdate": "2025-07-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use “Baklan” Bochkin to take a tag, even if they are not encountering a piece of ice?",
+      "answer": "No, “Baklan” Bochkin's paid ability can only be used during an encounter."
+    },
+    {
+      "dateUpdate": "2025-07-15",
+      "rulesTeamVerified": true,
+      "source": "release_notes",
+      "sourceIds": [
+        "downfall_release_notes"
+      ],
+      "question": "#### NISEI Downfall Release Notes [NISEI Rules Team]\nCan the Corp re-rez a piece of ice immediately after “Baklan” Bochkin derezzes it?",
+      "answer": "No. “Baklan” Bochkin’s ability is used during the encounter ice phase, which does not allow the Corp to rez ice."
     }
   ]
 }

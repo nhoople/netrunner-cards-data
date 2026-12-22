@@ -2,15 +2,24 @@
   "cardId": "rip-deal",
   "rulings": [
     {
-      "dateUpdate": "2017-07-25",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-05-31",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nHow does Rip Deal interact with upgrades installed in the root of HQ?",
-      "answer": "If the Runner chooses to use Rip Deal's ability, they still access cards from the root of HQ, but those cards do not add to the number of cards that the Runner adds from the heap to the grip.\n\nIf the Runner has an installed [Nerve Agent](/en/card/02041), does it gain an additional virus counter before or after the Runner decides to use Rip Deal's effect?",
-      "followUpCut": true
+      "answer": "If the Runner chooses to use Rip Deal's ability, they still access cards from the root of HQ, but those cards do not add to the number of cards that the Runner adds from the heap to the grip.\n\nIf the Runner has an installed [Nerve Agent](/en/card/02041), does it gain an additional virus counter before or after the Runner decides to use Rip Deal's effect?\n\nBefore. Nerve Agent gains a counter when the run is successful. The Runner uses Rip Deal after determining the number of accesses that will occur but before those accesses actually occur.\n\nIf the Runner would access three cards from HQ, but there are only two cards in the heap, can the Runner still use Rip Deal to add those cards to grip?\n\nYes.\n\nIf the Runner would access three cards from HQ, but only wants two cards in the heap, can the Runner replace accessing two cards and access one card normally?\n\nNo. \"When you would access any number of cards\" refers to the full set of accesses that is about to occur."
+    },
+    {
+      "dateUpdate": "2023-05-31",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has the ability to access three cards from HQ, but there are less than three cards in HQ at the time of access, how many cards can Rip Deal add to the grip?",
+      "answer": "Rip Deal will add 3 cards to the grip. Rip Deal's effect determines the random access limit, and adds that many cards from the heap to the grip."
     }
   ]
 }

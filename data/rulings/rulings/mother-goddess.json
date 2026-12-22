@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Mother Goddess only gains the subtypes of other ice while it is\nrezzed. [Official FAQ]"
+      "text": "Mother Goddess only gains the subtypes of other ice while it is\nrezzed. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-01-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhich subtypes does Mother Goddess have while unrezzed?",
+      "answer": "Just Mythic. Mother Goddess only gains the subtypes of other ice while it is rezzed.\n\nUpdated (2025.01)."
     }
   ]
 }

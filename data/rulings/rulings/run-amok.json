@@ -2,15 +2,14 @@
   "cardId": "run-amok",
   "rulings": [
     {
-      "dateUpdate": "2017-05-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-17",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "#### UFAQ [Damon Stone]\nWhen does Run Amok trigger?",
-      "answer": "Run Amok triggers as soon as the run ends, similar to [Dirty Laundry](/en/card/03052) or [Doppelgänger](/en/card/02064).\n\nCan the Runner use Run Amok to trash a piece of ice the Corp rezzes during the run but then uses [Test Ground](/en/card/08071) to derez before the run ends?",
-      "followUpCut": true
+      "answer": "Run Amok triggers as soon as the run ends, similar to [Dirty Laundry](/en/card/03052) or [Doppelgänger](/en/card/02064).\n\nCan the Runner use Run Amok to trash a piece of ice the Corp rezzes during the run but then uses [Test Ground](/en/card/08071) to derez before the run ends?\n\nYes. Run Amok only cares that the ice was rezzed during the run, not whether or not the ice is still rezzed at the end of the run."
     }
   ]
 }

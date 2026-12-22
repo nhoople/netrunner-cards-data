@@ -2,15 +2,14 @@
   "cardId": "out-of-the-ashes",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the Runner use more than one copy of Out of the Ashes when their turn begins?",
-      "answer": "Yes, each Out of the Ashes triggers separately from each other. Each copy is finished resolving only after the run has ended, at which time the Runner can resolve another copy (or any other “when your turn begins” abilities).\n\nIs using the “When your turn begins” ability on Out of the Ashes considered to be playing the event?",
-      "followUpCut": true
+      "answer": "Yes, each Out of the Ashes triggers separately from each other. Each copy is finished resolving only after the run has ended, at which time the Runner can resolve another copy (or any other “when your turn begins” abilities).\n\nIs using the “When your turn begins” ability on Out of the Ashes considered to be playing the event?\n\nNo.\n\nThe Runner uses Out of the Ashes to make a run. During that run, they trash other copies of Out of the Ashes using Faust. When the run is complete, can the Runner trigger one of the newly trashed copies of Out of the Ashes?\n\nNo. The only copies of Out of the Ashes that are eligible to trigger their “when your turn begins” abilities are the ones that were in the runner’s heap when the trigger condition was met.\n\nDoes \"Limit 6 per deck.\" apply during a draft?\n\nYes. As it is part of the card text, this limit applies even during a draft."
     }
   ]
 }

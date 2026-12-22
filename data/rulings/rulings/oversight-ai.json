@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Playing Oversight AI does not give [Haas-Bioroid: Engineering the Future](/en/card/01054) 1<span class=\"icon icon-credit\"></span> for an install. [Official FAQ]"
+      "text": "Playing Oversight AI does not give [Haas-Bioroid: Engineering the Future](/en/card/01054) 1<span class=\"icon icon-credit\"></span> for an install. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Oversight AI is treated as a condition counter, and is no longer an\noperation, while it is active. [Official FAQ]"
+      "text": "Oversight AI is treated as a condition counter, and is no longer an\noperation, while it is active. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2017-04-09",
@@ -26,7 +28,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Oversight AI is trashed to the Archives if the host ice is uninstalled. [Official FAQ]"
+      "text": "Oversight AI is trashed to the Archives if the host ice is uninstalled. [Official FAQ]",
+      "supersededBy": 4
+    },
+    {
+      "dateUpdate": "2026-02-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow does Oversight AI function when played and when the ice is uninstalled?",
+      "answer": "Oversight AI is treated as a condition counter, and is no longer an operation, while it is active. Oversight AI is trashed to the Archives if the host ice is uninstalled.\n\nDoes Haas-Bioroid: Engineering the Future gain 1[credit] for an install when Oversight AI is played?\n\nNo. It is a now a condition counter and not a card."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "cardId": "transfer-of-wealth",
+  "rulings": [
+    {
+      "dateUpdate": "2026-08-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Transfer of Wealth and makes a successful run on HQ. Since the Runner takes a tag, the Corp wants to use NBN: Reality Plus to gain credits. What happens to each player's credits, in what order?",
+      "answer": "Each sentence of Transfer of Wealth's \"If successful\" ability is a separate instruction. First, the Runner resolves \"take 1 tag and the Corp loses 3[credit] .\" The tag and credit loss are handled all at once, with no abilities able to resolve in between them. After that instruction is completed, the Corp can trigger the ability on NBN: Reality Plus to gain 2[credit]. Finally, the Runner will resolve the last sentence of Transfer of Wealth and gain credits."
+    }
+  ]
+}

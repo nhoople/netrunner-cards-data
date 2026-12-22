@@ -1,0 +1,85 @@
+{
+  "cardId": "cupellation",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Flagship installed in the root of R&D. When the Runner runs R&D and breaches it, can they use Cupellation to host the installed Flagship and access additional cards?",
+      "answer": "Yes. Cupellation uninstalls Flagship without trashing it, so the “Persistent →” ability flag on Flagship's last ability does not apply and the ability will not remain active. Once the ability is no longer restricting which cards the Runner can access, they can continue with any remaining accesses they are entitled to. Note that any “when you breach” abilities that let the Runner access additional cards must still be resolved at the beginning of the breach, before Flagship is accessed."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Cupellation hosts a rezzed Marilyn Campaign, when the runner trashes Cupellation to access additional cards in HQ, is Marilyn Campaign eligible to be shuffled back into R&D?",
+      "answer": "No. While Marilyn Campaign is hosted on Cupellation, it is inactive, so the Corp is unable to trigger its interrupt ability when it is about to be trashed from that location."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Cupellation interact with the persistent ability flag?",
+      "answer": "An ability with the “Persistent →” flag does not remain active after its source card is hosted on Cupellation. Since the card was not trashed, the conditions of the keyword are not met and the ability does not persist."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner place a virus counter on Aumakua after a breach in which they hosted a card on Cupellation?",
+      "answer": "Yes. Hosting a card on Cupellation is neither trashing nor stealing a card."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner gain a credit from Aeneas Informant when they host a card on Cupellation?",
+      "answer": "Yes, as long as the card was not accessed from Archives."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the runner host a card they access in Archives on Cupellation?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Cupellation prevent ambush effects like Snare! from firing?",
+      "answer": "No. Cupellation's access ability can only be used after “when accessed” abilities trigger."
+    },
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner host a new card on Cupellation with its ability by trashing the currently hosted card?",
+      "answer": "No. If Cupellation is already hosting a card, its mid-access ability has no effect."
+    }
+  ]
+}

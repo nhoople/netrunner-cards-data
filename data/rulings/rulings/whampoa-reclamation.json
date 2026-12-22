@@ -2,15 +2,14 @@
   "cardId": "whampoa-reclamation",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use the ability on Whampoa Reclamation to add the card used to pay for the ability to the bottom of R&D?",
-      "answer": "Yes.\n\nCan the Corp use Whampoa Reclamation while there are no cards in Archives?",
-      "followUpCut": true
+      "answer": "Yes.\n\nCan the Corp use Whampoa Reclamation while there are no cards in Archives?\n\nNo. The effect of the ability does not have the potential to change the game state."
     }
   ]
 }

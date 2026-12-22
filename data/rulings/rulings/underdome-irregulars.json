@@ -1,0 +1,25 @@
+{
+  "cardId": "underdome-irregulars",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner need to discard cards to reach their maximum hand size after drawing cards with Underdome Irregulars?",
+      "answer": "Yes. The Runner’s discard step happens after the Runner’s action phase ends."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Underdome Irregulars need to be installed at the time a piece of ice is rezzed in order for the Runner to draw cards or remove a tag?",
+      "answer": "No. Underdome Irregulars only needs to be active at the time its ability’s trigger condition is met, when the Runner’s action phase ends. The ability is able to find out what happened earlier in the turn, regardless of which parts of the turn it was active for."
+    }
+  ]
+}

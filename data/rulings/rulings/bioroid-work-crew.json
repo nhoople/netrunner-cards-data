@@ -10,6 +10,16 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nWhat does “immediately after playing an operation” on Bioroid Work Crew mean? Does the Corp trigger this ability in the next paid ability window after resolving an operation, or does it have special timing?",
       "answer": "Treat Bioroid Work Crew as if it read “Use this ability only during the next paid ability window after playing and resolving an operation.”"
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nDoes Bioroid Work Crew need to be rezzed when the Corp plays the operation, or can they rez and use it in the same window?",
+      "answer": "Bioroid Work Crew does not need to be rezzed when the operation is played or resolved. The Corp can rez Bioroid Work Crew, or even use any other paid ability window effects, before using Bioroid Work Crew, as long as this all occurs during the first paid ability window that opens immediately following the resolution of the operation.\n\nCan the Corp use more than one Bioroid Work Crew in the same paid ability window after playing an operation?\n\nYes.\n\nCan the Corp use Bioroid Work Crew after playing a terminal operation?\n\nYes. Although the paid ability window that normally immediately follows each action is skipped by terminal operations, the paid ability window during the Corp’s discard phase is the “next” paid ability window that opens after having played and resolved the operation in question.\n\nCan the Corp use Bioroid Work Crew after playing an operation through a card ability, such as Bryan Stinson?\n\nYes.\n\nUpdated (2025.10)."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "cardId": "mca-austerity-policy",
   "rulings": [
     {
-      "dateUpdate": "2017-10-17",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-05",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"

@@ -9,8 +9,7 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Corp use more than one Armored Servers during a run?",
-      "answer": "Yes. Both add an additional cost to jacking out or breaking subroutines, so the Runner would have to trash 2 cards from their grip whenever they wish to do one of those two things.\n\nIf the Runner wants use an ability that breaks multiple subroutines, must they trash a card from their grip for each subroutine that ability would break?",
-      "followUpCut": true
+      "answer": "Yes. Both add an additional cost to jacking out or breaking subroutines, so the Runner would have to trash 2 cards from their grip whenever they wish to do one of those two things.\n\nIf the Runner wants use an ability that breaks multiple subroutines, must they trash a card from their grip for each subroutine that ability would break?\n\nYes.\n\nIf the Runner wants use an ability that breaks multiple subroutines, but declines to pay the additional cost from Armored Servers for some of the subroutines, what happens?\n\nThe Runner breaks the subroutines for which they paid the additional cost, and does not break the subroutines for which they didn’t."
     }
   ]
 }

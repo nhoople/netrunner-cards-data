@@ -1,0 +1,15 @@
+{
+  "cardId": "brasilia-government-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp rezzes a second copy of a unique piece of ice, such as Cloud Eater, can Brasília Government Grid derez the first copy of that ice before it is trashed due to uniqueness?",
+      "answer": "No. The game trashes cards due to uniqueness before the pending ability from Brasília Government Grid resolves."
+    }
+  ]
+}

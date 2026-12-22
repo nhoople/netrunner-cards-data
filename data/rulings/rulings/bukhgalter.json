@@ -9,8 +9,7 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nDoes the Runner still gain credits from Bukhgalter if another card is used during the encounter where all subroutines are broken by Bukhgalter (i..e Datasucker to reduce strength)?",
-      "answer": "Yes, what matters is that all subroutines were broken using Bukhgalter.\n\nWhat happens if the encountered ice gains additional subroutines after the Runner uses Bukhgalter to break all of the other subroutines?",
-      "followUpCut": true
+      "answer": "Yes, what matters is that all subroutines were broken using Bukhgalter.\n\nWhat happens if the encountered ice gains additional subroutines after the Runner uses Bukhgalter to break all of the other subroutines?\n\nNothing happens. Bukhgalter already triggered and resolved, so the Runner will not gain credits again, and adding new subroutines cannot force the Runner to return the credits gained."
     }
   ]
 }

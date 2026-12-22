@@ -1,0 +1,15 @@
+{
+  "cardId": "friend-of-a-friend",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Friend of a Friend’s first ability if they don’t have a tag to remove?",
+      "answer": "Yes."
+    }
+  ]
+}

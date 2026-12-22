@@ -1,0 +1,15 @@
+{
+  "cardId": "next-big-thing",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has Next Big Thing in their score area. Can they use its action ability?",
+      "answer": "No. Only the owner of a card can use its abilities unless specifically indicated."
+    }
+  ]
+}

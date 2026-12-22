@@ -10,7 +10,28 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Runner avoid the tag from Authenticator and still bypass it?",
       "answer": "If the Runner avoids the tag, then they have not paid the cost to bypass Authenticator and therefore do not bypass it.\n \nIf [Jesminder Sareen](/en/card/10006) has not previously avoided a tag this run and encounters Authenticator, can she bypass it?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner avoid the tag from Authenticator and still bypass it?",
+      "answer": "No. They cannot choose to avoid the tag if they decided to take a tag to bypass.\n\nUpdated (2025.10)."
+    },
+    {
+      "dateUpdate": "2025-10-03",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nIf Jesminder Sareen has not previously avoided a tag this run and encounters Authenticator, can she bypass it?",
+      "answer": "No. Her ability is mandatory, so she cannot pay the cost to bypass because the tag will be avoided.\n\nUpdated (2025.10)."
     }
   ]
 }

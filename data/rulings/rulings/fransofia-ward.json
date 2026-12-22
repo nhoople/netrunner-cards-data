@@ -1,0 +1,15 @@
+{
+  "cardId": "fransofia-ward",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp rezzes a piece of ice and still has at least 15[credit] afterwards, can the Runner use Barry “Baz” Wong's ability to install Fransofia Ward and bypass the piece of ice the Corp just rezzed?",
+      "answer": "Yes. Barry “Baz” Wong's ability resolves while the Runner is still approaching the just-rezzed piece of ice, and Fransofia Ward will be active by the time the Runner encounters that ice."
+    }
+  ]
+}

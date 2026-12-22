@@ -1,0 +1,15 @@
+{
+  "cardId": "distributed-tracing",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner adds Nightmare Archive to their score area as an agenda worth -1 agenda point, does this satisfy the condition to play Distributed Tracing?",
+      "answer": "No. Adding Nightmare Archive to the Runner’s score area is not stealing an agenda."
+    }
+  ]
+}

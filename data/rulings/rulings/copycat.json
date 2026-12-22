@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If a piece of ice is bypassed, Copycat still triggers since the ice is also\npassed. [Official FAQ]"
+      "text": "If a piece of ice is bypassed, Copycat still triggers since the ice is also\npassed. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner still use Copycat if they used Afterimage to bypass a sentry?",
+      "answer": "Yes. If a piece of ice is bypassed, Copycat still triggers since the ice is also passed.\n\nUpdated (2025.06)."
     }
   ]
 }

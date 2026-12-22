@@ -9,8 +9,7 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nWhen does the ability from Dean Lister expire if activated outside of a run?",
-      "answer": "It expires immediately just like an icebreaker boosting its own strength.\n\nIs the strength increase from Dean Lister locked in at the moment the ability resolves, or does it track the number of cards in the Runner’s grip?",
-      "followUpCut": true
+      "answer": "It expires immediately just like an icebreaker boosting its own strength.\n\nIs the strength increase from Dean Lister locked in at the moment the ability resolves, or does it track the number of cards in the Runner’s grip?\n\nThe latter. Dean Lister confers “+1 strength for each card in your grip” to the icebreaker until the end of the run."
     }
   ]
 }

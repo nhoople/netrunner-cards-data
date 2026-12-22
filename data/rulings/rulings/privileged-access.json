@@ -1,0 +1,35 @@
+{
+  "cardId": "privileged-access",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays Privileged Access, making a run on Archives. If the Corp rezzes Ping, giving the runner 1 tag and ending the run, can the Runner install cards using Privileged Access?",
+      "answer": "No. The abilities that allow the Runner to install cards from their heap only meet their trigger conditions when they take a tag from Privileged Access, not from other sources."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner choose the order in which they install a program and a resource with Privileged Access when the threat level is at least 3?",
+      "answer": "Yes. Both abilities meet their trigger condition at the same time, so the Runner can choose the order that they resolve in."
+    },
+    {
+      "dateUpdate": "2024-05-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Privileged Access’s threat ability replace the ability to install a resource?",
+      "answer": "No. The threat ability allows the Runner to install 1 program from their heap in addition to 1 resource."
+    }
+  ]
+}

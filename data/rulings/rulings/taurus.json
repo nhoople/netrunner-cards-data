@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Corp’s trace strength is 5 or greater, Taurus trashes a piece\nof hardware even if the trace was unsuccessful. This also applies to\n[Gemini](/en/card/06084), [Sagittarius](/en/card/06082), and [Virgo](/en/card/06109). [Official FAQ]"
+      "text": "If the Corp’s trace strength is 5 or greater, Taurus trashes a piece\nof hardware even if the trace was unsuccessful. This also applies to\n[Gemini](/en/card/06084), [Sagittarius](/en/card/06082), and [Virgo](/en/card/06109). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-01-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow many pieces of hardware can the Corp trash if the Runner matches the Corp trace boosted to 5?",
+      "answer": "One piece of hardware. If the Corp’s trace strength is 5 or greater, the Corp can trash 1 piece of hardware even if the trace was unsuccessful.\n\nUpdated (2025.01)."
     }
   ]
 }

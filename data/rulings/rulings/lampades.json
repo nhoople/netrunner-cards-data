@@ -1,0 +1,15 @@
+{
+  "cardId": "lampades",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Lampades be used to trash an agenda?",
+      "answer": "No. Agendas do not have a play cost or rez cost, so the cost to use Lampades’s ability cannot be paid."
+    }
+  ]
+}

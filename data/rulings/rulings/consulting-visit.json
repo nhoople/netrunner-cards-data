@@ -2,15 +2,24 @@
   "cardId": "consulting-visit",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Corp triggers [Mumbad City Hall](/en/card/10055) three times with [Jeeves Model Bioroids](/en/card/10067) rezzed, can they reveal Consulting Visit for the third usage of Mumbad City Hall and use the click from Jeeves to pay the additional cost?",
-      "answer": "Yes. Jeeves Model Bioroids triggers off of the Corp paying the clicks, and due to the chain reaction rule it must resolve before Mumbad City Hall continues on to play the Consulting Visit.\n\nIf the Corp plays [Accelerated Diagnostics](/en/card/04052) and finds Consulting Visit and two other operations, can they play Consulting Visit followed by the other operations seen with Accelerated Diagnostics?",
-      "followUpCut": true
+      "answer": "Yes. Jeeves Model Bioroids triggers off of the Corp paying the clicks, and due to the chain reaction rule it must resolve before Mumbad City Hall continues on to play the Consulting Visit.\n\nIf the Corp plays [Accelerated Diagnostics](/en/card/04052) and finds Consulting Visit and two other operations, can they play Consulting Visit followed by the other operations seen with Accelerated Diagnostics?\n\nNo. The three cards looked at with Accelerated Diagnostics are still in R&D, so when Consulting Visit shuffles R&D the cards previously looked at can no longer be played with Accelerated Diagnostics.\n\nWhen does Consulting Visit shuffle R&D?\n\nDuring resolution of the search effect from Consulting Visit, shuffling R&D must come before doing anything with the card the Corp searched for. Thus, the found operation is played only after R&D is shuffled.\n\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?\n\nNothing happens. Just like with Cerebral Static against The Professor, the deck building aspect of a card only matters during deck building and not during the game."
+    },
+    {
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
+      "answer": "No. It is assumed that the Corp's deck is legal.\n\nUpdated (2024.06)."
     }
   ]
 }

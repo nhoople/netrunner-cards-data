@@ -1,0 +1,25 @@
+{
+  "cardId": "behold",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner accesses Behold! in the middle of accessing multiple cards from R&D. The Corp, playing NBN: Reality Plus, uses Behold! to give the Runner 2 tags, and draws 2 cards. Where does the Runner resume accessing cards?",
+      "answer": "The Runner continues accessing from the topmost card of R&D that they have not already accessed. If the Corp drew past the point the Runner already accessed, the new top of R&D is the next card accessed. If the Corp uses the effect of NBN: Reality Plus to draw 2 cards the Runner has already accessed, the Runner continues accessing R&D from the position they were already accessing."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner accesses Behold! on the top of R&D, and the Corp pays to give the Runner 2 tags. What happens if the Corp chooses to draw cards with NBN: Reality Plus?",
+      "answer": "The Corp will draw Behold! and the next card in R&D, causing the access to end. The Runner will not be able to trash Behold!."
+    }
+  ]
+}

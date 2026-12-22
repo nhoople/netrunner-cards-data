@@ -1,0 +1,25 @@
+{
+  "cardId": "beta-build",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner uses Beta Build to install Nanuq. When Beta Build adds Nanuq to the top of the stack, does that count as uninstalling Nanuq?",
+      "answer": "Yes. After the Runner adds Nanuq to the top of their stack, they must then remove it from the game."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Beta Build to install Mayfly and make a run. During the run, they use Mayfly to break a subroutine. When the run ends, can the Runner add Mayfly to the top of their stack instead of trashing it?",
+      "answer": "Yes. Beta Build's ability that tries to add Mayfly to the top of the stack and Mayfly's ability that tries to trash it both meet their trigger conditions at the same time, so the Runner can resolve them in the order of their choice. Whichever ability they resolve first will behave normally, but any further abilities that try to affect Mayfly will not be able to, because the Mayfly is no longer installed. Neither ability will try to “follow” Mayfly to its new location after it leaves the play area."
+    }
+  ]
+}

@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp can trash a facedown card, but must reveal it to the\nRunner. The card is still trashed facedown. [Official FAQ]"
+      "text": "The Corp can trash a facedown card, but must reveal it to the\nRunner. The card is still trashed facedown. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-06-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp trash an installed, but unrezzed sysop, executive, or clone?",
+      "answer": "The Corp can trash a facedown card, but must reveal it to the Runner.\n\nUpdated (2025.06)."
     }
   ]
 }

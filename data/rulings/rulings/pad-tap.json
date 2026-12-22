@@ -2,8 +2,8 @@
   "cardId": "pad-tap",
   "rulings": [
     {
-      "dateUpdate": "2019-05-03",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-08",
+      "rulesTeamVerified": true,
       "source": "rules_team",
       "sourceIds": [
         "nsg_rules_team"

@@ -2,15 +2,24 @@
   "cardId": "skorpios-defense-systems-persuasive-power",
   "rulings": [
     {
-      "dateUpdate": "2018-09-22",
+      "dateUpdate": "2026-09-23",
       "rulesTeamVerified": false,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf [Employee Strike](/en/card/09053) is active when either an agenda is scored or another current is played, can Skorpios Defense Systems remove it from the game?",
-      "answer": "No. Employee Strike is active until it is trashed, so Skorpios doesn’t have its ability in time to see the trigger condition being met.\n\nIf the Runner trashes multiple cards at once, such as through damage from [Scorched Earth](/en/card/01099) or through [MaxX's](/en/card/07029) ability, does the Corp have to choose one at a time which card to remove from the game as damage is picked?",
-      "followUpCut": true
+      "answer": "No. Employee Strike is active until it is trashed, so Skorpios doesn’t have its ability in time to see the trigger condition being met.\n\nIf the Runner trashes multiple cards at once, such as through damage from [Scorched Earth](/en/card/01099) or through [MaxX's](/en/card/07029) ability, does the Corp have to choose one at a time which card to remove from the game as damage is picked?\n\nSkorpios meets its trigger condition once for each card trashed simultaneously after they have all been picked, so the Corp can choose any of the cards that were trashed to remove from the game.\n\nCan Skorpios Defense Systems remove an event from the game after the Runner plays and resolves it?\n\nYes.\n\nIf the Runner plays a run event like Account Siphon, when would Skorpios Defense Systems trigger?\n\nAn event that initiates a run is not considered fully resolved until the run completes, and is thus not trashed until afterward. If a Runner card is trashed during the run initiated by Account Siphon, the Corp will have to choose at that moment whether or not to remove that card from the game. If the Corp chooses to use the ability on Skorpios, they will not be able to use it again when the Account Siphon run ends and the event is trashed.\n\nIf the Corp uses Skorpios Defense Systems to remove a Clone Chip from the game when the Runner uses it, does the Runner still get to install a program from their heap or has the cost been prevented?\n\nYes, the Runner still installs a program from their heap. Skorpios replaces the Clone Chip entering the heap with being removed from the game, it doesn’t replace the trash event; thus, the cost has been paid and the ability triggers."
+    },
+    {
+      "dateUpdate": "2026-09-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If an I've Had Worse is trashed to damage while the Corp is playing Skorpios Defense Systems: Persuasive Power, does the Runner get to draw 3 cards before I've Had Worse can be removed from the game?",
+      "answer": "No. I've Had Worse's \"when trashed\" ability is only active in Archives. Since Skorpios' ability is an interrupt, it will remove I've Had Worse from the game before it would resolve its effect from Archives."
     }
   ]
 }

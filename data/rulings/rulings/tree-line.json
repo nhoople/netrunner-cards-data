@@ -1,0 +1,25 @@
+{
+  "cardId": "tree-line",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Corp need an installed, rezzed copy of Tree Line in order to trash a copy of Tree Line from HQ?",
+      "answer": "No. The expendable ability is active on any copies of Tree Line that are in HQ."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner to prevent Tree Line from ending the run, does the Corp gain 1[credit] when the subroutine fires?",
+      "answer": "Yes. Any part of the subroutine that does not end the run still happens."
+    }
+  ]
+}

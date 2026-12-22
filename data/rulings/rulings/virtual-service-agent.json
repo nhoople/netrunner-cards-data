@@ -1,0 +1,35 @@
+{
+  "cardId": "virtual-service-agent",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the runner passes a piece of ice after fully breaking it, and uses Inversificator to swap it to another position, can \"when the runner passes this ice\" abilities on that ice still resolve?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Tsakhia \"Bankhar\" Gantulga to make the corp resolve “Do 1 net damage” instead of Virtual Service Agent’s printed subroutine, does the Runner take a tag?“",
+      "answer": "Yes. The Runner did not break the subroutine using a decoder."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner bypasses Virtual Service Agent, do they take a tag?",
+      "answer": "Yes. Bypassing ice causes the Runner to pass it."
+    }
+  ]
+}

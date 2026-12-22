@@ -9,7 +9,18 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nIf the Runner loses the psi game from [Caprice Nisei](/en/card/04114) while Fumiko Yamamori is rezzed, does the Runner take meat damage before or after the run ends?",
-      "answer": "After. The run ending is a constant effect from the result of the secretly spent credits being revealed, so it must be immediately resolved before any abilities triggered from the secretly spent credits being revealed."
+      "answer": "After. The run ending is a constant effect from the result of the secretly spent credits being revealed, so it must be immediately resolved before any abilities triggered from the secretly spent credits being revealed.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner loses the psi game from Caprice Nisei while Fumiko Yamamori is rezzed, does the Runner take meat damage before or after the run ends?",
+      "answer": "Before. The meat damage from Fumiko Yamamori occurs in the checkpoint right after the reveal. Then, the run is ended."
     }
   ]
 }

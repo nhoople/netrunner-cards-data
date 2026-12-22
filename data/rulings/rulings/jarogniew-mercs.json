@@ -2,15 +2,14 @@
   "cardId": "jarogniew-mercs",
   "rulings": [
     {
-      "dateUpdate": "2018-02-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf the Runner has zero tags when they install Jarogniew Mercs, how many power counters are placed on it?",
-      "answer": "Four power counters are placed on Jarogniew Mercs: 3 + 1 for the tag taken from its ability.\n\nIf the Corp plays [The All-Seeing I](/en/card/09022) while Jarogniew Mercs and another resource are installed, what happens?",
-      "followUpCut": true
+      "answer": "Four power counters are placed on Jarogniew Mercs: 3 + 1 for the tag taken from its ability.\n\nIf the Corp plays [The All-Seeing I](/en/card/09022) while Jarogniew Mercs and another resource are installed, what happens?\n\nThe All-Seeing I attempts to trash all resources at the same time. Because there is another resource installed, Jarogniew Merc's ability prohibits it from being trashed.\n\nIf the Corp plays Freelancer while Jarogniew Mercs and another resource are installed, can they trash Jarogniew Mercs?\n\nNo. The Corp must pick both resources to trash first, then they are both trashed simultaneously. Since there is another resource installed, Jarogniew Merc's can be chosen but it cannot be trashed."
     }
   ]
 }

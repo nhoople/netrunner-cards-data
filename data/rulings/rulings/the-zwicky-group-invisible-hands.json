@@ -1,0 +1,15 @@
+{
+  "cardId": "the-zwicky-group-invisible-hands",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses the first mode of Mindscaping to gain credits and draw cards. At what point during its resolution can they draw another card with The Zwicky Group?",
+      "answer": "The two sentences of Mindscaping's first mode are each an instruction, and gaining 4[credit] is part of the first of those instructions. So The Zwicky Group's ability will resolve in between the two instructions. If the Corp chooses to draw a card with that ability, they do so before the second instruction puts a card from HQ on top of R&D."
+    }
+  ]
+}

@@ -9,8 +9,7 @@
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nCan the Runner play Harmony AR Therapy if there are no cards in their stack?",
-      "answer": "Yes. Harmony AR Therapy removes itself from the game, so it always has the potential to change the game state. In this case, the Runner will shuffle the cards found by the search to form their new stack.\n\nCan the Runner play Harmony AR Therapy if there are no cards in their heap?",
-      "followUpCut": true
+      "answer": "Yes. Harmony AR Therapy removes itself from the game, so it always has the potential to change the game state. In this case, the Runner will shuffle the cards found by the search to form their new stack.\n\nCan the Runner play Harmony AR Therapy if there are no cards in their heap?\n\nYes. Harmony AR Therapy removes itself from the game, so it always has the potential to change the game state. All Harmony AR Therapy will do in this case is shuffle the stack and remove itself from the game."
     }
   ]
 }

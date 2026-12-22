@@ -1,0 +1,15 @@
+{
+  "cardId": "audrey-v2",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner use Audrey v2’s strength-boosting ability outside of a run, in order to trash Strike Fund or Steelskin Scarring?",
+      "answer": "Yes. While interface abilities can only be used during an encounter, most strength-boosting abilities, including the one on Audrey v2, are not interface abilities. Strength-boosting abilities on icebreakers implicitly have a duration of “for the remainder of the current encounter”, but can be triggered in any paid ability window. If such an ability is used outside of an encounter, the strength increase will expire immediately."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cardId": "flagship",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner makes a successful run on a server with an unrezzed copy of Flagship in its root. What happens if Flagship becomes rezzed during the breach?",
+      "answer": "Flagship's ability will become active. The access that was already in progress when this happens is unaffected. The Runner will necessarily have already accessed at least 1 card other than Flagship, so they will be unable to access any further cards other than Flagship."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Flagship installed in the root of R&D, and the Runner uses Eru Ayase-Pessoa to run Archives and breach R&D. Does Flagship limit the number of cards the Runner can access during that breach?",
+      "answer": "No. Flagship's abilities only apply to runs against the server where it is installed, and Eru Ayase-Pessoa's ability does not move the attacked server away from Archives."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Baker run Archives. If there is a Flagship already installed and rezzed in the root of HQ, what happens if the Runner decides to change the attacked server to HQ?",
+      "answer": "The Runner can change the attacked server to HQ, because Flagship does not have any effect on the approach step. However, Flagship will prevent the run from being declared successful, as well as limiting additional accesses of cards in HQ."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Flagship installed in the root of R&D. When the Runner runs R&D and breaches it, can they use Cupellation to host the installed Flagship and access additional cards?",
+      "answer": "Yes. Cupellation uninstalls Flagship without trashing it, so the “Persistent →” ability flag on Flagship's last ability does not apply and the ability will not remain active. Once the ability is no longer restricting which cards the Runner can access, they can continue with any remaining accesses they are entitled to. Note that any “when you breach” abilities that let the Runner access additional cards must still be resolved at the beginning of the breach, before Flagship is accessed."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a rezzed copy of Flagship installed in the root of R&D. When the Runner runs R&D and breaches it, can they spend power counters from The Twinning, even though they will not actually be able to access the additional cards?",
+      "answer": "Yes. Flagship's ability does not interfere with the process of determining the number of cards the Runner ‘should’ be able to access at the beginning of breaching HQ or R&D. The ability works by restricting the Runner’s options each time they choose the next card to access while the breach is underway."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corporation has a rezzed copy of Flagship and 1 other upgrade installed in the root of R&D. Which cards can the Runner access when they run R&D and breach it?",
+      "answer": "The Runner can access Flagship, and they can either access the other upgrade or they can access the top card of R&D. They cannot access all 3 cards."
+    }
+  ]
+}

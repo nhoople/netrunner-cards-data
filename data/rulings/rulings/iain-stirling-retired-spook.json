@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Iain Stirling has a negative agenda point total, then he has fewer\nagenda points than a Corp with 0 or more agenda points. [Official FAQ]"
+      "text": "If Iain Stirling has a negative agenda point total, then he has fewer\nagenda points than a Corp with 0 or more agenda points. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-02-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf Iain Stirling has Shi.Kyū in his score area and the Corp doesn't have any agenda points, does he get 2[credit] at the beginning of his turn?",
+      "answer": "Yes. If Iain Stirling has a negative agenda point total, then he has fewer agenda points than a Corp with 0 or more agenda points.\n\nUpdated (2025.02)."
     }
   ]
 }

@@ -10,15 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner avoids a tag from [Data Raven](/en/card/01088) with a card other than Jesminder Sareen (e.g. [New Angeles City Hall](/en/card/02109)), does Jesminder Sareen avoid the tag from a second Data Raven?",
       "answer": "No. Jesminder can only avoid the first tag that is given during any single run.\n\nCan Jesminder Sareen avoid the tag from [John Masanori](/en/card/04009)?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
     },
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
-      "source": "unattributed",
-      "sourceIds": [],
+      "dateUpdate": "2025-10-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "What happens if the Runner has a mandatory ability that would prevent the tag from [Funhouse](30054), such as the ability on [Jesminder Sareen: Girl Behind the Curtain](10006)?",
       "answer": "Players cannot attempt to pay a cost that would be prevented. If Jesminder Sareen’s ability is applicable, the Runner must choose to end the run."
+    },
+    {
+      "dateUpdate": "2025-10-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner avoids a tag from Data Raven with a card other than Jesminder Sareen (e.g. New Angeles City Hall), does Jesminder Sareen avoid the tag from a second Data Raven?",
+      "answer": "No. Jesminder can only avoid the first effect that would give a tag during any single run.\n\nCan Jesminder Sareen avoid the tag from John Masanori?\n\nYes. John Masanori tags the Runner before the run has ended.\n\nUpdated (2025.10)."
     }
   ]
 }

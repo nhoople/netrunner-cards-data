@@ -9,8 +9,7 @@
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nIf Mystic Maemi's last ability trashes a program or hardware from the Runner's grip, does District 99 get a counter?",
-      "answer": "Yes. District 99's trigger condition looks for cards trashed from any location.\n\nCan the Runner play Isolation by spending credits from Mystic Maemi to pay the play cost and trashing Mystic Maemi to pay the additional cost?",
-      "followUpCut": true
+      "answer": "Yes. District 99's trigger condition looks for cards trashed from any location.\n\nCan the Runner play Isolation by spending credits from Mystic Maemi to pay the play cost and trashing Mystic Maemi to pay the additional cost?\n\nYes. The play cost and additional cost are paid simultaneously, so Mystic Maemi's ability allowing the Runner to spend the credits is still active as the Runner is deciding how to pay the costs. Any credits left after the costs are paid are returned to the bank."
     },
     {
       "dateUpdate": "2021-10-10",

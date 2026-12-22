@@ -2,15 +2,14 @@
   "cardId": "corporate-scandal",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the additional bad publicity from Corporate Scandal be removed?",
-      "answer": "No. The Corp is considered to have an additional bad publicity, even when they have none, but it does not exist for the purposes of being manipulated (such as removing it).\n\nThe Corp has 0 bad publicity when the Runner plays Corporate Scandal. The Corp plays [The All-Seeing I](/en/card/09022). Can the Runner remove the additional bad publicity from Corporate Scandal to prevent all resources from being trashed?",
-      "followUpCut": true
+      "answer": "No. The Corp is considered to have an additional bad publicity, even when they have none, but it does not exist for the purposes of being manipulated (such as removing it).\n\nThe Corp has 0 bad publicity when the Runner plays Corporate Scandal. The Corp plays [The All-Seeing I](/en/card/09022). Can the Runner remove the additional bad publicity from Corporate Scandal to prevent all resources from being trashed?\n\nNo. The additional bad publicity that the Corp is considered to have cannot be removed, so the Runner does not have the option to remove it in order to prevent the trash effect.\n\nThe Corp has 2 bad publicity when the Runner plays Corporate Scandal. The Corp installs an Exposé, advances it twice, and uses its ability. How many bad publicity tokens does the Corp have after using Exposé? Later, the Corp scores an agenda. How many bad publicity tokens does the Corp have then?\n\nThe additional bad publicity that the Corp is considered to have cannot be removed. When the Runner plays Corporate Scandal, the Corp has 2 bad publicity tokens and is considered to have an additional bad publicity. After using Exposé, the Corp has no bad publicity tokens but is still considered to have an additional bad publicity. After scoring an agenda, the Corp still has no bad publicity tokens and is no longer considered to have any either."
     }
   ]
 }

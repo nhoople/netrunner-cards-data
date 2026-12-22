@@ -2,15 +2,14 @@
   "cardId": "deuces-wild",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-17",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nWhen does the Runner choose and resolve the second option for Deuces Wild?",
-      "answer": "The Runner does not have to choose which mode to resolve next until the first has finished resolving.\n\nCan the Runner choose the same option on Deuces Wild twice?",
-      "followUpCut": true
+      "answer": "The Runner does not have to choose which mode to resolve next until the first has finished resolving.\n\nCan the Runner choose the same option on Deuces Wild twice?\n\nNo.\n\nWith Always Be Running installed, may a Runner play Deuces Wild with their first click?\n\nNo. Deuces Wild is not a Run event.\n\nIf all ice is rezzed, can the Runner select the fourth option on Deuces Wild?\n\nYes. Each effect is separate from the other. \"Then\" does not imply any conditionality to the expose effect, it only indicates the order of resolution.\n\nWhy is Dan D'Argenio depicted as wearing sleeves on Deuces Wild?\n\nCards must be sleeved to be legal for tournament play."
     }
   ]
 }

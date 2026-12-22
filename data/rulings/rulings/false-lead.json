@@ -17,7 +17,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp can forfeit 2 copies of False Lead at 1.1 to force the Runner\nto lose 4 clicks. The turn advances to the Runner’s discard phase\nafter 1.2 resolves and the Runner has no clicks. [Official FAQ]"
+      "text": "The Corp can forfeit 2 copies of False Lead at 1.1 to force the Runner\nto lose 4 clicks. The turn advances to the Runner’s discard phase\nafter 1.2 resolves and the Runner has no clicks. [Official FAQ]",
+      "supersededBy": 4
     },
     {
       "dateUpdate": "2020-04-23",
@@ -28,6 +29,16 @@
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nThis card is a reprint. Has anything changed about how False Lead works?",
       "answer": "No. The original wording of False Lead used an “if able” clause to accomplish the same thing as the condition in the new wording, but we feel that the new wording is much clearer."
+    },
+    {
+      "dateUpdate": "2026-02-06",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use two False Lead agendas?",
+      "answer": "Yes. The Corp can forfeit 2 copies of False Lead at the beginning of the Runners turn after they gained clicks, but before they use any of them. The Runner's turn advances to their discard phase if they have no clicks left.\n\nUpdated (2026.02)."
     }
   ]
 }

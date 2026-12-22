@@ -1,0 +1,45 @@
+{
+  "cardId": "melies-u-only-the-brightest",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Méliès U. The Runner uses Maintenance Access to run Archives, but change the attacked server to HQ before the run is declared successful. Which version of Méliès U can meet its trigger condition during a Maintenance Access run?",
+      "answer": "Tenure Floors (the HQ version of Méliès U’s back side) can resolve its ability during a run made with Maintenance Access. The trigger condition cares about the attacked server at the time it resolves, not whether the run began against that server or another server."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Méliès U. The Runner uses Eru Ayase-Pessoa to run Archives, and uses the breach replacement ability to breach R&D instead. Which version of Méliès U can meet its trigger condition during an Eru run?",
+      "answer": "Disposal Grounds (the Archives version of Méliès U’s back side) can resolve its ability during a run made with Eru Ayase-Pessoa. The trigger condition cares about the attacked server at the time it resolves, not whether the Runner will eventually breach that server, breach another server, or do something else."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Corporation always gain 1[credit] from Méliès U at the end of the Runner’s action phase?",
+      "answer": "No. If Méliès U was flipped to its back side during the Runner’s turn, it will not have the ability that has the Corp gain 1[credit]. It will only be flipped back to its front side at the end of the Runner’s discard phase, which is too late to resolve an ability with “When the Runner’s action phase ends” as its trigger condition."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Méliès U work?",
+      "answer": "There are 3 versions of Méliès U, each corresponding to a different central server. A Corp player using Méliès U as their identity should keep a copy of each version with their deck. During the game, the Corp ends each of their turns by secretly choosing 1 of those copies and setting it as their active identity card, with the Méliès U: Only the Brightest side faceup. In this way, the Corp tries to predict which central server the Runner will challenge first on their next turn. When the Runner makes a successful run on a central server, the Corp must flip their identity, revealing their current prediction. If the prediction is correct, the ability on the back side will resolve. Each version of the ability has the same effects: the only difference is which server meets the trigger condition. Finally, if the Runner does not make a successful run on a central server during their turn, the Corp will get to resolve the last ability on Méliès U: Only the Brightest: and gain 1[credit]."
+    }
+  ]
+}

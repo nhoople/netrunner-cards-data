@@ -1,0 +1,15 @@
+{
+  "cardId": "spree",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Spree install trojan programs?",
+      "answer": "No. Spree only moves programs that are already installed to a different host."
+    }
+  ]
+}

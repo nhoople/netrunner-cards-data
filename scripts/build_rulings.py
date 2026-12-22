@@ -6,9 +6,12 @@ on a card in the corpus is kept, each marked with where it came from
 (`source`, `sourceIds`) and whether the NSG rules team verified it. A ruling
 explains the current text. It does not replace the rules file.
 
-Numbering is stable: a card's rules-team-verified rulings come first, in the
-catalog's order, then the others. The engine cites a ruling as `card#n`, so a
-verified ruling keeps its number when unverified ones are added.
+Numbering is stable: the engine cites a ruling as `card#n`, its place in the
+card's list, so a ruling already in the folder is never moved, removed or
+reworded here. `scripts/import_rulings.py` adds netrunnerdb.com's newer
+rulings and marks to the same files, and those stay too. A catalog ruling the
+folder lacks goes at the end of its card's list. On a card with no file yet,
+verified rulings come first, in the catalog's order, then the others.
 
 NetrunnerDB's copy cut some answers short: a record keeps its first question
 and answer, then the next question with no answer. Such a record keeps that
@@ -144,6 +147,82 @@ def card_rulings(raw_list: list[dict]) -> list[dict]:
     return verified + others
 
 
+NOTE = re.compile(r"^(Updated|Audited by [A-Z]+ Rules) \(\d{4}\.\d{2}\)\.?$")
+
+
+def is_note(line: str) -> bool:
+    """A closing note that says when a ruling was looked at, not what it says."""
+    return bool(NOTE.match(line.strip()))
+
+
+def _words(text: str) -> str:
+    text = HEADING.sub("", text)
+    text = "\n".join(line for line in text.split("\n") if not is_note(line))
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r'<span class="icon icon-([a-z-]+)">', r"\1", text)
+    text = re.sub(r"</?[a-zA-Z][^>]*>", "", text)
+    text = unicodedata.normalize("NFKC", text.lower())
+    return "".join(char for char in text if char.isalnum())
+
+
+def words(record: dict) -> str:
+    """A ruling's words alone, to tell whether two copies say the same thing:
+    no source heading, closing note, link address, icon markup, punctuation or
+    spacing."""
+    if "text" in record:
+        return _words(record["text"])
+    return _words(record["question"]) + _words(record["answer"])
+
+
+def asked(record: dict) -> str:
+    """The words of a ruling's (first) question; empty for a text ruling."""
+    return _words(record.get("question", ""))
+
+
+def read_card(card_id: str) -> list[dict]:
+    path = OUT / f"{card_id}.json"
+    if not path.is_file():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))["rulings"]
+
+
+def write_card(card_id: str, rulings: list[dict]) -> None:
+    document = {"cardId": card_id, "rulings": rulings}
+    (OUT / f"{card_id}.json").write_text(
+        json.dumps(document, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
+def holds(record: dict, catalog: dict) -> bool:
+    """Whether a record in the folder is this catalog ruling, perhaps with the
+    follow-up answers and marks the import added."""
+    if words(record) == words(catalog):
+        return True
+    return (
+        "answer" in record
+        and record["question"] == catalog.get("question")
+        and record["answer"].startswith(catalog["answer"].rstrip() + "\n\n")
+    )
+
+
+def merge_rulings(records: list[dict], catalog: list[dict]) -> tuple[int, int]:
+    """Add the catalog rulings the records lack, at the end. A question the
+    records answer in other words is left out: netrunnerdb.com is newer than
+    the catalog's snapshot, so scripts/import_rulings.py decides that one.
+    Returns how many were added and left out."""
+    added = left_out = 0
+    for ruling in catalog:
+        if any(holds(record, ruling) for record in records):
+            continue
+        if asked(ruling) and any(asked(r) == asked(ruling) for r in records):
+            left_out += 1
+            continue
+        records.append(ruling)
+        added += 1
+    return added, left_out
+
+
 def known_ids() -> set[str]:
     found: set[str] = set()
     for side, types in STORAGE.items():
@@ -170,12 +249,8 @@ def main() -> int:
     by_nsg_id = nsg_id_for_titles(known)
     source = fetch_rulings()
     OUT.mkdir(parents=True, exist_ok=True)
-    for stale in OUT.glob("*.json"):
-        stale.unlink()
-
-    written = 0
-    skipped = 0
-    counts = {"verified": 0, "other": 0, "cut": 0}
+    skipped = added = left_out = 0
+    seen: dict[str, str] = {}
     for path in sorted(source.glob("*.json")):
         raw_list = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(raw_list, list) or not raw_list:
@@ -188,28 +263,20 @@ def main() -> int:
         if card_id is None:
             skipped += 1
             continue
-        rulings = card_rulings(raw_list)
-        for ruling in rulings:
-            if ruling["rulesTeamVerified"]:
-                counts["verified"] += 1
-            else:
-                counts["other"] += 1
-            counts["cut"] += bool(ruling.get("followUpCut"))
-        dest = OUT / f"{card_id}.json"
-        if dest.exists():
+        if card_id in seen:
             raise SystemExit(
-                f"{path.name}: {card_id} already has rulings from another file"
+                f"{path.name}: {card_id} already has rulings from {seen[card_id]}"
             )
-        document = {"cardId": card_id, "rulings": rulings}
-        dest.write_text(
-            json.dumps(document, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
-        written += 1
+        seen[card_id] = path.name
+        records = read_card(card_id)
+        more, less = merge_rulings(records, card_rulings(raw_list))
+        if more:
+            write_card(card_id, records)
+        added += more
+        left_out += less
     print(
-        f"Wrote {written} ruling files to {OUT.relative_to(ROOT)} "
-        f"({counts['verified']} verified, {counts['other']} not verified, "
-        f"{counts['cut']} with a cut follow-up); "
+        f"{len(seen)} catalog ruling files read into {OUT.relative_to(ROOT)}: "
+        f"{added} rulings added, {left_out} left to import_rulings.py; "
         f"skipped {skipped} outside the corpus"
     )
     return 0

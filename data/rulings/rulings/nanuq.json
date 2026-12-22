@@ -1,0 +1,45 @@
+{
+  "cardId": "nanuq",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner uses Beta Build to install Nanuq. When Beta Build adds Nanuq to the top of the stack, does that count as uninstalling Nanuq?",
+      "answer": "Yes. After the Runner adds Nanuq to the top of their stack, they must then remove it from the game."
+    },
+    {
+      "dateUpdate": "2023-03-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the runner trashes Nanuq, causing it to be removed from the game, can they still draw a card with Reaver?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-03-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If a facedown Nanuq is trashed, does it remove itself from the game?",
+      "answer": "No. While Nanuq’s ability to remove itself from the game is normally active and able to resolve from zones where Nanuq is inactive, Nanuq is not turned faceup until after it enters the heap, so at the time its trigger condition would be met, the ability is still inactive due to the rules for Runner cards installed facedown."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When Nanuq is turned facedown due to Apocalypse, does it remove itself from the game?",
+      "answer": "No, Nanuq is not uninstalled when it is turned facedown."
+    }
+  ]
+}

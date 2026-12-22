@@ -1,0 +1,15 @@
+{
+  "cardId": "sericulture-expansion",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a remote server with a rezzed SanSan City Grid and a copy of Sericulture Expansion with 3 hosted advancement counters. When they score the Sericulture Expansion, does it get an agenda counter?",
+      "answer": "Yes. Sericulture Expansion had an advancement requirement of 2 when it was scored, so it had 1 “excess” advancement counter."
+    }
+  ]
+}

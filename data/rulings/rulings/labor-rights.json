@@ -1,0 +1,15 @@
+{
+  "cardId": "labor-rights",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What happens if Strike Fund is on top of the Runner's stack and they play Labor Rights?",
+      "answer": "Each sentence on Labor Rights is an instruction, and other abilities that meet their trigger conditions have the opportunity to resolve between instructions. Labor Rights will trash the top 3 cards of the stack, including Strike Fund, then Strike Fund's ability will trigger and the Runner may gain 2[credit]. Then the Runner shuffles 3 cards from the heap into the stack, which could include the just-trashed copy of Strike Fund. Finally, they will draw 1 card and remove Labor Rights from the game."
+    }
+  ]
+}

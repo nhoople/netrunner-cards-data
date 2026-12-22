@@ -2,15 +2,14 @@
   "cardId": "warroid-tracker",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nDoes a Warroid Tracker installed in the root of R&D trigger when the Runner uses [Keyhole](/en/card/04061) to trash a card?",
-      "answer": "Yes.\n\nIf Warroid Tracker and [Adonis Campaign](/en/card/01056) are installed in the same server and the Runner makes a run and trashes both cards while accessing them, how many times does Warroid Tracker trigger?",
-      "followUpCut": true
+      "answer": "Yes.\n\nIf Warroid Tracker and [Adonis Campaign](/en/card/01056) are installed in the same server and the Runner makes a run and trashes both cards while accessing them, how many times does Warroid Tracker trigger?\n\nThe Runner accesses cards in a remote server one at a time in the order of their choice. If Adonis Campaign is accessed and trashed first, both trash events will trigger Warroid Tracker. If Warroid Tracker is accessed and trashed first, it will trigger once for itself, and then it will not trigger for Adonis Campaign because the ability is no longer active.\n\nIf Warroid Tracker is installed in a remote server with other cards and the Runner plays Singularity to run on that server, how many times does Warroid Tracker trigger?\n\nSingularity trashes all cards in the server simultaneously, so Warroid Tracker will trigger only once.\n\nIf the Runner uses Salsette Slums to remove a card from the game, does Warroid Tracker still trigger?\n\nNo."
     }
   ]
 }

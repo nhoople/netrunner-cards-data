@@ -1,0 +1,25 @@
+{
+  "cardId": "thule-subsea-safety-below",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner steals an agenda while breaching Archives, takes 1 core damage from Thule Subsea: Safety Below, and resolves Esâ Afontov: Eco-Insurrectionist’s ability, does the Runner access the cards trashed by the sabotage effect? Are they turned faceup?",
+      "answer": "The Runner must access the new cards that enter Archives, but those cards will remain facedown after the access."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner steals an agenda and prevents the core damage from Thule Subsea: Safety Below, do they have to spend [click] and 2[credit]?",
+      "answer": "No."
+    }
+  ]
+}

@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner has negative agenda points, Brain Chip does not lower\nhis or her hand size or MU: these cannot be increased by a negative\nnumber. [Official FAQ] [Negative agenda points can be gained from [News Team](/en/card/09009) or [Shi.Kyū](/en/card/05011).]"
+      "text": "If the Runner has negative agenda points, Brain Chip does not lower\nhis or her hand size or MU: these cannot be increased by a negative\nnumber. [Official FAQ] [Negative agenda points can be gained from [News Team](/en/card/09009) or [Shi.Kyū](/en/card/05011).]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-08-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow much MU does Brain Chip give if the Runner only has a News Team in their score area?",
+      "answer": "Zero. If the Runner has negative agenda points, Brain Chip does not lower their hand size or MU: these cannot be increased by a negative number.\n\nUpdated (2025.08)."
     }
   ]
 }

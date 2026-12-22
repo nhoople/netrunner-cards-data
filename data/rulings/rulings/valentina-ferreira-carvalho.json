@@ -1,0 +1,15 @@
+{
+  "cardId": "valentina-ferreira-carvalho",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner gain a credit with Valentina Ferreira Carvalho’s first ability if they remove a tag with its threat ability?",
+      "answer": "Yes."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "pichacao",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner passes a piece of ice that has 2 copies of Pichação hosted on it, what happens?",
+      "answer": "The Runner will resolve the ability of each copy of Pichação, one at a time. If the Runner chooses to gain [click] from both abilities, the copy of Pichação that had its ability resolved second will be added to the grip."
+    }
+  ]
+}

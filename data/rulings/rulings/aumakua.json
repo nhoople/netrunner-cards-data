@@ -11,6 +11,16 @@
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nIf there are cards installed in the root of a central server, how many times does Aumakua trigger?",
       "answer": "Aumakua triggers once after the whole access step.\n\nDoes Aumakua trigger after the Runner accesses Archives?",
       "followUpCut": true
+    },
+    {
+      "dateUpdate": "2024-04-05",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nDoes Aumakua trigger if the Runner uses Eater during the run?",
+      "answer": "Yes. Aumakua cares only about breaching the server, not about accessing any specific card(s).\n\nDoes Aumakua trigger if the Runner uses Salsette Slums but does not steal or trash any other cards accessed?\n\nYes. The Runner breached the server and did not steal or trash any of them.\n\nUpdated (2024.04)."
     }
   ]
 }

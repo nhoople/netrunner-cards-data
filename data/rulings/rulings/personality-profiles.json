@@ -9,7 +9,18 @@
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes Personality Profiles trigger when the search for [Hostage](/en/card/04004) begins or after a connection is found and added to the Runner’s grip?",
-      "answer": "When the search initiates, before the Runner looks at the stack."
+      "answer": "When the search initiates, before the Runner looks at the stack.",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen does Personality Profiles trigger when using Hostage to search?",
+      "answer": "After the search initiates, but before any connection is added to the grip.\n\nUpdated (2024.06)."
     }
   ]
 }

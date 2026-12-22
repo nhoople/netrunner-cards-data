@@ -2,8 +2,8 @@
   "cardId": "419-amoral-scammer",
   "rulings": [
     {
-      "dateUpdate": "2018-04-06",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-15",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_22",
@@ -11,6 +11,16 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 22](http://ancur.wikia.com/wiki/The_Devil_and_the_Dragon_UFAQ) [Michael Boggs]\nAfter the Corp installs a card for the first time in a turn, who decides first?\n\n* (A) Does the Runner decide to use the ability, forcing the Corp to pay 1<span class=\"icon icon-credit\"></span> or expose the card, or\n* (B) Does the Corp decide whether or not to pay 1<span class=\"icon icon-credit\"></span>, allowing the Runner to choose whether or not the card should be exposed?",
       "answer": "A. The Runner chooses to use the ability, then the Corp chooses whether or not to pay the 1<span class=\"icon icon-credit\"></span>."
+    },
+    {
+      "dateUpdate": "2024-09-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the first time the Corp installs a card in a turn is with Building Blocks, does 419 trigger?",
+      "answer": "Yes. An \"install and rez\" effect follows all the normal steps of installing a card, followed by all the normal steps of rezzing a card. 419's ability meets its trigger condition during the install steps, and resolves before the card is considered rezzed."
     }
   ]
 }

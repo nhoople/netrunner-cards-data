@@ -1,0 +1,95 @@
+{
+  "cardId": "zato-city-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "What is the Runner’s position while resolving a subroutine with the ability from ZATO City Grid? If the Corp uses Ob Superheavy Logistics to install and rez another piece of ice protecting the same server, will the Runner encounter it?",
+      "answer": "No. When ice is trashed while it is being encountered, the Runner’s position collapses inward. Any new ice the Corp installs will be outward from the Runner and will not be approached or encountered unless an ability explicitly moves the Runner back to the outermost position."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When resolving a subroutine with the ability from ZATO City Grid, how are the values for X on cards like Surveyor and NEXT Sapphire calculated?",
+      "answer": "The ability that determines the value of X is no longer active, so X is equal to 0 by default."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses the ability from ZATO City Grid to trash Wave, does the trashed Wave count towards the number of rezzed harmonic ice?",
+      "answer": "No. When the subroutine resolves, Wave is in Archives."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses the ability from ZATO City Grid to trash Meridian, what happens?",
+      "answer": "The Runner cannot add Meridian to their score area, because the object they would have added was trashed and no longer exists in the play area. The Corp gains 4[credit] and ends the run."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Tsakhia “Bankhar” Gantulga work on a subroutine resolved with ZATO City Grid?",
+      "answer": "No. The encounter ends when the ice is trashed, so Tsakhia “Bankhar” Gantulga’s ability is no longer applicable by the time the subroutine resolves."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses the ability from ZATO City Grid to trash Envelopment, can the Corp choose to resolve an “[subroutine] End the run.” subroutine granted due to hosted power counters?",
+      "answer": "Yes. The Corp chooses a subroutine before trashing Envelopment, and the game remembers the text of the chosen subroutine. It does not matter that the Envelopment in Archives does not have any “[subroutine] End the run.” subroutines."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses the ability from ZATO City Grid to trash Colossus while it has 3 hosted advancement counters, do they get the better version of the chosen subroutine?",
+      "answer": "No. The subroutine looks for hosted advancement counters at the time it resolves. At this point, Colossus has already been trashed, so the subroutine’s source object no longer exists, and therefore it does not have any hosted counters."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Corp uses the ability from ZATO City Grid to trash a Masvingo with 5 hosted advancement counters, does the Corp place 5 counters on Chief Slee?",
+      "answer": "Yes, an encounter ended and 5 subroutines were unbroken, so the Corp places 5 counters on Chief Slee."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner take net damage from Anansi’s “encounter ends” ability after it is trashed using the ability from ZATO City Grid?",
+      "answer": "No. Since Anansi was trashed, its “encounter ends” ability is no longer active when it would meet its trigger condition."
+    }
+  ]
+}

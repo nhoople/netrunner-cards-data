@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nDo the credits gained from Product Recall include modifications to the trash cost, such as that from [Industrial Genomics](/en/card/06105)?",
       "answer": "Yes. Modifiers are always taken into account whenever a value is queried from the game state.\n\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
+      "answer": "No. It is assumed that the Corp's deck is legal.\n\nUpdated (2024.07)."
+    },
+    {
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nDo the credits gained from Product Recall include modifications to the trash cost, such as that from Industrial Genomics?",
+      "answer": "Yes. Modifiers are always taken into account whenever a value is queried from the game state.\n\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?\n\nNothing happens. Just like with Cerebral Static against The Professor, the deck building aspect of a card only matters during deck building and not during the game."
     }
   ]
 }

@@ -544,6 +544,24 @@ def test_a_cut_follow_up_is_marked_only_on_a_question() -> None:
     )
 
 
+def test_a_superseded_ruling_leads_to_a_current_one() -> None:
+    def chain(*numbers: object) -> tuple[int, str]:
+        listed = [
+            dict(RULING) if n is None else {**RULING, "supersededBy": n}
+            for n in numbers
+        ]
+        return rulings(record={"cardId": "sure-gamble", "rulings": listed})
+
+    passes(chain(2, None))
+    passes(chain(None, 1))
+    passes(chain(2, 3, None))
+    for bad in (0, 1, 3, "2", True, 2.0):
+        fails_once(chain(bad, None), "supersededBy must be the number of another")
+    fails_once(chain(None, True), "supersededBy must be the number of another")
+    errors, _ = chain(2, 1)
+    assert errors == 2
+
+
 def test_a_ruling_with_both_or_neither_text_and_question_fails() -> None:
     fails_once(one_ruling(text="Also."), "needs text, or a question and an answer")
     fails_once(

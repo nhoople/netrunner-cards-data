@@ -1,0 +1,25 @@
+{
+  "cardId": "shackleton-grid",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner trashes Shackleton Grid using credits from their credit pool, then accesses another card and spends hosted credits to trash that card. Can the Corp do 4 meat damage?",
+      "answer": "No. Shackleton Grid's ability is not persistent, so the Runner may act with impunity after it is trashed."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses bad publicity credits to trash Shackleton Grid, can the Corp do 4 meat damage?",
+      "answer": "Yes. Whenever a cost is paid, a checkpoint occurs before the effects associated with that cost resolve. This includes the Runner paying Shackleton Grid's trash cost to use the basic trash ability, so Shackleton Grid is still active to see how that cost was paid. Its ability can resolve and do 4 meat damage before the effect of the basic trash ability resolves and trashes the card."
+    }
+  ]
+}

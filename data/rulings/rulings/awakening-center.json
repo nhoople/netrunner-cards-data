@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Ice hosted on Awakening Center can be rezzed through other card\neffects, but a rezzed piece of ice cannot be encountered unless it was\nrezzed by Awakening Center. [Official FAQ]"
+      "text": "Ice hosted on Awakening Center can be rezzed through other card\neffects, but a rezzed piece of ice cannot be encountered unless it was\nrezzed by Awakening Center. [Official FAQ]",
+      "supersededBy": 5
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Only one piece of hosted ice on Awakening Center can be\nencountered per run. [Official FAQ]"
+      "text": "Only one piece of hosted ice on Awakening Center can be\nencountered per run. [Official FAQ]",
+      "supersededBy": 5
     },
     {
       "dateUpdate": "2017-04-09",
@@ -26,15 +28,28 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Ice on Awakening Center are in the server and do not count as ice\nprotecting the server. [Official FAQ]"
+      "text": "Ice on Awakening Center are in the server and do not count as ice\nprotecting the server. [Official FAQ]",
+      "supersededBy": 5
     },
     {
-      "dateUpdate": "2021-10-11",
-      "rulesTeamVerified": false,
-      "source": "unattributed",
-      "sourceIds": [],
+      "dateUpdate": "2025-11-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "Can the Runner use [Tāo Salonga](/en/card/30019) to swap a piece of ice protecting a server with ice hosted on ​[Awakening Center​](/en/card/03021)?",
       "answer": "Yes, but only if that piece of ice is a rezzed ​**bioroid​**, because [Awakening Center​](/en/card/03021) is only a legal location for ​**bioroid​** ice. If the ice is unrezzed, the Runner cannot demonstrate that the swap is legal. It does not matter if the ice was exposed earlier in the game or is otherwise known by the Runner; it only matters whether the Runner is allowed to see the ​**bioroid​** subtype at the time Tāo’s ability resolves. If a rezzed **bioroid​** is swapped this way, the Corp will not be able to pay the cost to force the Runner to encounter it with [Awakening Center​](/en/card/03021)​’s second ability unless another effect derezzes the ​**bioroid​**."
+    },
+    {
+      "dateUpdate": "2025-11-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use Oversight AI to rez a piece of ice on Awakening Center?",
+      "answer": "Yes. Ice hosted on Awakening Center can be rezzed through other card effects like Oversight AI, but a rezzed piece of ice cannot be encountered unless it was rezzed by Awakening Center.\n\nCan the Corp host multiple pieces of ice on Awakening Center?\n\nYes, but only one piece of hosted ice on Awakening Center can be encountered per run.\n\nCan the Corp use Tyr's Hand on Bioroid ice hosted on Awakening Center?\n\nNo. Ice on Awakening Center are in the root of the server and do not count as ice protecting the server.\n\nUpdated (2025.11)."
     }
   ]
 }

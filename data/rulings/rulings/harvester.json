@@ -2,15 +2,14 @@
   "cardId": "harvester",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nDoes the Runner have to discard before or after drawing 3 cards from Harvester?",
-      "answer": "Resolve the text of each subroutine in the order it appears. First the Runner draws 3 cards, then they must discard to their maximum hand size.\n\nIf the Runner does not draw 3 cards due to Harvester’s subroutine effect, must they still discard cards?",
-      "followUpCut": true
+      "answer": "Resolve the text of each subroutine in the order it appears. First the Runner draws 3 cards, then they must discard to their maximum hand size.\n\nIf the Runner does not draw 3 cards due to Harvester’s subroutine effect, must they still discard cards?\n\nYes. Each effect is separate from the other. “Then” does not imply any conditionality to the discard effect, it only indicates the order of resolution.\n\nDoes the Runner flatline if they have a negative hand size when Harvester’s subroutine resolves?\n\nNo. The Runner only loses the game from having a negative hand size at the end of their turn. If the Runner’s hand size is negative when Harvester’s subroutine resolves, they just discard all the cards in their grip."
     }
   ]
 }

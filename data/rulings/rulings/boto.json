@@ -1,0 +1,15 @@
+{
+  "cardId": "boto",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Banner during an encounter with Boto, can the Corp trash cards from HQ with the second and third subroutine?",
+      "answer": "Yes, the Corp can still trash cards from HQ, but this will not end the run."
+    }
+  ]
+}

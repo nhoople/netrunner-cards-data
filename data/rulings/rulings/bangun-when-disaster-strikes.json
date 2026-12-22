@@ -1,0 +1,45 @@
+{
+  "cardId": "bangun-when-disaster-strikes",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner makes a successful run and uses Whistleblower to name an agenda that is faceup in the root of the attacked server. When they then access that agenda, do they take meat damage and a tag from BANGUN’s ability?",
+      "answer": "No. When the access timing structure begins, the abilities on Whistleblower and BANGUN both become pending. Since it is the Runner’s turn, they resolve their pending abilities first, and Whistleblower's ability ends the access by having the Runner steal the agenda. If a timing structure ends while the reaction window for the beginning of that timing structure is still open, that window is closed and any abilities that are still pending in that window—like BANGUN's ability in this situation—do not resolve."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner accesses a faceup agenda. Can they use Sebastião Souza Pessoa to install a connection resource before BANGUN’s ability does 2 meat damage?",
+      "answer": "No. Sebastião Souza Pessoa's ability does not meet its trigger condition until the damage has already resolved."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If an agenda is scored or stolen while the Runner has a copy of Hermes installed, can they choose an agenda that was installed faceup with the ability on BANGUN to return to HQ?",
+      "answer": "No. Faceup agendas are neither rezzed or unrezzed."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing as BANGUN. Can they install agendas faceup with an operation that installs cards?",
+      "answer": "Yes."
+    }
+  ]
+}

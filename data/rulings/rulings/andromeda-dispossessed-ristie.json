@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "When the Runner mulligans with Andromeda, they draw\nanother starting hand of 9 cards. [Official FAQ]"
+      "text": "When the Runner mulligans with Andromeda, they draw\nanother starting hand of 9 cards. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-01-15",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow many cards does the Runner draw if they take a mulligan?",
+      "answer": "When the Runner mulligans with Andromeda, they draw another starting hand of 9 cards.\n\nUpdated (2026.01)."
     }
   ]
 }

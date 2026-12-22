@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Leela steals an agenda while accessing multiple cards from HQ,\nshe adds a card to HQ before continuing to access more cards. [Official FAQ] [Typically, the Corp player would shuffle this card into their HQ before continuing with accesses.]"
+      "text": "If Leela steals an agenda while accessing multiple cards from HQ,\nshe adds a card to HQ before continuing to access more cards. [Official FAQ] [Typically, the Corp player would shuffle this card into their HQ before continuing with accesses.]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf Leela breaches HQ with 1 additional access from Docklands Pass what happens if she steals an agenda during this breach?",
+      "answer": "Leela adds a card to HQ before accessing the second card. The Corp should randomize that card with the other cards in HQ that have not yet been accessed during this breach. The Runner does not get information about whether their remaining accesses include the card that was just added to HQ.\n\nUpdated (2024.11)."
     }
   ]
 }

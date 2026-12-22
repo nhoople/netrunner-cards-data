@@ -1,0 +1,15 @@
+{
+  "cardId": "n-pot",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Do N-Pot's subroutines still exist if the relevant threat level has not been reached?",
+      "answer": "Yes. The subroutines may have no effect, but they still affect whether or not the Runner fully breaks the ice, count as a subroutine resolving for Ryō “Phoenix” Ōno’s ability, and so on."
+    }
+  ]
+}

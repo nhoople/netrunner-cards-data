@@ -1,0 +1,75 @@
+{
+  "cardId": "tsakhia-bankhar-gantulga",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Klevetnik interact with Tsakhia “Bankhar” Gantulga?",
+      "answer": "If the Corp uses Klevetnik to remove abilities from Tsakhia “Bankhar” Gantulga, it will not be able to replace any subroutines with “[subroutine] Do 1 net damage.” that turn."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner encounters Konjin as the first ice on the chosen server, does Tsakhia “Bankhar” Gantulga’s ability apply during the forced encounter?",
+      "answer": "Yes. The encounter with Konjin is still active while resolving the forced encounter."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Tsakhia “Bankhar” Gantulga work on a subroutine resolved with ZATO City Grid?",
+      "answer": "No. The encounter ends when the ice is trashed, so Tsakhia “Bankhar” Gantulga’s ability is no longer applicable by the time the subroutine resolves."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How long does the choice of server chosen by Tsakhia “Bankhar” Gantulga last?",
+      "answer": "The choice of server is maintained until the end of the turn."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is the net damage from Tsakhia “Bankhar” Gantulga’s replacement subroutine caused by the encountered ice, or Tsakhia “Bankhar” Gantulga? If the runner has Persephone or First Responders installed, can they use those abilities?",
+      "answer": "The encountered ice is the source of the “{sub} Do 1 net damage.” subroutine, meaning the runner can use First Responders and Persephone."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner plays Inside Job to bypass the first ice protecting a server, does Tsakhia “Bankhar” Gantulga’s ability apply to the next ice encountered?",
+      "answer": "No. The encounter with the ice bypassed using Inside Job still counts as the first encounter."
+    },
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Tsakhia “Bankhar” Gantulga work only for the first ice, or all the ice protecting the chosen server?",
+      "answer": "Tsakhia “Bankhar” Gantulga’s ability only applies to the first encounter of the first run against the chosen server that turn."
+    }
+  ]
+}

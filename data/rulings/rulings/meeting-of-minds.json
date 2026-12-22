@@ -1,0 +1,15 @@
+{
+  "cardId": "meeting-of-minds",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner reveal the same card they found with the search in Meeting of Minds’s first ability as part of the credit gain effect in its second ability?",
+      "answer": "Yes."
+    }
+  ]
+}

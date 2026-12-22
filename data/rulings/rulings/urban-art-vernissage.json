@@ -1,0 +1,25 @@
+{
+  "cardId": "urban-art-vernissage",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does \"non-virus trojan program\" mean a program that is not a virus and not a trojan?",
+      "answer": "No, it means \"a trojan program that is not a virus\"."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is a trojan hosted on Magnet an eligible target for Urban Art Vernissage?",
+      "answer": "Yes."
+    }
+  ]
+}

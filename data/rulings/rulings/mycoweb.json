@@ -1,0 +1,15 @@
+{
+  "cardId": "mycoweb",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Mycoweb becomes a sentry, perhaps because a copy of Chromatophores is hosted on it, can its third subroutine resolve itself?",
+      "answer": "Yes. The Corp can have the third subroutine resolve arbitrarily many times, but then they must continue the game by resolving a different subroutine, which could still be one of Mycoweb's other subroutines."
+    }
+  ]
+}

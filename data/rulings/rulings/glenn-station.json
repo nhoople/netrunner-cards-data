@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If Glenn Station is forfeited, any card hosted on it is trashed. [Official FAQ]"
+      "text": "If Glenn Station is forfeited, any card hosted on it is trashed. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Glenn Station can only host a card through its click ability. [Official FAQ]"
+      "text": "Glenn Station can only host a card through its click ability. [Official FAQ]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Corp rezzes Archer and forfeits Glenn Station, what happens to the card it is hosting?",
+      "answer": "If Glenn Station is forfeited, any card hosted on it is trashed.\n\nCan the Corp host a card when they score Glenn Station?\n\nNo. Glenn Station can only host a card through its click ability.\n\nUpdated (2024.10)."
     }
   ]
 }

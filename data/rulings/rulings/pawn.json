@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Pawn can move onto a piece of ice hosting another **caïssa**, but other\n**caïssa** programs cannot move onto a piece of ice hosting Pawn. [Official FAQ]"
+      "text": "Pawn can move onto a piece of ice hosting another **caïssa**, but other\n**caïssa** programs cannot move onto a piece of ice hosting Pawn. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -18,6 +19,16 @@
         "official_faq"
       ],
       "text": "The Runner cannot choose the Pawn that is being trashed as the\nprogram to install with Pawn because the trash and install are part\nof the same effect. [Official FAQ]"
+    },
+    {
+      "dateUpdate": "2025-05-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow does Pawn move when the runner makes a successful run and can it move onto a pice of ice hosting a caïssa?",
+      "answer": "Pawn can move to any piece of ice as instructed including one hosting another caïssa, but other caïssa programs cannot move onto a piece of ice hosting Pawn.\n\nUpdated (2025.05)."
     }
   ]
 }

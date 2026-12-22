@@ -19,7 +19,28 @@
         "nsg_rules_team"
       ],
       "question": "When the Corp has a scored [Braintrust](https://netrunnerdb.com/en/card/20094) with 1 agenda counter, and forfeits it to rez [Archer](), how much does the Corp pay for rezzing [Archer](https://netrunnerdb.com/en/card/31075)?",
-      "answer": "It costs 3<span class=\"icon icon-credit\"></span> plus the forfeit of [Braintrust](https://netrunnerdb.com/en/card/20094). The decision of what you use to pay is made upfront and then the cost is paid simultaneously. The [Braintrust](https://netrunnerdb.com/en/card/20094) ability applies while deciding what to pay for the cost."
+      "answer": "It costs 3<span class=\"icon icon-credit\"></span> plus the forfeit of [Braintrust](https://netrunnerdb.com/en/card/20094). The decision of what you use to pay is made upfront and then the cost is paid simultaneously. The [Braintrust](https://netrunnerdb.com/en/card/20094) ability applies while deciding what to pay for the cost.",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2026-05-08",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen the Corp has a scored Braintrust with 1 agenda counter, and forfeits it to rez Archer, how much does the Corp pay for rezzing Archer?",
+      "answer": "It costs 3 plus the forfeit of Braintrust. The decision of what you use to pay is made upfront and then the cost is paid simultaneously. The Braintrust ability applies while deciding what to pay for the cost.\n\nUpdated (2026.05)."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays S-Dobrado, bypasses a piece of ice, and continues to approach the next ice. The Corp rezzes Archer, lowering the threat level below 4. Can the second S-Dobrado ability still be used?",
+      "answer": "No. In order for the Runner to trigger S-Dobrado’s threat ability, it must be active when the second encounter begins, and it is no longer active after the Corp forfeits an agenda to pay Archer’s additional cost. The Runner cannot spend [click] to bypass Archer."
     }
   ]
 }

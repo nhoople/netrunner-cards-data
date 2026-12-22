@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
       "answer": "No. It is assumed that the Corp's deck is legal, and the influence value on the card is irrelevant for the purposes of gameplay.\n\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner accesses an Alliance card from HQ, is the Corp required to tell the Runner how much influence that card is worth in their deck? What about if the Runner accesses an Alliance card from R&D?",
+      "answer": "No. It is assumed that the Corp's deck is legal, and the influence value on the card is irrelevant for the purposes of gameplay.\n\nUpdated (2024.06)."
+    },
+    {
+      "dateUpdate": "2024-06-27",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nWhat happens if the Corp no longer has enough cards in their deck to satisfy the Alliance requirement for a card due to cards being removed from the game?",
+      "answer": "Nothing happens. Just like with Cerebral Static against The Professor, the deck building aspect of a card only matters during deck building and not during the game."
     }
   ]
 }

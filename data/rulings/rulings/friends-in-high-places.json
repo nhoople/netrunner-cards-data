@@ -2,15 +2,14 @@
   "cardId": "friends-in-high-places",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2023-12-08",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nHow does \"After you resolve this operation, end your action phase.\" on terminal operations like Friends in High Places work?",
-      "answer": "Immediately after the operation resolves and is trashed from playing it, \"after you resolve this operation\" triggers meet their trigger condition. Ending the action phase then advances the game to the discard phase. This skips the paid ability window that would normally follow the end of an action, ceases the resolution of any other pending abilities or effects, and invalidates any conditional abilities. If the operation was played as part of a card ability, any remaining effects from that card ability immediately stop resolving as well.\n\nIf the Corp plays Friends in High Places as the first operation for [Subcontract](/en/card/10113), what happens?",
-      "followUpCut": true
+      "answer": "Immediately after the operation resolves and is trashed from playing it, \"after you resolve this operation\" triggers meet their trigger condition. Ending the action phase then advances the game to the discard phase. This skips the paid ability window that would normally follow the end of an action, ceases the resolution of any other pending abilities or effects, and invalidates any conditional abilities. If the operation was played as part of a card ability, any remaining effects from that card ability immediately stop resolving as well.\n\nIf the Corp plays Friends in High Places as the first operation for [Subcontract](/en/card/10113), what happens?\n\nThe game advances to the discard phase following the resolution and trashing of Friends in High Places. The paid ability window that would normally follow the action of playing Subcontract is skipped, and no pending abilities or triggers are resolved - including the playing of a second operation with Subcontract. The played Subcontract is immediately trashed by the game because its resolution is ceased and considered complete.\n\nIf the Corp plays Friends in High Places as one of the operations looked at by Accelerated Diagnostics, what happens?\n\nThe game advances to the discard phase following the resolution and trashing of Friends in High Places. The paid ability window that would normally follow the action of playing Accelerated Diagnostics is skipped, and no pending abilities or triggers are resolved - including the playing or trashing of any remaining cards looked at by Accelerated Diagnostics. The played Accelerated Diagnostics is immediately trashed by the game because its resolution is ceased and considered complete."
     }
   ]
 }

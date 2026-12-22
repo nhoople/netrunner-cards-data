@@ -1,0 +1,25 @@
+{
+  "cardId": "isaac-liberdade",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Isaac Liberdade is swapped with a card in the root of another server using Daruma, does that count as moving to the root of a server?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Isaac Liberdade place an advancement counter when he is first installed?",
+      "answer": "No, Isaac Liberdade is unrezzed and inactive when initially installed."
+    }
+  ]
+}

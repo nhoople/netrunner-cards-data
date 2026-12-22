@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nIf the Corp draws an agenda and a non-agenda with [Daily Business Show](/en/card/06086) and uses Political Dealings to install the agenda, is the Corp forced to return the non-agenda card to the bottom of R&D?",
       "answer": "No, the Corp can return the installed agenda to the bottom of R&D if desired, as the game still knows that it was drawn by Daily Business Show.\n\nIf the Corp draws two agendas with Daily Business Show and uses Political Dealings to install both agendas, is the Corp forced to return one of the installed agendas to the bottom of R&D?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-08-21",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Corp draws an agenda and a non-agenda with Daily Business Show and uses Political Dealings to install the agenda, is the Corp forced to return the non-agenda card to the bottom of R&D?",
+      "answer": "Yes. The Corp draws an additional card and chooses to use Political Dealings to install the agenda. The Corp must return the other card still in HQ because the installed agenda is a different object and no longer considered a drawn card.\n\nIf the Corp draws two agendas with Daily Business Show and uses Political Dealings to install both agendas, is the Corp forced to return one of the installed agendas to the bottom of R&D?\n\nNo. Both installed agendas become different objects and they are no longer considered drawn cards once they are installed.\n\nUpdated (2024.08)."
+    },
+    {
+      "dateUpdate": "2024-08-21",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nCan the Corp use Political Dealings to reveal and install the agenda found with Fast Track?",
+      "answer": "No. Adding a card to HQ is not the same as drawing a card."
     }
   ]
 }

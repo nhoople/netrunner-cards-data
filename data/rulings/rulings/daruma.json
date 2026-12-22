@@ -11,7 +11,29 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Corp use a Daruma that is installed in the root of a central server?",
       "answer": "No. Daruma swaps out a card installed in the same server from which it was trashed. There are no cards installed in central servers, only the inactive cards in the Corp’s hand/deck/discard and the cards installed in the root.\n\nWhat about using Daruma in a remote server to swap something into the root of a central server?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2023-09-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use a Daruma that is installed in the root of a central server?",
+      "answer": "Yes, as long as there was another upgrade installed in that central server. Daruma swaps out a card installed in the same server from which it was trashed.\n\nWhat about using Daruma in a remote server to swap something into the root of a central server?\n\nYes.\n\nUpdated (2023.09)."
+    },
+    {
+      "dateUpdate": "2023-04-15",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "ufaq_24",
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ 24 [Michael Boggs]\nIf the Corp uses Daruma to swap a card hosting tokens or other cards with a card in HQ, what happens to the hosted items?",
+      "answer": "As their host has become uninstalled, they are all immediately and unpreventably trashed.\n\nIf the Corp uses Daruma to swap a card hosting tokens or other cars with another installed card, what happens to the hosted items?\n\nThe host relationship remains intact as the host has not been uninstalled; it has simply moved to a new position in play.\n\nCan the Corp swap an upgrade out for an asset or agenda in HQ or another server if there is already an asset or agenda in the Daruma server? What about swapping in a second region?\n\nNo. The Corp must still follow any applicable restrictions from card abilities and game rules."
     }
   ]
 }

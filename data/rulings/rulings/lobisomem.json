@@ -1,0 +1,15 @@
+{
+  "cardId": "lobisomem",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How many power counters does the Runner spend to break multiple barrier subroutines with Lobisomem's second interface ability?",
+      "answer": "The Runner can use 1 power counter to break multiple barrier subroutines with the interface ability."
+    }
+  ]
+}

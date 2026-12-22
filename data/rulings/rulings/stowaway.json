@@ -1,0 +1,15 @@
+{
+  "cardId": "stowaway",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Illumination to install Stowaway, will they gain 2 credits on that run?",
+      "answer": "No. Stowaway was not active when the run was declared successful, so it did not see its trigger condition being met."
+    }
+  ]
+}

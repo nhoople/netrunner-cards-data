@@ -1,0 +1,15 @@
+{
+  "cardId": "tocsin",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Tocsin to search R&D and finds a piece of ice that is both a barrier and a sentry. Can they also find a second piece of ice?",
+      "answer": "Yes. The Corp can choose to count a piece of ice with both relevant subtypes as either the barrier they are looking for or the sentry they are looking for, and they can also find a piece of ice with the other subtype."
+    }
+  ]
+}

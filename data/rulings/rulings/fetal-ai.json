@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner must pay the 2<span class=\"icon icon-credit\"></span> to steal Fetal AI from Archives. [Official FAQ]"
+      "text": "The Runner must pay the 2<span class=\"icon icon-credit\"></span> to steal Fetal AI from Archives. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-03-20",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat happens if the Runner access Fetal AI from Archives?",
+      "answer": "If the Runner wants to steal Fetal AI from Archives, they must pay 2[credit].\n\nUpdated (2026.03)."
     }
   ]
 }

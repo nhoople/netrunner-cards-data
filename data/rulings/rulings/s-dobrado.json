@@ -1,0 +1,25 @@
+{
+  "cardId": "s-dobrado",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays S-Dobrado, bypasses a piece of ice, and continues to approach the next ice. The Corp rezzes Archer, lowering the threat level below 4. Can the second S-Dobrado ability still be used?",
+      "answer": "No. In order for the Runner to trigger S-Dobrado’s threat ability, it must be active when the second encounter begins, and it is no longer active after the Corp forfeits an agenda to pay Archer’s additional cost. The Runner cannot spend [click] to bypass Archer."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner plays S-Dobrado to run a central server defended by 1 piece of ice, and accesses Ganked!. If the threat level is at least 4, can the runner spend a click to bypass the ice they are forced to encounter?",
+      "answer": "Yes."
+    }
+  ]
+}

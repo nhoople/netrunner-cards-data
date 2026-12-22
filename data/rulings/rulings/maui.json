@@ -2,15 +2,14 @@
   "cardId": "maui",
   "rulings": [
     {
-      "dateUpdate": "2017-06-23",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-04-12",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nDoes the Runner place credits on Māui when they install it if there are pieces of ice currently protecting HQ?",
-      "answer": "Yes. The value of X is already greater than 0 when Māui is installed, so credits up to that X value are immediately placed on it.\n\nIf the Corp installs another piece of ice protecting HQ during a run on HQ, does Māui gain an additional credit for use immediately?",
-      "followUpCut": true
+      "answer": "Yes. The value of X is already greater than 0 when Māui is installed, so credits up to that X value are immediately placed on it.\n\nIf the Corp installs another piece of ice protecting HQ during a run on HQ, does Māui gain an additional credit for use immediately?\n\nNo. The number of pieces of ice protecting HQ sets the value of X, but credits are only replaced up to that X value at the beginning of the Runner's turn.\n\nIf a piece of ice protecting HQ is trashed during a run on HQ, does Māui ever lose a credit?\n\nNo. The number of pieces of ice protecting HQ sets the value of X, but does not affect the credits currently hosted on Māui. Cards with recurring credits only ever get refilled up to the indicated value, the recurring credit mechanic never removes credits that are already there."
     }
   ]
 }

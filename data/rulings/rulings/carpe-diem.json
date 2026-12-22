@@ -29,7 +29,18 @@
         "nsg_rules_team"
       ],
       "question": "If the Runner makes a successful run on a server that later becomes their mark with [Carpe Diem](/en/card/33012), will “the first time each turn you make a successful run on your mark” abilities resolve?",
-      "answer": "No. To meet these abilities’ trigger conditions, the Runner must make a successful run on a server while that server is their mark. A previous successful run made before the attacked server became the Runner’s mark will not retroactively become a run on their mark. The Runner can still trigger these abilities by running the server again after it becomes their mark."
+      "answer": "No. To meet these abilities’ trigger conditions, the Runner must make a successful run on a server while that server is their mark. A previous successful run made before the attacked server became the Runner’s mark will not retroactively become a run on their mark. The Runner can still trigger these abilities by running the server again after it becomes their mark.",
+      "supersededBy": 4
+    },
+    {
+      "dateUpdate": "2025-01-24",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner makes a successful run on a server that later becomes their mark with Carpe Diem, what happens to “the first time each turn you make a successful run on your mark” abilities on their installed cards?",
+      "answer": "To meet these abilities’ trigger conditions, the Runner must make a successful run on a server while that server is their mark. A previous successful run made before the attacked server became the Runner’s mark will not retroactively become a run on their mark. The Runner can still trigger these abilities during the next successful run on that server after it becomes their mark, which could be the run allowed by Carpe Diem itself."
     }
   ]
 }

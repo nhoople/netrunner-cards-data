@@ -1,0 +1,25 @@
+{
+  "cardId": "nuvem-sa-law-of-the-land",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Nuvem SA: Law of the Land gain 2[credit] and look at the top card of R&D after resolving a terminal operation?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can Nuvem SA: Law of the Land gain 2[credit] if they trash a card from R&D due to Marrow's sabotage ability?",
+      "answer": "Yes, sabotage from Marrow occurs on the Corp’s turn, so it meets the trigger condition for Nuvem SA: Law of the Land to gain 2[credit]."
+    }
+  ]
+}

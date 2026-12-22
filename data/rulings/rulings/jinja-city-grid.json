@@ -2,16 +2,25 @@
   "cardId": "jinja-city-grid",
   "rulings": [
     {
-      "dateUpdate": "2018-02-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-29",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_20",
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 20](http://ancur.wikia.com/wiki/Down_the_White_Nile_UFAQ) [Michael Boggs]\nIf the Corp plays [Anonymous Tip](/en/card/20118), do they draw all the cards at once and then decide which ice to install with Jinja City Grid, or do they draw the cards one at a time and decide as ice is drawn whether or not to install any of those ice?",
-      "answer": "Drawing multiple cards at once is a batch effect. The Corp draws all three cards, then Jinja City Grid meets its trigger condition simultaneously for each drawn piece of ice. The Corp decides the order in which to trigger the instances of Jinja City Grid's ability, and thus the order in which to install the drawn ice.\n\nIf the Runner initiates a run on a server with Jinja City Grid and the Corp has a scored [Advanced Concept Hopper](/en/card/10011), will the Runner approach an ice drawn with Advanced Concept Hopper and installed with Jinja City Grid?",
-      "followUpCut": true
+      "answer": "Drawing multiple cards at once is a batch effect. The Corp draws all three cards, then Jinja City Grid meets its trigger condition simultaneously for each drawn piece of ice. The Corp decides the order in which to trigger the instances of Jinja City Grid's ability, and thus the order in which to install the drawn ice.\n\nIf the Runner initiates a run on a server with Jinja City Grid and the Corp has a scored [Advanced Concept Hopper](/en/card/10011), will the Runner approach an ice drawn with Advanced Concept Hopper and installed with Jinja City Grid?\n\nYes. Advanced Concept Hopper meets its trigger condition at step 1 of the run, so by the time the Runner begins approaching ice in step 2, the newly installed piece of ice will be the outermost piece."
+    },
+    {
+      "dateUpdate": "2024-03-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Corp has both Jinja City Grid and Daily Business Show rezzed, and they draw two pieces of ice, can they install both pieces of ice and avoid putting one on the bottom of R&D?",
+      "answer": "Yes. Both ice are treated as new objects when installed with Jinja City Grid, so Daily Business Show cannot put them on the bottom of R&D."
     }
   ]
 }

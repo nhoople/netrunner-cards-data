@@ -1,0 +1,15 @@
+{
+  "cardId": "hypoxia",
+  "rulings": [
+    {
+      "dateUpdate": "2023-03-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is Hypoxia’s click reduction effect cumulative with other effects like MCA Austerity Policy?",
+      "answer": "Yes."
+    }
+  ]
+}

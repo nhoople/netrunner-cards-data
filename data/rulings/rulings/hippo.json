@@ -2,8 +2,8 @@
   "cardId": "hippo",
   "rulings": [
     {
-      "dateUpdate": "2018-08-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-03-08",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "ufaq_24",
@@ -11,6 +11,36 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Runner trash [Mirāju](/en/card/12071) with Hippo? If they do, are they moved to Archives?",
       "answer": "Yes, Hippo can be used after breaking the subroutine on Mirāju, and the Runner will not be moved to Archives. Mirāju's ability checks whether the Runner broke its printed subroutine at the time they would pass it (Step 4 of the run). Since Hippo's ability triggers as soon as all subroutines are broken (in step 3.1), Mirāju is no longer active in order to replace passing with moving to Archives."
+    },
+    {
+      "dateUpdate": "2024-07-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner fully breaks the outermost piece of ice protecting R&D during a run on R&D. Later in the turn, they fully break the outermost piece of ice protecting HQ during a run on HQ. Can the Runner use Hippo to trash the ice protecting HQ?",
+      "answer": "No. Hippo meets its trigger condition the first time the Runner fully breaks a piece of ice that is currently the outermost piece of ice protecting a server being attacked. It does not meet its trigger condition separately for different servers."
+    },
+    {
+      "dateUpdate": "2024-07-19",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner fully breaks a piece of ice during a forced encounter (such as an encounter created by Konjin), can they trash that ice with Hippo?",
+      "answer": "Only if that ice is the outermost piece of ice protecting the attacked server and Hippo's trigger condition has not been met in a previous encounter this turn."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Hippo to trash Tatu-Bola, can the Corp swap Tatu-Bola with an ice from HQ?",
+      "answer": "No. Tatu-Bola is in Archives and is not active by the time the Runner passes its former position."
     }
   ]
 }

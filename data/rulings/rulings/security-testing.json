@@ -19,7 +19,18 @@
         "nsg_rules_team"
       ],
       "question": "If breaching HQ is replaced with another effect, such as gaining 2<span class=\"icon icon-credit\"></span> with [Security Testing](https://netrunnerdb.com/en/card/31024), will the Runner get the additional access with [Docklands Pass](https://netrunnerdb.com/en/card/30013) if they make a successful run on HQ again later in the turn?",
-      "answer": "Yes. “The first time you breach HQ” refers to a breach actually taking place, not just reaching the “Breach the attacked server.” step of the run."
+      "answer": "Yes. “The first time you breach HQ” refers to a breach actually taking place, not just reaching the “Breach the attacked server.” step of the run.",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2025-02-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf breaching HQ is replaced with another effect, such as gaining 2[credit] with Security Testing, will the Runner get the additional access with Docklands Pass if they make a successful run on HQ again later in the turn?",
+      "answer": "Yes. \"The first time you breach HQ\" refers to a breach actually taking place, not just reaching the breach step of the run.\n\nUpdated (2025.02)."
     }
   ]
 }

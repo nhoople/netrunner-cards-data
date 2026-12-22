@@ -1,0 +1,25 @@
+{
+  "cardId": "slash-and-burn-agriculture",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Is Slash and Burn Agriculture trashed faceup when using its expendable ability?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Where is Slash and Burn Agriculture’s expendable ability active?",
+      "answer": "Slash and Burn Agriculture’s ability is active if the agenda is in HQ. It is not active in your score area or anywhere else."
+    }
+  ]
+}

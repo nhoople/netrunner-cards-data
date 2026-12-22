@@ -1,0 +1,25 @@
+{
+  "cardId": "ritual",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner spends their last [click] to play Ritual. How many cards do they draw?",
+      "answer": "The Runner will draw 0 cards."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner spends their first [click] to play Ritual. How many cards do they draw?",
+      "answer": "The Runner draws 3 cards.The Runner starts their turn with 4[click] by default, and the 1[click] in the cost of the basic action to play an event has already been spent before Ritual's ability resolves, so the Runner has 3[click] remaining."
+    }
+  ]
+}

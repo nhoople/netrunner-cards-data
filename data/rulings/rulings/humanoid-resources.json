@@ -1,0 +1,25 @@
+{
+  "cardId": "humanoid-resources",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp play Petty Cash from HQ with the ability on Humanoid Resources?",
+      "answer": "Yes, as long as the action on Humanoid Resources is the first action the Corp has taken on their turn."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Humanoid Resources to install a card in the root of a server with a rezzed Tranquility Home Grid, can they draw a card with Tranquility Home Grid's ability before they decide the second card to install?",
+      "answer": "Yes. The Corp does not have to choose the second card to install (or even whether to install another card at all) until the first installation is completed, including resolving abilities that meet their trigger conditions from that installation. The Corp could, for example, choose to install the card they just drew with Tranquility Home Grid."
+    }
+  ]
+}

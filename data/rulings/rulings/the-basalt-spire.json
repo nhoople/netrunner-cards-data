@@ -1,0 +1,15 @@
+{
+  "cardId": "the-basalt-spire",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp triggers The Basalt Spire’s paid ability, can they choose the card trashed from R&D as part of paying its cost as the card to add from Archives to HQ?",
+      "answer": "Yes."
+    }
+  ]
+}

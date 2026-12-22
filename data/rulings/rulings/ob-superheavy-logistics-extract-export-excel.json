@@ -159,7 +159,8 @@
         "nsg_rules_team"
       ],
       "question": "Can the Corp trash [Reconstruction Contract](/en/card/21020) to use its paid ability, install a card with [Ob Superheavy Logistics](/en/card/33057), and then resolve the ability to place an advancement counter on the card that was just installed?",
-      "answer": "Yes, but there must be a card the Corp can advance installed before they begin this process. If there are no installed cards the Corp can advance, the game does not consider [Reconstruction Contract](/en/card/21020)’s ability to have the potential to change the game state."
+      "answer": "Yes, but there must be a card the Corp can advance installed before they begin this process. If there are no installed cards the Corp can advance, the game does not consider [Reconstruction Contract](/en/card/21020)’s ability to have the potential to change the game state.",
+      "supersededBy": 27
     },
     {
       "dateUpdate": "2022-11-20",
@@ -169,7 +170,8 @@
         "nsg_rules_team"
       ],
       "question": "Can the Corp trash [Calibration Testing](/en/card/21017) to use its ability, install a card with [Ob Superheavy Logistics](/en/card/33057), and then resolve the ability to place an advancement counter on the card that was just installed? Does it matter what other cards are in the root of the server with [Calibration Testing](/en/card/21017) when they begin this process?",
-      "answer": "Yes, the Corp can do this, as long as the new card is installed in the root of the same server from which [Calibration Testing](/en/card/21017) is trashed. It is not relevant whether other cards are installed in the root of the server. The game checks if [Calibration Testing](/en/card/21017)’s ability has the potential to change the game state before the card is trashed, so it sees [Calibration Testing](/en/card/21017) itself as a potential target and allows the Corp to use the ability."
+      "answer": "Yes, the Corp can do this, as long as the new card is installed in the root of the same server from which [Calibration Testing](/en/card/21017) is trashed. It is not relevant whether other cards are installed in the root of the server. The game checks if [Calibration Testing](/en/card/21017)’s ability has the potential to change the game state before the card is trashed, so it sees [Calibration Testing](/en/card/21017) itself as a potential target and allows the Corp to use the ability.",
+      "supersededBy": 26
     },
     {
       "dateUpdate": "2022-11-20",
@@ -210,6 +212,66 @@
       ],
       "question": "If the Corp uses [Ob Superheavy Logistics](/en/card/33057) to search for [Spin Doctor](/en/card/30053), do they shuffle R&D before or after drawing cards with [Spin Doctor](/en/card/30053)’s first ability?",
       "answer": "The shuffle happens before drawing cards. When searching their deck, players set aside any cards found by the search and shuffle immediately, before resolving further instructions that act on the found cards. In particular, in this case the Corp shuffles before [Spin Doctor](/en/card/30053) is installed and rezzed."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Ob Superheavy Logistics. They pay the additional cost to score Azef Protocol, trashing an installed card. The Corp triggers Ob Superheavy Logistics, searching for a piece of ice, installing and rezzing it. The Runner, playing Barry “Baz” Wong, installs Word on the Street. What happens?",
+      "answer": "* If the Corp installed Azef Protocol this turn, they have already paid the costs to score Azef Protocol, and the additional cost from Word on the Street is no longer applicable. Word on the Street will remain installed after Azef Protocol is scored.\n* If the Corp did not install Azef Protocol this turn, Word on the Street is active when the Corp actually scores Azef Protocol, so its second ability will resolve. The Runner will trash Word on the Street, gain 4[credit], and draw 1 card."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp is playing Ob Superheavy Logistics. Can the Corp trash a 5-cost card and use Ob Superheavy Logistics to search for Biawak if they forfeit an agenda to pay for part of Biawak's rez cost?",
+      "answer": "No. Regardless of how the card was paid for, Biawak's printed rez cost is 14."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp rezzes Stavka and trashes a rezzed 3-cost card. Then they use Ob Superheavy Logistics: Extract. Export. Excel. to install and rez Hafrún. Finally, the Corp chooses to trash 1 card from HQ to use Hafrún's effect. When during this sequence could Barry “Baz” Wong install Boomerang? Can the Runner install Boomerang after Hafrún's ability resolves?",
+      "answer": "The Runner can use Barry “Baz” Wong to install Boomerang either after Stavka is rezzed or after Hafrún is rezzed. In both cases, the active player’s abilities resolve first (the Runner). If the Runner uses Barry “Baz” Wong after Stavka is rezzed, they can install Boomerang before the Corp searches for Hafrún. If the Runner uses Barry “Baz” Wong after Hafrún is rezzed, they can install Boomerang before Hafrún's ability resolves. The Runner cannot install Boomerang at a time that would prevent Hafrún from targeting it."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner steals an agenda from a server protected by Lamplighter, and there are no other cards in the root of or protecting that server. When Lamplighter’s ability trashes it, can the Corp use Ob Superheavy Logistics to install and rez AMAZE Amusements in the root of that server?",
+      "answer": "No. The server ceases to exist in the same checkpoint that recognizes Ob Superheavy Logistics's trigger condition has been met, before the Corp searches for a card."
+    },
+    {
+      "dateUpdate": "2025-06-28",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp trash Calibration Testing to use its ability, install a card with Ob Superheavy Logistics, and then resolve the ability to place an advancement counter on the card that was just installed? Does it matter what other cards are in the root of the server with Calibration Testing when they begin this process?",
+      "answer": "Yes, the Corp can do this, as long as the new card is installed in the root of the same server from which Calibration Testing is trashed. It is not relevant whether other cards are installed in the root of the server."
+    },
+    {
+      "dateUpdate": "2025-06-28",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp trash Reconstruction Contract to use its paid ability, install a card with Ob Superheavy Logistics, and then resolve the ability to place an advancement counter on the card that was just installed?",
+      "answer": "Yes."
     }
   ]
 }

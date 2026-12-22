@@ -1,0 +1,25 @@
+{
+  "cardId": "off-the-books",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp has a remote server with a rezzed SanSan City Grid and a copy of Off the Books with 3 hosted advancement counters. When they score the Off the Books, does it get an agenda counter?",
+      "answer": "Yes. Off the Books had an advancement requirement of 2 when it was scored, so it had 1 “excess” advancement counter."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses the ability of Off the Books to add a card to HQ, but does not install it, leaving them with 6 cards in HQ. Does the Corp need to discard cards to reach their maximum hand size?",
+      "answer": "No. The discard step only happens once during a turn, and Off the Books resolves after that step has already passed."
+    }
+  ]
+}

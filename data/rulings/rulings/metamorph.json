@@ -10,7 +10,28 @@
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) UFAQ [Michael Boggs]\nCan the Corp use Metamorph to swap a card with an installation restriction like [Bamboo Dome](/en/card/12053) (install only in the root of R&D) to a different server?",
       "answer": "Yes. These restriction apply at the time they are installed and do not affect the card once installed.\n\nCan the Corp use Metamorph to swap an extra **region**, asset, or agenda into a server?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use Metamorph to swap a card with an installation restriction like Bamboo Dome (install only in the root of R&D) to a different server?",
+      "answer": "No. A card can only ever be swapped into a location it is normally allowed to occupy."
+    },
+    {
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### ANCUR UFAQ [Michael Boggs]\nCan the Corp use Metamorph to swap an extra region, asset, or agenda into a server?",
+      "answer": "No. The Corp must still follow any applicable restrictions from card abilities and game rules."
     }
   ]
 }

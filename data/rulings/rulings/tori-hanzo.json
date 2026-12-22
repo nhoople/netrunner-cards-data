@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The first net damage can be prevented/avoided before Tori Hanzō’s\nreplacement ability resolves. [Official FAQ]"
+      "text": "The first net damage can be prevented/avoided before Tori Hanzō’s\nreplacement ability resolves. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the first instance of net damage is prevented by another effect or\nreplaced with Tori Hanzō’s own effect, Tori Hanzō cannot trigger for\nthe remainder of the run. [Official FAQ]"
+      "text": "If the first instance of net damage is prevented by another effect or\nreplaced with Tori Hanzō’s own effect, Tori Hanzō cannot trigger for\nthe remainder of the run. [Official FAQ]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2025-03-07",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the first net damage is prevented/avoided, can before Tori Hanzō’s replacement ability resolve?",
+      "answer": "Yes, but it dependents on which player has priority. If the Runner is running on their turn and they prevent a net damage, then Tori Hanzō’s replacement ability cannot resolve. If the Runner is running on the Corp's turn (e.g. An Offer You Can’t Refuse), then Tori Hanzō’s replacement ability resolves before the Runner can prevent it.\n\nIf the first instance of net damage is prevented or replaced, can Tori Hanzō be used on the next net damage during the run?\n\nNo. The next net damage would not be the first net damage and Tori Hanzō would not be able to be used for the reminder of the run.\n\nUpdated (2025.03)."
     }
   ]
 }

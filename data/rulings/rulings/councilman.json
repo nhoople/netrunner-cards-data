@@ -2,15 +2,14 @@
   "cardId": "councilman",
   "rulings": [
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-07-18",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nIs the rez cost in Councilman's ability affected by constant abilities on cards such as [Breaker Bay Grid](/en/card/08040)?",
-      "answer": "Yes. Whenever an ability queries a value from the game, modifiers are taken into account unless otherwise noted.\n\nIs the rez cost in Councilman's ability affected by modifiers at the time of rez, such as from [Worlds Plaza](/en/card/08116)?",
-      "followUpCut": true
+      "answer": "Yes. Whenever an ability queries a value from the game, modifiers are taken into account unless otherwise noted.\n\nIs the rez cost in Councilman's ability affected by modifiers at the time of rez, such as from [Worlds Plaza](/en/card/08116)?\n\nNo. A modifier that is part of a non-constant ability only applies during the resolution of that ability.\n\nCan the Runner use Fall Guy to protect Councilman but still pay the rez cost and get the effect?\n\nNo. The Runner can use Fall Guy to prevent Councilman from being trashed, but then the derez effect will not resolve. \"If you do\" requires that both the credits are paid and the Councilman is trashed in order for the rest of the effect to resolve. Note that if the Runner chooses to use Councilman but then prevents it from being trashed, the credits are still paid.\n\nIf the Runner uses Councilman on Lakshmi Smartfabrics, does Lakshmi Smartfabrics still gain a power counter?\n\nIf it is the Runner’s turn, the Councilman resolves first. Lakshmi Smartfabrics will then be inactive when its ability would trigger, so that ability fails to resolve. If it is the Corp’s turn, Lakshmi Smartfabrics resolves first, so it will gain a power counter, which will remain hosted on it when it is derezzed."
     }
   ]
 }

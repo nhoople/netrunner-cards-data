@@ -1,0 +1,13 @@
+{
+  "cardId": "warm-reception",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": false,
+      "source": "unattributed",
+      "sourceIds": [],
+      "question": "When can the Corp derez Warm Reception to derez another installed card, assuming there is no ice protecting it?",
+      "answer": "The ability to derez is part of the “turn begins” conditional ability. It resolves directly after the Corp installs (or declines to install) a card from HQ with the previous part of Warm Reception’s ability."
+    }
+  ]
+}

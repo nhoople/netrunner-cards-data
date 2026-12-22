@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Aggressive Negotiation can be played if the Corp scores an agenda\nduring step 1.1 of their draw phase. [Official FAQ]"
+      "text": "Aggressive Negotiation can be played if the Corp scores an agenda\nduring step 1.1 of their draw phase. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2026-05-09",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIs there a way for the Corp to play Aggressive Negotiation as their first action?",
+      "answer": "Yes. A full advanced agenda can be scored during the Draw Phase, then Aggressive Negotiation can be played by the Corp as their first action.\n\nUpdated (2026.05)."
     }
   ]
 }

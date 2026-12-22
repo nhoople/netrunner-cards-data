@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The memory limit from Ekomind is modified by other card abilities\n(e.g. a Runner with 5 cards in his or her grip and an [Akamatsu Mem Chip](/en/card/01038) installed has 6<span class=\"icon icon-mu\"></span>). [Official FAQ]"
+      "text": "The memory limit from Ekomind is modified by other card abilities\n(e.g. a Runner with 5 cards in his or her grip and an [Akamatsu Mem Chip](/en/card/01038) installed has 6<span class=\"icon icon-mu\"></span>). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhat is the memory limit of the Runner with Ekomind, DZMZ Optimizer and 5 cards in grip?",
+      "answer": "Six. The memory limit from Ekomind is modified by other card abilities.\n\nUpdated (2024.11)."
     }
   ]
 }

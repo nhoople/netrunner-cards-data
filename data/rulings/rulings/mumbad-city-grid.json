@@ -2,15 +2,14 @@
   "cardId": "mumbad-city-grid",
   "rulings": [
     {
-      "dateUpdate": "2017-05-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-24",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nThe Runner passes a [Wall of Static](/en/card/01113) and uses [Copycat](/en/card/04025) to bounce to another Wall of Static on a different server. Can the Corp still use Mumbad City Grid to swap the original Wall of Static with another piece of ice protecting the original server?",
-      "answer": "No. The Runner is no longer passing that Wall of Static, so Mumbad City Grid's trigger condition has expired.\n\nIf a passed piece of ice protecting a server with Mumbad City Grid is uninstalled (e.g. [Paper Wall](/en/card/04059), or via a card effect like [False Echo](/en/card/04007)), what happens?",
-      "followUpCut": true
+      "answer": "No. The Runner is no longer passing that Wall of Static, so Mumbad City Grid's trigger condition has expired.\n\nIf a passed piece of ice protecting a server with Mumbad City Grid is uninstalled (e.g. [Paper Wall](/en/card/04059), or via a card effect like [False Echo](/en/card/04007)), what happens?\n\nNothing. The ice is no longer installed, and so Mumbad City Grid's trigger condition has expired. \"Another piece of ice protecting this server\" implies that both pieces of ice must be protecting the server in order for Mumbad City Grid to work.\n\nDo Susanoo-no-Mikoto and Mumbad City Grid work together?\n\nNo. If the subroutine on Susanoo-no-Mikoto resolves, passing Susanoo-no-Mikoto is replaced with running on Archives, so Mumbad City Grid never triggers.\n\nDuring a run, the Runner passes a Wall of Static and then passes an Enigma. When the Runner passes the Enigma, the Corp uses Mumbad City Grid to swap the Enigma with the Wall of Static. Does the Runner now approach the server or continue past the Enigma into an approach with the Wall of Static again?\n\nThe Runner approaches the server, as this is the next step of the run according to the Runner's position in the server.\n\nThe Runner runs on a server protected by two pieces of ice. They pass a Wall of Static and then pass an Enigma. Can the Corp use Mumbad City Grid to swap the Enigma and the Wall of Static, and then use The Twins to force the Runner to encounter the Enigma again from the outer position?\n\nYou can’t use The Twins after using Mumbad City Grid. Both effects have the same trigger condition, which means the Corp could theoretically choose to resolve them in either order, but if they choose to resolve Mumbad City Grid first and swap the Enigma to a different position, the Runner is now passing a different piece of ice (Wall of Static). So the trigger condition for The Twins has expired and that ability can’t be resolved.\n\nThe Runner runs on a server protected by two pieces of ice. They pass a Wall of Static and then pass an Enigma. Can the Corp use The Twins to force the Runner to re-encounter the Enigma and then swap the Runner out to the outer position?\n\nThe Corp can choose to resolve the ability on The Twins first, forcing another encounter with Enigma, and then use Mumbad City Grid to swap it with Wall of Static afterward, but the Runner will approach the server after all the Enigma encounters are completed, and will not have to encounter Wall of Static again."
     }
   ]
 }

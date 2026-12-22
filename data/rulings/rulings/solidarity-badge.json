@@ -1,0 +1,15 @@
+{
+  "cardId": "solidarity-badge",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does the Runner need to remove a power counter to remove a tag with Solidarity Badge?",
+      "answer": "Yes. The “remove 1 hosted power counter” cost applies to both the “draw 1 card” and the “remove 1 tag” options."
+    }
+  ]
+}

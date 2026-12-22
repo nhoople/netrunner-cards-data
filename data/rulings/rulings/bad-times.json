@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can choose which memory to lose (e.g., memory from\n[Deep Red](/en/card/04042)). [Official FAQ]"
+      "text": "The Runner can choose which memory to lose (e.g., memory from\n[Deep Red](/en/card/04042)). [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-01-18",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf the Runner had all their memory used up, which programs will be trashed?",
+      "answer": "The Runner can choose which programs to trash and which memory to lose (e.g., memory from Deep Red).\n\nUpdated (2025.01)."
     }
   ]
 }

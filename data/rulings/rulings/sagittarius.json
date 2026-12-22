@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Corp’s trace strength is 5 or greater, Sagittarius trashes a program even if the trace was unsuccessful. [Official FAQ, listed under Taurus' ruling]"
+      "text": "If the Corp’s trace strength is 5 or greater, Sagittarius trashes a program even if the trace was unsuccessful. [Official FAQ, listed under Taurus' ruling]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-11-22",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nHow many programs can the Corp trash if the Runner matches the Corp trace boosted to 5?",
+      "answer": "One program. If the Corp’s trace strength is 5 or greater, the Corp can trash 1 program even if the trace was unsuccessful.\n\nUpdated (2024.11)."
     }
   ]
 }

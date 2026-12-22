@@ -1,0 +1,15 @@
+{
+  "cardId": "lago-paranoa-shelter",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner only has 1 card left in the stack, can they activate the effect of Lago Paranoá Shelter?",
+      "answer": "Yes. For the purpose of evaluating if this ability can be used, side effects of paying the cost are ignored, and the fact that the last card will be trashed instead of drawn is not considered."
+    }
+  ]
+}

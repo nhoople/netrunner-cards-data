@@ -2,14 +2,24 @@
   "cardId": "service-outage",
   "rulings": [
     {
-      "dateUpdate": "2017-04-12",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-05-03",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nCan the Runner initiate an effect that makes a run while Service Outage is active, then decline to pay the additional cost? If so, does that count as the “first run” on their turn?",
       "answer": "Yes, the additional cost can be declined (and the run does not initiate). This does not count as the first run, as no run was initiated."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner spend bad publicity credits to pay the additional cost from Service Outage?",
+      "answer": "No. Additional costs to run must be paid when the attacked server is declared, at step 6.9.1a of the run. The bad publicity fund is only filled afterward, at step 6.9.1b."
     }
   ]
 }

@@ -10,6 +10,16 @@
       ],
       "question": "Can the Runner use [Mayfly](/en/card/30032) to break more than one subroutine in a run?",
       "answer": "Yes. Each time [Mayfly](/en/card/30032)’s interface ability resolves, it creates a delayed conditional ability that will wait until the end of the run to trash [Mayfly](/en/card/30032), but extra copies of this ability that try to resolve after [Mayfly](/en/card/30032) is already trashed will simply do nothing."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Beta Build to install Mayfly and make a run. During the run, they use Mayfly to break a subroutine. When the run ends, can the Runner add Mayfly to the top of their stack instead of trashing it?",
+      "answer": "Yes. Beta Build's ability that tries to add Mayfly to the top of the stack and Mayfly's ability that tries to trash it both meet their trigger conditions at the same time, so the Runner can resolve them in the order of their choice. Whichever ability they resolve first will behave normally, but any further abilities that try to affect Mayfly will not be able to, because the Mayfly is no longer installed. Neither ability will try to “follow” Mayfly to its new location after it leaves the play area."
     }
   ]
 }

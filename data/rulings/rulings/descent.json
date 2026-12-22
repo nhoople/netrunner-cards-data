@@ -1,0 +1,15 @@
+{
+  "cardId": "descent",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Where is Descent's ability that lets you add it to HQ active?",
+      "answer": "Descent's ability to add itself to HQ is only active while Descent is installed and rezzed. The ability is not active in Archives."
+    }
+  ]
+}

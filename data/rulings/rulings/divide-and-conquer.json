@@ -10,8 +10,7 @@
         "michael_boggs"
       ],
       "question": "####[ANCUR](https://twitter.com/anr_ruleswiki) [UFAQ 24](http://ancur.wikia.com/wiki/Reign_and_Reverie_UFAQ) [Michael Boggs]\nCan the Runner access upgrades installed in the root of R&D or HQ with Divide and Conquer?",
-      "answer": "No.\n\nWhat happens if the Runner uses [The Turning Wheel](/en/card/10085) during a run made with Divide and Conquer?",
-      "followUpCut": true
+      "answer": "No.\n\nWhat happens if the Runner uses [The Turning Wheel](/en/card/10085) during a run made with Divide and Conquer?\n\nBecause Runner must choose whether they wish to access an additional card from either R&D or HQ each time they use The Turning Wheel, each use of The Turning Wheel will only affect one of the accesses from Divide and Conquer.\n\nWhat happens if the Runner plays Divide and Conquer after an unsuccessful trace from Black Hat?\n\nThe Runner accesses two additional cards from each of R&D and HQ. If the trace from Black Hat is unsuccessful, it sets up a floating conditional ability that triggers whenever the Runner accesses a card from either R&D or HQ.\n\nIf the Runner replaces Accessing Archives with another effect (e.g. installing Hades Shard, do they still access a card from HQ then R&D?\n\nNo.\n\nAudited by NISEI Rules (2022.05)."
     },
     {
       "dateUpdate": "2022-06-09",
@@ -22,6 +21,26 @@
       ],
       "question": "####[NISEI](http://nisei.net) [NISEI Rules Team Update]\nIf the Runner plays Divide and Conquer with an [Aumakua](/en/card/12104) installed, how many times does Aumakua trigger?",
       "answer": "Aumakua will trigger up to three times, once for each server breached with no cards trashed or stolen.\n\nUpdated (2022.05)."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Mercury: Chrome Libertador interact with Divide and Conquer?",
+      "answer": "The Runner may choose to access an additional card from HQ or R&D, but not both."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the threat level is 3 or greater and the Runner uses Divide and Conquer to breach HQ, will Eru Ayase-Pessoa allow them to access an additional card?",
+      "answer": "Yes."
     }
   ]
 }

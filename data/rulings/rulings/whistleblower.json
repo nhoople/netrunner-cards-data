@@ -9,8 +9,7 @@
         "downfall_release_notes"
       ],
       "question": "####[NISEI](http://nisei.net) [Downfall Release Notes](http://nisei.net/products/Downfall/DFReleaseNotes#QandAforDownfall) [NISEI Rules Team]\nWhat does Whistleblower do? Won’t the Runner steal the agenda anyway?",
-      "answer": "Whistleblower skips the usual sequence of steps for accessing a card, and lets the Runner steal it before any “when accessed” abilities resolve. Once the agenda is stolen, it is no longer being accessed, which stops other “when accessed” abilities from resolving. It also lets the Runner ignore additional costs to steal agendas like the one imposed by Red Herrings or the one on Obokata Protocol.\n\nSo if the Runner names Fetal AI with Whistleblower and accesses a Fetal AI, do they still suffer the net damage?",
-      "followUpCut": true
+      "answer": "Whistleblower skips the usual sequence of steps for accessing a card, and lets the Runner steal it before any “when accessed” abilities resolve. Once the agenda is stolen, it is no longer being accessed, which stops other “when accessed” abilities from resolving. It also lets the Runner ignore additional costs to steal agendas like the one imposed by Red Herrings or the one on Obokata Protocol.\n\nSo if the Runner names Fetal AI with Whistleblower and accesses a Fetal AI, do they still suffer the net damage?\n\nWhistleblower and Fetal AI both meet their trigger conditions at the same time. If it is the Runner’s turn, Whistleblower resolves first, and the Runner steals Fetal AI (without paying 2[credit]) before Fetal AI’s “when accessed” ability resolves. Since Fetal AI is no longer being accessed, its ability does not resolve."
     }
   ]
 }

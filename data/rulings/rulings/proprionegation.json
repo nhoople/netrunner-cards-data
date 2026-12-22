@@ -1,0 +1,25 @@
+{
+  "cardId": "proprionegation",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Proprionegation to move the Runner to the outermost position of Archives, but there is no ice protecting Archives. Can the Runner jack out instead of breaching Archives?",
+      "answer": "Yes. The Runner always has an opportunity to jack out before approaching the attacked server."
+    },
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses Proprionegation to move the Runner to the outermost position of Archives. Can the Runner jack out before encountering ice?",
+      "answer": "No. If there is ice protecting Archives, the Runner will immediately approach the outermost piece of ice, and if it is already rezzed or if the Corp rezzes it during the approach, the Runner will then encounter it. The Runner’s opportunity to jack out only happens in the Movement Phase, after passing ice and before approaching the attacked server."
+    }
+  ]
+}

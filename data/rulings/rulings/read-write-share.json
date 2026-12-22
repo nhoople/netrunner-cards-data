@@ -1,0 +1,55 @@
+{
+  "cardId": "read-write-share",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner is playing Hiram “0mission” Svensson, and has an installed copy of Read-Write Share hosting a piece of hardware. If the Runner trashes Read-Write Share without using its paid ability, resulting in the hosted hardware being trashed, can they look at the top card of R&D?",
+      "answer": "No. When hosted cards are trashed due to their host becoming uninstalled, those cards are considered to be trashed by the game, not by any player, so Hiram's trigger condition is not met."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has an installed copy of Aniccam and an installed copy of Read-Write Share hosting an event. If the Runner trashes Read-Write Share without using its paid ability, resulting in the hosted event being trashed, can they draw a card with Aniccam's ability?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If there are no cards in the stack, can the Runner host cards from their grip on Read-Write Share?",
+      "answer": "Yes. When Read-Write Share's ability resolves, the Runner can choose to pay the nested cost of hosting a card from their grip on it, and the game will resolve the associated instruction to draw 1 card accordingly. Whether resolving that instruction will actually do anything does not affect whether the cost can be paid."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has an installed copy of Read-Write Share with 4 cards hosted on it. Can the Runner attempt to use its “when your turn begins” ability to draw a card, even though Read-Write Share has reached its limit of 4 hosted cards?",
+      "answer": "No. Hosting a card on Read-Write Share is a nested cost, and the Runner cannot pay that cost because it would violate Read-Write Share's limit of 4 hosted cards. Since the cost is not paid, the associated instruction to draw 1 card cannot be resolved."
+    },
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When the Runner uses the [trash] ability on Read-Write Share, are the hosted cards trashed before being shuffled into the stack? Does the Corp get to look at those cards?",
+      "answer": "No and no. When a [trash] ability will act on objects hosted on its own source card, the hosted objects are set aside as the ability’s trigger cost is paid, and they are only trashed if they are still set aside after the ability resolves. In this case, the hosted cards never enter the heap, and since they are still facedown, the Corp will not get to look at them."
+    }
+  ]
+}

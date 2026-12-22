@@ -428,7 +428,7 @@ def test_rulings_are_read_from_data_rulings() -> None:
     assert data_paths.REFERENCE_FILES["ruling-sources.json"] == (
         rulings / "ruling-sources.json"
     )
-    # build_rulings.py deletes every *.json in RULINGS_DIR before it writes, so
+    # Every *.json in RULINGS_DIR is read as a card's rulings, so
     # ruling-sources.json must sit outside that folder.
     assert [p.name for p in rulings.glob("*.json")] == ["ruling-sources.json"]
 

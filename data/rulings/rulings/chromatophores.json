@@ -1,0 +1,15 @@
+{
+  "cardId": "chromatophores",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Chromatophores is hosted on an unrezzed Palisade while the Runner has Cat's Cradle installed. Does this make Palisade cost 1[credit] more to rez?",
+      "answer": "Yes. Chromatophores adds subtypes even while the ice is unrezzed."
+    }
+  ]
+}

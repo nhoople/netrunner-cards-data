@@ -9,15 +9,24 @@
       "text": "####MWL [Update v1.2]\nNAPD Most Wanted List - **Level 1**: Each copy of this card costs 1 universal influence, which is separate & in addition to the normal printed influence, and counts against all Identities influence limits, even those in the same faction."
     },
     {
-      "dateUpdate": "2017-05-02",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-08-21",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan the Corp use Mumbad City Hall when there is only one card in R&D? Does it matter if that card is an alliance card?",
-      "answer": "Yes, whether the last card is an alliance card or not. Since R&D is a hidden zone, the game doesn’t check whether the last card in R&D might meet the criteria for the search when determining if Mumbad City Hall’s ability has the potential to change the game state.\n\nCan the Corp use Mumbad City Hall when R&D is empty?",
-      "followUpCut": true
+      "answer": "Yes, whether the last card is an alliance card or not. Since R&D is a hidden zone, the game doesn’t check whether the last card in R&D might meet the criteria for the search when determining if Mumbad City Hall’s ability has the potential to change the game state.\n\nCan the Corp use Mumbad City Hall when R&D is empty?\n\nNo. Searching and shuffling an empty deck does not have the potential to change the game state.\n\nIf Near-Earth Hub: Broadcast Center uses Mumbad City Hall to install Mumba Temple in a new remote server, do they draw a card before or after shuffling R&D?\n\nDuring resolution of the search effect from Mumbad City Hall, shuffling R&D must come before doing anything with the card the Corp searched for. Thus, R&D is shuffled before installing Mumba Temple and triggering Near-Earth Hub.\n\nIf the Corp uses Mumbad City Hall to play Heritage Committee, when is R&D shuffled?\n\nDuring resolution of the search effect from Mumbad City Hall, shuffling R&D must come before doing anything with the card the Corp searched for. Thus, Heritage Committee is played only after R&D is shuffled."
+    },
+    {
+      "dateUpdate": "2024-08-21",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp use Mumbad City Hall to search for an alliance card they can’t afford to play or install, just to shuffle R&D?",
+      "answer": "Yes. Mumbad City Hall can resolve at least partially any time there are cards in R&D, so it can be activated regardless of the outcome its effect will have. The player may choose to fail to find an alliance card, even if one or more exist in R&D.\n\nAudited by NSG Rules (2024.08)."
     }
   ]
 }

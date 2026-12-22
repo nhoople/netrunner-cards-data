@@ -1,0 +1,25 @@
+{
+  "cardId": "detente",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner has Docklands Pass installed and takes the action on Detente, can they access 2 cards in HQ?",
+      "answer": "No. The access in Detente's ability is not a breach, so abilities that grant additional accesses are not applicable. The Runner will only access 1 card in HQ."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the action on Detente that says “add 2 hosted cards to HQ” be used with cards hosted elsewhere, such as trojan programs on installed pieces of ice?",
+      "answer": "No. When an ability refers to “hosted” cards or counters, it specifically means objects hosted on the card that is the source of the ability."
+    }
+  ]
+}

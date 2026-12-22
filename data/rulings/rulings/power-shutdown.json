@@ -26,7 +26,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Corp can play Power Shutdown even if the Runner has no\ninstalled cards. [Official FAQ]"
+      "text": "The Corp can play Power Shutdown even if the Runner has no\ninstalled cards. [Official FAQ]",
+      "supersededBy": 4
+    },
+    {
+      "dateUpdate": "2025-07-11",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Corp play Power Shutdown even if the Runner has no installed cards.",
+      "answer": "Yes.\n\nUpdated (2025.07)."
     }
   ]
 }

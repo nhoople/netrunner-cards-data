@@ -2,15 +2,14 @@
   "cardId": "system-seizure",
   "rulings": [
     {
-      "dateUpdate": "2017-04-11",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2024-02-02",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nDoes the icebreaker affected by System Seizure hold its strength only during the run when System Seizure is triggered, or during every run that turn?",
-      "answer": "The icebreaker only holds its strength until the end of the run System Seizure was triggered.\n\nWhile System Seizure is active, how long does the strength boost of an icebreaker last if the Runner boosts its strength outside of a run?",
-      "followUpCut": true
+      "answer": "The icebreaker only holds its strength until the end of the run System Seizure was triggered.\n\nWhile System Seizure is active, how long does the strength boost of an icebreaker last if the Runner boosts its strength outside of a run?\n\nIf boosted outside of a run, its strength resets to base immediately, just like Gordian Blade and other icebreakers that hold their strength until the end of the run.\n\nWhile System Seizure is active, if the first time the Runner increases the strength of an icebreaker is from installing one while LLDS Processor is installed, how long does the +1 strength last?\n\nAny additional strength applied from installed LLDS Processors last until the end of the turn. If the Runner boosts the strength of that icebreaker during a run through other means, those strength boosts last until the end of the run."
     }
   ]
 }

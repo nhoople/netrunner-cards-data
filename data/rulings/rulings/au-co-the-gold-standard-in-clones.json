@@ -1,0 +1,35 @@
+{
+  "cardId": "au-co-the-gold-standard-in-clones",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-30",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The runner chooses to suffer 3 net damage from Semak-samun's subroutine. Does AU Co. gain a power counter?",
+      "answer": "No. Semak-samun's ability has the Runner suffer damage directly, so the Corp is not considered to be “doing damage”. AU Co. only gets power counters through damage done by the Corp."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp starts their turn, and AU Co.'s “turn begins” ability becomes pending, but there are no power counters on AU Co.. If the Corp triggers AU Co.'s first ability twice while resolving other “turn begins” abilities, such as those on Reaper Function or Cohort Guidance Program, can they still use AU Co. to move cards out of R&D that turn?",
+      "answer": "Yes. The Corp can resolve their “turn begins” abilities in the order of their choice, and they only need to pay the cost of AU Co.'s ability at the time it resolves."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Corp uses AU Co.'s ability to trash 1 of the top 3 cards R&D and add the rest to HQ. Is it open information which position in R&D the trashed card came from?",
+      "answer": "Yes."
+    }
+  ]
+}

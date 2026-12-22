@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Caprice Nisei’s ability triggers at step 4 of a run. [Official FAQ] \n\n[This means that in order for Caprice's ability to trigger on a current run, the latest the Corp can rez Caprice is at run step 2.3 of the approach to the innermost ice, when the runner has decided to continue towards this ice. This is the same window that this ice can be rezzed. \n\nRezzing Caprice after the runner passes the innermost ice is too late to have her ability trigger this run, because the next non-ice rez window after passing the innermost ice is 4.3, which is after Caprice's ability would trigger.]"
+      "text": "Caprice Nisei’s ability triggers at step 4 of a run. [Official FAQ] \n\n[This means that in order for Caprice's ability to trigger on a current run, the latest the Corp can rez Caprice is at run step 2.3 of the approach to the innermost ice, when the runner has decided to continue towards this ice. This is the same window that this ice can be rezzed. \n\nRezzing Caprice after the runner passes the innermost ice is too late to have her ability trigger this run, because the next non-ice rez window after passing the innermost ice is 4.3, which is after Caprice's ability would trigger.]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-09",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If there is no ice protecting the server, Caprice Nisei’s ability still\ntriggers if she was rezzed before the run was initiated. [Official FAQ]"
+      "text": "If there is no ice protecting the server, Caprice Nisei’s ability still\ntriggers if she was rezzed before the run was initiated. [Official FAQ]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2025-12-12",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nWhen is the latest time the Corp can rez Caprice Nisei and take affect during the run?",
+      "answer": "In order for Caprice Nisei's ability to trigger on the current run, the latest is during the the approach phase of the innermost ice, after the runner has decided to continue. This is the same window that this ice can be rezzed.\n\nWhat happens if there is no ice protecting the server where Caprice Nisei is installed?\n\nCaprice Nisei's ability will trigger after the initiation phase is complete. It is not necessary for Caprice Nisei to be rezzed before the start of the run, because the Corp can rez Caprice Nisei in the paid ability window in the initiation phase (introduced in the Elevation Rules Update)."
     }
   ]
 }

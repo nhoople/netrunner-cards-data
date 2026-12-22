@@ -1,0 +1,35 @@
+{
+  "cardId": "mercury-chrome-libertador",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner encounters Konjin, which has 0 subroutines, and is automatically fully broken. Does this count as breaking a subroutine?",
+      "answer": "Even though Konjin is considered to be fully broken, no subroutines were broken. Mercury: Chrome Libertador’s ability to grant an additional access can still be used."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "How does Mercury: Chrome Libertador interact with Divide and Conquer?",
+      "answer": "The Runner may choose to access an additional card from HQ or R&D, but not both."
+    },
+    {
+      "dateUpdate": "2023-10-01",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner uses Eru Ayase-Pessoa to run Archives and breach HQ, can they access an additional card with Mercury: Chrome Libertador’s ability?",
+      "answer": "Yes, as long as they meet the usual requirement of not breaking any subroutines. Mercury: Chrome Libertador’s ability does not care about the attacked server, only that the breach occurs during a run."
+    }
+  ]
+}

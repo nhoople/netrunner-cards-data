@@ -9,7 +9,18 @@
         "michael_boggs"
       ],
       "question": "####UFAQ [Michael Boggs]\nDoes the trace for the subroutine on Holmegaard need to be successful to stop the Runner from accessing cards?",
-      "answer": "Yes. Interpret the text as if it said \"If successful\"."
+      "answer": "Yes. Interpret the text as if it said \"If successful\".",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2017-05-02",
+      "rulesTeamVerified": false,
+      "source": "faq",
+      "sourceIds": [
+        "michael_boggs"
+      ],
+      "question": "#### UFAQ [Michael Boggs]\nDoes the trace for the subroutine on Holmegaard need to be successful to stop the Runner from accessing cards?",
+      "answer": "Yes. Interpret the text as if it said \"If successful\".\n\nDesigner's Note: Errata for this card will be issued in the next FAQ.\n\nIf the subroutine on Holmegaard resolves, can the Runner still use an access replacement effect like Security Testing?\n\nNo. The Runner cannot access any cards, so the access cannot be replaced with anything."
     }
   ]
 }

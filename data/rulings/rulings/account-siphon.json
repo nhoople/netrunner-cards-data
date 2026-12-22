@@ -8,7 +8,8 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "The Runner can choose to not use the ability on Account Siphon\nwhen accessing cards, and if so does not take any tags. [Official FAQ]"
+      "text": "The Runner can choose to not use the ability on Account Siphon\nwhen accessing cards, and if so does not take any tags. [Official FAQ]",
+      "supersededBy": 3
     },
     {
       "dateUpdate": "2017-04-08",
@@ -17,7 +18,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner ends up running successfully on another server\nthan HQ, the “If successful...” effect on Account Siphon cannot be\ntriggered. [Official FAQ]"
+      "text": "If the Runner ends up running successfully on another server\nthan HQ, the “If successful...” effect on Account Siphon cannot be\ntriggered. [Official FAQ]",
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2026-08-28",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner choose to not use the ability on Account Siphon?",
+      "answer": "Yes. They will access cards as normal, and not take any tags.\n\nWhat happens if the attacked server moves from HQ to another server during the run?\n\nThe “If successful...” effect on Account Siphon cannot be triggered.\n\nUpdated (2026.08)."
     }
   ]
 }

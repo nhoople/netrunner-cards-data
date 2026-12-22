@@ -1,0 +1,15 @@
+{
+  "cardId": "tributary",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner runs Archives while the corp has a rezzed copy of Front Company protected by Tributary. If the Corp moves Tributary to protect Archives, leaving Front Company not protected by ice, will the Runner take 2 net damage?",
+      "answer": "The Corp can choose if they do 2 net damage. Both cards’ abilities become pending when the run on Archives begins, but Front Company’s “if this server is not protected by ice” requirement is not evaluated until the ability resolves. If the Corp resolves Tributary’s ability first, moving it to defend Archives, then the requirement will be met and the Corp will do 2 net damage with Front Company."
+    }
+  ]
+}

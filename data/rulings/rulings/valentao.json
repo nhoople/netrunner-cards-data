@@ -1,0 +1,15 @@
+{
+  "cardId": "valentao",
+  "rulings": [
+    {
+      "dateUpdate": "2026-06-23",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Are bad publicity credits included when counting how many credits the Runner has?",
+      "answer": "No. Credits in the bad publicity fund are not part of the Runner's credit pool and are not considered to be credits the Runner \"has\"."
+    }
+  ]
+}

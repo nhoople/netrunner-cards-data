@@ -1,0 +1,15 @@
+{
+  "cardId": "lethe",
+  "rulings": [
+    {
+      "dateUpdate": "2026-04-10",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner breaches R&D and will access 4 cards in R&D during that breach. They access a copy of Hedge Fund followed by a copy of Ganked!. The Corp trashes Ganked! to force the Runner to encounter Lethe. The Corp uses Lethe's first subroutine to add Ganked! to the top of R&D. What cards will the Runner access after the encounter?",
+      "answer": "The copy of Ganked! that is now on top of R&D is a new object that is not considered to have been accessed yet. The 3rd card the Runner accesses will be the Ganked! on top of R&D. If the Ganked! is trashed and returned to the top of R&D in the same way again, the 4th card they access will also be Ganked!. If not, the Runner will skip the Hedge Fund, because they have already accessed that object, and they will access the card beneath it."
+    }
+  ]
+}

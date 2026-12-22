@@ -9,8 +9,7 @@
         "uprising_release_notes"
       ],
       "question": "####[NISEI](https://nisei.net) [Uprising Release Notes](https://nisei.net/files/Uprising_Release_Notes.pdf) [NISEI Rules Team]\nWhat happens if the Runner plays Rebirth to switch their identity with Hoshiko Shiro?",
-      "answer": "Hoshiko enters play with her Untold Protagonist side faceup.\n\nIf the Runner runs a server with no cards in it, does Hoshiko Shiro: Untold Protagonist flip at the end of the turn?",
-      "followUpCut": true
+      "answer": "Hoshiko enters play with her Untold Protagonist side faceup.\n\nIf the Runner runs a server with no cards in it, does Hoshiko Shiro: Untold Protagonist flip at the end of the turn?\n\nNo, at least 1 card must be accessed to flip to Hoshiko's Mahou Shoujo side."
     }
   ]
 }

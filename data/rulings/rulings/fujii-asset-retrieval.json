@@ -1,0 +1,15 @@
+{
+  "cardId": "fujii-asset-retrieval",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Runner steals Fujii Asset Retrieval to earn themselves 7 agenda points with 0 cards in their grip, who wins the game?",
+      "answer": "The Runner wins the game in the checkpoint following the steal. The Fujii Asset Retrieval ability becomes pending, but would only resolve in the reaction window following this checkpoint. Since the Runner wins the game in this checkpoint, the game ends and that reaction window never occurs."
+    }
+  ]
+}

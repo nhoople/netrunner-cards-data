@@ -1,0 +1,35 @@
+{
+  "cardId": "magdalene-keino-chemutai-cryptarchitect",
+  "rulings": [
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner uses Magdalene Keino-Chemutai to install Coalescence when they discard it to hand size. Can they use Coalescence's ability to gain credits before the Corp’s turn begins?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner has LilyPAD installed and has not installed any programs yet this turn. In their discard phase, they discard a program and use Magdalene Keino-Chemutai to install it. If they draw a card with LilyPAD's ability, putting them above their maximum hand size, do they need to discard again?",
+      "answer": "No. The Runner discards to reach their maximum hand size first, then decides whether to install a card with Magdalene Keino-Chemutai's ability. The discard step only happens once during a turn."
+    },
+    {
+      "dateUpdate": "2025-06-29",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "The Runner begins their discard phase with −1 hand size. Can the Runner discard a copy of T400 Memory Diamond and use Magdalene Keino-Chemutai to install it and increase their hand size, thereby avoiding a flatline?",
+      "answer": "No. The game checks if the Runner flatlines to negative hand size before the Runner discards cards."
+    }
+  ]
+}

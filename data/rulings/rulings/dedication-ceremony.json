@@ -2,15 +2,14 @@
   "cardId": "dedication-ceremony",
   "rulings": [
     {
-      "dateUpdate": "2017-05-01",
-      "rulesTeamVerified": false,
+      "dateUpdate": "2025-10-24",
+      "rulesTeamVerified": true,
       "source": "faq",
       "sourceIds": [
         "damon_stone"
       ],
       "question": "####UFAQ [Damon Stone]\nCan Dedication Ceremony be used to place advancement tokens on a rezzed [Haas Arcology AI](/en/card/03011)?",
-      "answer": "Yes. Dedicated Ceremony does not specify to put the tokens on a card that can be advanced, and rezzed cards are faceup.\n\nDoes Dedication Ceremony trigger the abilities on public agendas like [Oaktown Renovation](/en/card/08058)?",
-      "followUpCut": true
+      "answer": "Yes. Dedicated Ceremony does not specify to put the tokens on a card that can be advanced, and rezzed cards are faceup.\n\nDoes Dedication Ceremony trigger the abilities on public agendas like [Oaktown Renovation](/en/card/08058)?\n\nNo, the action of advancing a card places advancement tokens, but placing advancement tokens through other effects does not count as advancing a card."
     }
   ]
 }

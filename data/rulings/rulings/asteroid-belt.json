@@ -7,7 +7,18 @@
       "source": "unattributed",
       "sourceIds": [],
       "question": "If an [Asteroid Belt](07012) has 4 hosted advancement counters, how much does it cost to rez it during a run made with [Tread Lightly](30012)?",
-      "answer": "It would cost 0[c]. To determine what a cost is when effects are modifying its value, start with the default value for that cost ([Asteroid Belt](07012)’s printed rez cost is 9[c]), apply each effect that increases the cost ([Tread Lightly](30012) adds 3[c]), and then apply each effect that lowers the cost ([Asteroid Belt](07012)’s ability subtracts 3[c] for each hosted advancement counter)."
+      "answer": "It would cost 0[c]. To determine what a cost is when effects are modifying its value, start with the default value for that cost ([Asteroid Belt](07012)’s printed rez cost is 9[c]), apply each effect that increases the cost ([Tread Lightly](30012) adds 3[c]), and then apply each effect that lowers the cost ([Asteroid Belt](07012)’s ability subtracts 3[c] for each hosted advancement counter).",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf an Asteroid Belt has 4 hosted advancement counters, how much does it cost to rez it during a run made with Tread Lightly?",
+      "answer": "It would cost 0[credit]. To determine what a cost is when effects are modifying its value, start with the default value for that cost (Asteroid Belt’s printed rez cost is 9[credit]), apply each effect that increases the cost (Tread Lightly adds 3[credit]), and then apply each effect that lowers the cost (Asteroid Belt’s ability subtracts 3[credit] for each hosted advancement counter).\n\n9[credit] + 3[credit] – (3[credit] ✕ 4) = 12[credit] – 12[credit] = 0[credit].\n\nUpdated (2024.10)."
     }
   ]
 }

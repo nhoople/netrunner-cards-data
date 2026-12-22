@@ -1,0 +1,45 @@
+{
+  "cardId": "oppo-research",
+  "rulings": [
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp plays Oppo Research when the threat level is 4 or higher, does playing Oppo Research still end the action phase?",
+      "answer": "Yes, the threat abilities are active in addition to any other abilities on the card. Threat abilities do not replace any other abilities."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If NBN: Reality Plus plays Oppo Research, can the Corp gain credits from their identity before paying 5[credit] for the threat ability?",
+      "answer": "Yes."
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "When resolving Oppo Research, if the Corp chooses to pay 5[credit] to give the runner 2 more tags, can the Runner use No One Home to attempt to avoid all 4 tags?",
+      "answer": "No. No One Home will trigger after taking the first 2 tags, before the Corp pays to give the Runner 2 more tags"
+    },
+    {
+      "dateUpdate": "2023-10-04",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Does Oppo Research’s threat ability allow the Corp to give the Runner a total of 4 tags?",
+      "answer": "Yes."
+    }
+  ]
+}

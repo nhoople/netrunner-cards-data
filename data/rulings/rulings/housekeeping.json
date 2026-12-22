@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "If the Runner has 1 card in his or her grip and installs it,\nHousekeeping has no effect and does not prevent the install. (Only\nforced trashing through damage can result in a flatline.) [Official FAQ]"
+      "text": "If the Runner has 1 card in his or her grip and installs it,\nHousekeeping has no effect and does not prevent the install. (Only\nforced trashing through damage can result in a flatline.) [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2024-10-25",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIs the Runner flatlined if they install the last card in grip?",
+      "answer": "No. If the Runner has 1 card in their grip and installs it, Housekeeping has no effect and does not prevent the install. Only forced trashing through damage can result in a flatline.\n\nUpdated (2024.10)."
     }
   ]
 }

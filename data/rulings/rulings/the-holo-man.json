@@ -1,0 +1,35 @@
+{
+  "cardId": "the-holo-man",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If the Corp uses Jinja City Grid or a similar effect to install cards as they are drawn, does that count as installing cards from HQ?",
+      "answer": "No. “When you draw” abilities resolve while the cards being drawn are set aside, before they are added to a player’s hand. Since the set-aside zone is hidden from abilities that don’t directly make reference to it, The Holo Man sees cards installed with Jinja City Grid as having been installed from R&D."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp place advancement counters on Reconstruction Contract with The Holo Man?",
+      "answer": "Yes. Because The Holo Man does not specify that it can only place counters on cards you can advance, it does not matter that Reconstruction Contract is not advanceable."
+    },
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can The Holo Man create a new server when it moves?",
+      "answer": "No, The Holo Man can only move to a server that already exists."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cardId": "hammer",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Runner break more than 1 subroutine during an encounter with Hammer if they use multiple non-killer sources like Boomerang or Botulus?",
+      "answer": "No. The Runner can only break a combined total of 1 subroutine on Hammer per encounter using non-killer cards."
+    }
+  ]
+}

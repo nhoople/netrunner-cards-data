@@ -1,0 +1,15 @@
+{
+  "cardId": "charlotte-cacador",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "If Charlotte Caçador has no hosted advancement counters when your turn begins, can the Corp place an advancement counter on her with a “start of turn” effect, such as La Costa Grid, and immediately remove that counter with Charlotte Caçador to gain 4c and draw a card?",
+      "answer": "Yes. Charlotte Caçador’s ability is marked pending even if there are no hosted advancement counters at the start of turn."
+    }
+  ]
+}

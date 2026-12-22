@@ -10,7 +10,28 @@
       ],
       "question": "####UFAQ [Damon Stone]\nThe Runner encounters a [Tyrant](/en/card/02078) with a single advancement token on it and breaks the subroutine with Vamadeva. If the Corp then uses [Firmware Updates](/en/card/07004) to add another advancement token to Tyrant, can the Runner break the new subroutine with Vamadeva?",
       "answer": "No. Broken subroutines still exist on the ice.\n\nCan the Runner use Vamadeva to swap in another copy of Vamadeva from the grip?",
-      "followUpCut": true
+      "followUpCut": true,
+      "supersededBy": 3
+    },
+    {
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nCan the Runner use Vamadeva to swap in another copy of Vamadeva from the grip?",
+      "answer": "Yes.\n\nUpdated (2024.06)."
+    },
+    {
+      "dateUpdate": "2024-06-26",
+      "rulesTeamVerified": true,
+      "source": "faq",
+      "sourceIds": [
+        "damon_stone"
+      ],
+      "question": "#### UFAQ [Damon Stone]\nThe Runner encounters a Tyrant with a single advancement token on it and breaks the subroutine with Vamadeva. If the Corp then uses Firmware Updates to add another advancement token to Tyrant, can the Runner break the new subroutine with Vamadeva?",
+      "answer": "No. Broken subroutines still exist on the ice.\n\nIf Vamadeva is hosting The Personal Touch when it is swapped with another Deva, is The Personal Touch trashed or hosted onto the new deva?\n\nTrashed. The hosting card was removed from play, so all hosted items are immediately and unpreventably trashed.\n\nIf the Runner has no unused MU, can they still use Vamadeva's swap ability without trashing programs to free up MU?\n\nYes, because the rule about MU and trashing is about installing. Swapping is a simultaneous exchange of two cards. The moment the one deva is coming into play the other is leaving, with no overlap, so there is no need to free up MU."
     }
   ]
 }

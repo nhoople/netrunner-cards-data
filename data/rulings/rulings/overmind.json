@@ -8,7 +8,18 @@
       "sourceIds": [
         "official_faq"
       ],
-      "text": "Overmind is installed, and its MU counts against the Runner’s\nmemory limit, when it gains power counters. [Official FAQ]"
+      "text": "Overmind is installed, and its MU counts against the Runner’s\nmemory limit, when it gains power counters. [Official FAQ]",
+      "supersededBy": 2
+    },
+    {
+      "dateUpdate": "2025-02-14",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "#### NSG [NSG Rules Team Update]\nIf Iain Stirling: Retired Spook installs Overmind as her only program, how many power counters does Overmind gain?",
+      "answer": "Three. While resolving Overmind's install ability, it counts against the runner's memory limit.\n\nUpdated (2025.02)."
     }
   ]
 }

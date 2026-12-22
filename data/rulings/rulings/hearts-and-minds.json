@@ -1,0 +1,15 @@
+{
+  "cardId": "hearts-and-minds",
+  "rulings": [
+    {
+      "dateUpdate": "2024-05-27",
+      "rulesTeamVerified": true,
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
+      "question": "Can the Corp place advancement counters on Reconstruction Contract using Hearts and Minds?",
+      "answer": "No. Hearts and Minds can only place counters on cards you can advance. Reconstruction Contract is not advanceable."
+    }
+  ]
+}
