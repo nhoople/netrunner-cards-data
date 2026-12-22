@@ -4,8 +4,10 @@
     {
       "dateUpdate": "2024-11-22",
       "rulesTeamVerified": true,
-      "source": "unattributed",
-      "sourceIds": [],
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "If the Runner returns [Utopia Shard](https://netrunnerdb.com/en/card/06100) to their grip with [Steve Cambridge](https://netrunnerdb.com/en/card/13001), can they then install [Utopia Shard](https://netrunnerdb.com/en/card/06100)?",
       "answer": "No. In order for [Utopia Shard](https://netrunnerdb.com/en/card/06100) to install itself with its ability, it must already be in the Runner’s grip at the time the ability would meet its trigger condition."
     }

@@ -4,8 +4,10 @@
     {
       "dateUpdate": "2023-03-25",
       "rulesTeamVerified": true,
-      "source": "unattributed",
-      "sourceIds": [],
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "When [Subliminal Messaging](https://netrunnerdb.com/en/card/31082) is faceup in Archives and the Corp uses its ability to add it to HQ, does Hyoubu Institute gain 1 credit?",
       "answer": "Yes, [Subliminal Messaging](https://netrunnerdb.com/en/card/31082) is revealed even if it is faceup."
     }

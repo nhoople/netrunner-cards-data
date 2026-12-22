@@ -15,8 +15,10 @@
     {
       "dateUpdate": "2023-09-01",
       "rulesTeamVerified": true,
-      "source": "unattributed",
-      "sourceIds": [],
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "If the Runner runs HQ or R&D, accesses a card during the run due to [Otoroshi](/en/card/22038), and then the run ends unsuccessfully, can they still claim 1[c] from [Zahya Sadeghi](/en/card/30010)'s ability?",
       "answer": "Yes, the card accessed would still count. *Zahya*’s ability does not require a successful run."
     }

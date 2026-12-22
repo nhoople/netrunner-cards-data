@@ -133,7 +133,8 @@ def held_runs(record: dict, parts: list[tuple[bool, list[str]]]) -> int:
 def update(record: dict, entry: dict, parts: list, held: int, counts: Counter) -> None:
     """Bring one held record up to the site's marks and follow-up answers."""
     if held < len(parts):
-        record["answer"] = record["answer"].rstrip() + "\n\n" + shown(parts[held:])
+        field = "answer" if "answer" in record else "text"
+        record[field] = record[field].rstrip() + "\n\n" + shown(parts[held:])
         record.pop("followUpCut", None)
         counts["rulings given their follow-up answers"] += 1
     if entry["verified"] and not record["rulesTeamVerified"]:
@@ -145,7 +146,8 @@ def update(record: dict, entry: dict, parts: list, held: int, counts: Counter) -
     kind, ids = site_source(entry)
     # The site's heading may name less than ours did (a typo, a dropped name).
     named_less = kind == record["source"] and set(ids) <= set(record["sourceIds"])
-    if not named_less and HEADING.match(entry["text"] + "\n"):
+    unnamed = record["source"] == "unattributed" and kind != "unattributed"
+    if unnamed or (not named_less and HEADING.match(entry["text"] + "\n")):
         record["source"], record["sourceIds"] = kind, ids
         counts["rulings with a new source"] += 1
 
@@ -274,7 +276,11 @@ def import_all(copy: Path, matcher: Path, dry_run: bool) -> int:
     on_site = {title["cardId"] for title in titles.values()}
     for path in sorted(RULINGS_DIR.glob("*.json")):
         if path.stem not in on_site:
-            judge += [f"{path.stem}#{n + 1}" for n in range(len(read_card(path.stem)))]
+            judge += [
+                f"{path.stem}#{n}"
+                for n, record in enumerate(read_card(path.stem), 1)
+                if "supersededBy" not in record
+            ]
     verb = "would change" if dry_run else "changed"
     print(f"Site rulings fetched {fetched[:10]}: {verb} {changed} ruling files")
     for what, count in sorted(counts.items()):
@@ -291,16 +297,21 @@ def import_all(copy: Path, matcher: Path, dry_run: bool) -> int:
 
 
 def supersede(pairs: list[str]) -> int:
-    """Mark rulings a reader has confirmed the site replaced."""
+    """Mark rulings a reader has confirmed the site replaced. Every pair is
+    checked before any is written."""
+    cards: dict[str, list[dict]] = {}
     for pair in pairs:
         found = re.fullmatch(r"([a-z0-9-]+)#(\d+)=\1#(\d+)", pair)
         if not found:
             raise SystemExit(f"import_rulings: {pair}: write CARD#OLD=CARD#NEW")
         card_id, old, new = found[1], int(found[2]), int(found[3])
-        records = read_card(card_id)
+        records = cards.setdefault(card_id, read_card(card_id))
         if not (1 <= old <= len(records) and 1 <= new <= len(records)) or old == new:
             raise SystemExit(f"import_rulings: {pair}: no such two rulings")
+        if "supersededBy" in records[new - 1]:
+            raise SystemExit(f"import_rulings: {pair}: #{new} is itself superseded")
         records[old - 1]["supersededBy"] = new
+    for card_id, records in cards.items():
         write_card(card_id, records)
     print(f"Marked {len(pairs)} rulings superseded")
     return 0

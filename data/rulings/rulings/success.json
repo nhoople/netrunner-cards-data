@@ -14,8 +14,10 @@
     {
       "dateUpdate": "2024-04-12",
       "rulesTeamVerified": true,
-      "source": "unattributed",
-      "sourceIds": [],
+      "source": "rules_team",
+      "sourceIds": [
+        "nsg_rules_team"
+      ],
       "question": "If the Corp is playing [Weyland Consortium: Built to Last](30059) and uses [Success](12078) to advance a card multiple times at once, how many credits do they gain?",
       "answer": "Success advances its target multiple times in sequence, not simultaneously. Only the first advancement can meet [Weyland Consortium: Built to Last](30059)'s trigger condition, so the Corp can gain 2<span class=\"icon icon-credit\"></span>."
     }

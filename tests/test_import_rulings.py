@@ -128,6 +128,11 @@ def test_an_import_keeps_every_number_and_marks_what_was_replaced() -> None:
     assert now[2]["rulesTeamVerified"] is True
     assert now[2]["answer"] == "Yes.\n\nWhat if it is small?\n\nThen no."
     assert "followUpCut" not in now[2]
+    # A verified ruling that names no source is the rules team's own.
+    assert (now[2]["source"], now[2]["sourceIds"]) == (
+        "rules_team",
+        ["nsg_rules_team"],
+    )
     # Other words: a new ruling at the end, and the old one points at it.
     assert now[4]["question"] == "#### NSG Rules Team Update\nIs it round?"
     assert (now[4]["source"], now[4]["answer"]) == ("rules_team", "It is.")
@@ -215,6 +220,35 @@ def test_a_text_ruling_and_a_closing_note() -> None:
     assert [r["answer"] for r in now] == ["No."]
     question = import_rulings.new_record(site("Is it?\n\n> Yes.\n\nUpdated (2026.05)."))
     assert question["answer"] == "Yes.\n\nUpdated (2026.05)."
+
+
+def test_a_text_ruling_gets_its_follow_up_answer() -> None:
+    record = {k: v for k, v in HELD[1].items() if k not in ("question", "answer")}
+    entry = site("Is it red?\n\n> Yes.\n\nAlways?\n\n> Yes, always.")
+    with folder([{**record, "text": "Is it red?\n\nYes."}], [entry]) as (run, path):
+        run()
+        now = json.loads(path.read_text(encoding="utf-8"))["rulings"]
+    assert [r["text"] for r in now] == ["Is it red?\n\nYes.\n\nAlways?\n\nYes, always."]
+
+
+def test_a_card_the_site_dropped_lists_only_its_current_rulings() -> None:
+    with folder([{**HELD[0], "supersededBy": 2}, HELD[1]], SITE) as (run, path):
+        path.rename(path.with_name("dropped.json"))
+        report = run()
+    assert "dropped#2" in report and "dropped#1" not in report
+
+
+def test_supersede_checks_every_pair_before_it_writes() -> None:
+    with folder(HELD, []) as (run, path):
+        before = path.read_text(encoding="utf-8")
+        for second in (f"{CARD}#2={CARD}#9", f"{CARD}#2={CARD}#1"):
+            try:
+                run("--supersede", f"{CARD}#1={CARD}#2", second)
+            except SystemExit as stop:
+                assert second in str(stop)
+            else:
+                raise AssertionError(f"{second} was taken")
+            assert path.read_text(encoding="utf-8") == before
 
 
 def test_build_rulings_keeps_the_import() -> None:
