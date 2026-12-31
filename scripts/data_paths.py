@@ -13,7 +13,7 @@
 
 The dataset's own bookkeeping sits outside `data/`, in `bookkeeping/`: the
 per-wave manifests the generators write, the supported-but-unsupported
-allowlist, and the catalog pin.
+allowlist, the catalog pin, and the copy of the catalog's printed numbers.
 
 The README's "Layout" section names every folder.
 """
@@ -42,6 +42,7 @@ RULINGS_DIR = RULINGS / "rulings"
 MANIFESTS_DIR = BOOKKEEPING / "manifests"
 ALLOWLIST_PATH = BOOKKEEPING / "supported-unsupported-allowlist.json"
 CATALOG_PIN_PATH = BOOKKEEPING / "nsg-catalog-pin.json"
+CATALOG_NUMBERS_PATH = BOOKKEEPING / "catalog-numbers.json"
 
 # The reference vocabularies from the catalog, by file name, in the order
 # `build_reference.py` writes them and `validate_cards.py` checks them.
