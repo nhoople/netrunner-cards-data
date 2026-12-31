@@ -35,6 +35,8 @@ jobs:
         run: python3 tests/test_import_rulings.py
       - name: Check label normalizer
         run: python3 tests/test_check_labels.py
+      - name: Check the printed number check
+        run: python3 tests/test_check_printed_stats.py
       - name: Check README layout map
         run: python3 tests/test_layout_map.py
       - name: Check the release tag check
@@ -46,3 +48,16 @@ jobs:
           python3 scripts/check_release_tags.py --branch origin/master
       - name: Check printed-text label baseline
         run: python3 scripts/check_labels.py --report
+      - name: Check printed numbers against the catalog
+        run: python3 scripts/check_printed_stats.py
+      # Downloads the pinned catalog, so it runs only when its copy, the pin,
+      # or the script that makes the copy changes.
+      - name: Check the catalog copy itself
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --quiet origin master
+          if git diff --quiet origin/master...HEAD -- bookkeeping/catalog-numbers.json bookkeeping/nsg-catalog-pin.json scripts/check_printed_stats.py; then
+            echo "The catalog copy and pin did not change."
+          else
+            python3 scripts/check_printed_stats.py --verify
+          fi
