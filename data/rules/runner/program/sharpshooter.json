@@ -24,7 +24,7 @@
         "field": "breaker",
         "value": {
           "breaksSubtype": "destroyer",
-          "strength": 0,
+          "strength": 3,
           "breakCredits": 0,
           "breakMaxSubs": 1,
           "pumpCredits": 1,

@@ -25,7 +25,7 @@
         "field": "breaker",
         "value": {
           "breaksSubtype": "code gate",
-          "strength": 0,
+          "strength": 3,
           "breakCredits": 3,
           "breakMaxSubs": 3,
           "pumpCredits": 3,

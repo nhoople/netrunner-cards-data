@@ -15,6 +15,7 @@ from check_printed_stats import (
     COST_NAMES,
     FIELDS,
     NOT_IN_CATALOG,
+    breaker_problems,
     catalog_numbers,
     compare_all,
     compare_card,
@@ -74,6 +75,17 @@ def test_exception_covers_only_its_own_number() -> None:
     ]
     assert problems({**ICE, "strength": 0}, {"cost": 2, "strength": 0}, known) == [
         "wall: strength is now 0 in the catalog; remove it from NOT_IN_CATALOG"
+    ]
+
+
+def test_breaker_record_repeats_the_strength() -> None:
+    def breaker(strength: int) -> dict:
+        record = {"field": "breaker", "value": {"strength": strength}}
+        return {"id": "axe", "strength": 2, "abilities": [{"declaration": record}]}
+
+    assert breaker_problems(breaker(2)) == []
+    assert breaker_problems(breaker(0)) == [
+        "axe: the breaker record has strength 0, the card has 2"
     ]
 
 
