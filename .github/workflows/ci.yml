@@ -51,12 +51,12 @@ jobs:
       - name: Check printed numbers against the catalog
         run: python3 scripts/check_printed_stats.py
       # Downloads the pinned catalog, so it runs only when its copy, the pin,
-      # or the script that makes the copy changes.
+      # or a script that makes the copy changes.
       - name: Check the catalog copy itself
         if: github.event_name == 'pull_request'
         run: |
           git fetch --quiet origin master
-          if git diff --quiet origin/master...HEAD -- bookkeeping/catalog-numbers.json bookkeeping/nsg-catalog-pin.json scripts/check_printed_stats.py; then
+          if git diff --quiet origin/master...HEAD -- bookkeeping/catalog-numbers.json bookkeeping/nsg-catalog-pin.json scripts/check_printed_stats.py scripts/nsg_catalog.py scripts/data_paths.py; then
             echo "The catalog copy and pin did not change."
           else
             python3 scripts/check_printed_stats.py --verify
