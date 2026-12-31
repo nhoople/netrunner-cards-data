@@ -14,6 +14,7 @@ when:
 - a number differs, or only one of the two sides has it;
 - a card is missing from the copy;
 - the copy was made at another commit than the pin;
+- an icebreaker's `breaker` record holds another strength than the card's;
 - an entry in NOT_IN_CATALOG no longer describes a real difference.
 
 CI also runs --verify when a pull request changes the copy or the pin: it
@@ -148,6 +149,22 @@ def compare_card(
     return compared, problems
 
 
+def breaker_problems(card: dict) -> list[str]:
+    """A breaker record repeats the card's strength, so the two must be equal."""
+    problems = []
+    for ability in card.get("abilities") or []:
+        declaration = ability.get("declaration") or {}
+        if declaration.get("field") != "breaker":
+            continue
+        strength = declaration["value"].get("strength")
+        if strength != card.get("strength"):
+            problems.append(
+                f"{card['id']}: the breaker record has strength {strength}, "
+                f"the card has {card.get('strength')}"
+            )
+    return problems
+
+
 def compare_all(
     cards: list[dict], document: dict, pin_ref: str, exceptions: dict
 ) -> tuple[int, list[str]]:
@@ -166,7 +183,7 @@ def compare_all(
             continue
         compared, found = compare_card(card, numbers, exceptions)
         total += compared
-        problems += found
+        problems += found + breaker_problems(card)
     for card_id, field in sorted(exceptions):
         if fields_by_id.get(card_id, {}).get(field) is None:
             problems.append(

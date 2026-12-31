@@ -28,14 +28,6 @@
         "field": "currentTrashOnAgendaStolen",
         "value": true
       }
-    },
-    {
-      "class": "static",
-      "rule": "9.3.7a",
-      "declaration": {
-        "field": "runnerFirstRunEachTurnAdditionalCost",
-        "value": 10
-      }
     }
   ]
 }

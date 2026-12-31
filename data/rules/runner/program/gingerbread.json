@@ -24,7 +24,7 @@
         "field": "breaker",
         "value": {
           "breaksSubtype": "tracer",
-          "strength": 1,
+          "strength": 2,
           "breakCredits": 1,
           "breakMaxSubs": 1,
           "pumpCredits": 2,
